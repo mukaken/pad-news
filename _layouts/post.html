@@ -18,8 +18,9 @@ layout: default
   <aside class="sources">
     <h2>出典</h2>
     <ul>
-      {% for s in page.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></li>{% endfor %}
+      {% assign has_ja = false %}{% for s in page.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a>{% if s.url_ja %}{% assign has_ja = true %}／<a href="{{ s.url_ja }}" rel="noopener" hreflang="ja">日本語版ページ</a>{% endif %}</li>{% endfor %}
     </ul>
+    {% if has_ja %}<p class="muted">日本語版ページは、いまのところメニューだけが日本語で、本文は英語です。</p>{% endif %}
   </aside>
   {% endif %}
   <nav class="post-nav">
