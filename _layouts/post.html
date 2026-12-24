@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-header">
+    <p class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y年%-m月%-d日" }}</time>
+      {% include category-badge.html categories=page.categories %}
+    </p>
+    <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.version %}<p class="post-version">バージョン {{ page.version }}</p>{% endif %}
+    {% assign sum = page.summary | default: page.description %}{% if sum %}<p class="post-summary">{{ sum }}</p>{% endif %}
+  </header>
+  <div class="post-body">
+    {{ content }}
+  </div>
+  {% if page.sources %}
+  <aside class="sources">
+    <h2>出典</h2>
+    <ul>
+      {% for s in page.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></li>{% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+  <nav class="post-nav">
+    {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+  </nav>
+</article>

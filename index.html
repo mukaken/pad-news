@@ -1,13 +1,50 @@
 ---
 layout: default
-title: 記事一覧
+title: 新着
 ---
-<h1>Power Automate for desktop<br>ニュース</h1>
-<p>新しいアクションやリリースの変更点を、公式情報をもとに日本語で紹介します。</p>
+<section class="hero">
+  <h1>Power Automate for desktop の最新情報を、日本語で。</h1>
+  <p>{{ site.description }}</p>
+</section>
+
+<div class="filters" role="group" aria-label="分類で絞り込む">
+  <button type="button" class="chip is-active" data-filter="all">すべて</button>
+  {% for c in site.category_labels %}<button type="button" class="chip" data-filter="{{ c[0] }}">{{ c[1] }}</button>{% endfor %}
+</div>
+
+<ul class="post-list">
 {% for post in site.posts %}
-<article class="entry">
-<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y年%m月%d日" }}</time>
-<h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-<p>{{ post.description | escape }}</p>
-</article>
+  <li class="card" data-categories="{{ post.categories | join: ' ' }}">
+    <p class="post-meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y年%-m月%-d日" }}</time>
+      {% include category-badge.html categories=post.categories %}
+    </p>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <p>{{ post.summary | default: post.description | default: post.excerpt | strip_html | truncate: 140 }}</p>
+  </li>
 {% endfor %}
+</ul>
+<p class="empty" hidden>この分類の記事はまだありません。</p>
+
+<script>
+(function () {
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.post-list .card');
+  var empty = document.querySelector('.empty');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function (card) {
+        var cats = (card.getAttribute('data-categories') || '').split(' ');
+        var show = f === 'all' || cats.indexOf(f) !== -1;
+        card.hidden = !show;
+        if (show) shown++;
+      });
+      empty.hidden = shown !== 0;
+    });
+  });
+})();
+</script>
