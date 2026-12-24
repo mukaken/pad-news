@@ -11,7 +11,8 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `_templates/` | 記事のひな形（サイトには出ません） |
 | `_layouts/` `_includes/` | ページの枠 |
 | `assets/css/style.css` | 見た目 |
-| `index.html` | 新着一覧（分類で絞り込み可） |
+| `index.html` | 新着10本の一覧（分類で絞り込み可） |
+| `archive.html` | 過去の記事（11本目より前）。記事を足すと自動で移ります |
 | `categories.html` `about.md` `404.html` | 分類ページ、このサイトについて、404 |
 
 RSS（`feed.xml`）は自動で作られます。

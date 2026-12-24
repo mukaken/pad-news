@@ -1,0 +1,17 @@
+---
+layout: default
+title: 過去の記事
+permalink: /archive/
+---
+<section class="hero">
+  <h1>過去の記事</h1>
+  <p>トップページに出ている新着10本より前の記事です。新しい順に並んでいます。</p>
+</section>
+
+<ul class="post-list">
+{% for post in site.posts offset:10 %}
+{% include post-card.html post=post %}
+{% endfor %}
+</ul>
+{% if site.posts.size <= 10 %}<p class="empty">過去の記事はまだありません。</p>{% endif %}
+<p class="more"><a href="{{ '/' | relative_url }}">新着の記事に戻る</a></p>

@@ -1,0 +1,8 @@
+  <li class="card" data-categories="{{ include.post.categories | join: ' ' }}">
+    <p class="post-meta">
+      <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%Y年%-m月%-d日" }}</time>
+      {% include category-badge.html categories=include.post.categories %}
+    </p>
+    <h2><a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a></h2>
+    <p>{{ include.post.summary | default: include.post.description | default: include.post.excerpt | strip_html | truncate: 140 }}</p>
+  </li>
