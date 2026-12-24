@@ -1,0 +1,68 @@
+---
+layout: post
+title: "PADの機能一覧　Copilot と AI の機能"
+date: 2026-12-24 11:34:00 +0900
+group: functions
+categories: [features]
+summary: "文章からのフロー作成、質問への回答、要約、画面の変化への自動対応など、AI を使う機能と使える条件をまとめました。"
+sources:
+  - title: "PAD の Copilot（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/copilot-in-power-automate-for-desktop"
+  - title: "Copilot による実行状況の分析（プレビュー）（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/use-copilot-to-analyze-desktopflow-activity"
+  - title: "自己修復（プレビュー）（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/self-healing"
+  - title: "AI による UI オートメーションの修復（プレビュー）（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/ai-assisted-ui-automation-repair"
+  - title: "フローのエラーの修復（廃止予定）（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/repair-at-runtime"
+  - title: "自然言語から Power Fx（プレビュー）（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/natural-language-powerfx"
+  - title: "Copilot による記録（非推奨）（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-flow-using-ai-recorder"
+---
+
+AI の機能は、使えるアカウントと地域が機能ごとに違います。個人の Microsoft アカウントでは使えません。変わりやすい部分なので、最新の条件は出典のページで確かめてください。
+
+## PAD の中の Copilot
+
+| 機能 | できること | 公式ページにある地域 |
+|---|---|---|
+| フローの作成（プレビュー） | 文章で説明したフローを作ります | 米国 |
+| 手順の追加（プレビュー） | 今のフローに、文章で説明したアクションを足します | 米国 |
+| 質問への回答 | PAD の使い方に答え、公式の説明へ案内します | 日本を含む18の国と地域 |
+| アクションとサブフローの要約 | 選んだ部分が何をしているかを文章にします | 質問への回答と同じ |
+| スクリプトの作成 | PowerShell や Python などのコードを書きます | 一部の地域 |
+| SQL の作成（プレビュー） | SQL を書きます | 米国 |
+| Power Fx の式の作成（プレビュー） | 式を書きます | 米国 |
+| フローの説明の作成 | フローの中身から説明文を作ります | 出典に個別の記載なし |
+
+- 文章は英語が前提で、ほかの言語への対応は限られるとされています。
+- 作られた内容は、必ず人が確かめてから使います。
+- フローの作成で使えるのは、Excel、メール、ファイル、変数など一部のアクションです。画面の操作は、レコーダーで記録するための目印だけが入ります。
+
+## 自己修復（プレビュー）
+
+実行中に UI 要素やウィンドウが見つからないとき、AI が代わりの部品を探して続ける機能です。
+
+- 2.66 以降、組織のプレミアムアカウント、管理者による有効化が必要です。
+- アクションごとに、エラー処理の画面でオンにします。
+- デザイナーからの実行では働きません。
+- 違う部品を選んでしまうこともあるので、大事な操作では結果を確かめる仕組みと合わせて使います。
+
+## AI による UI オートメーションの修復（プレビュー）
+
+作っている途中のデバッグで部品が見つからないとき、取り直した部品をもとに、AI が変わりにくいセレクターを提案します。試してから、使うかどうかを決められます。2.70 以降、組織のプレミアムアカウント、管理者による設定が必要です。
+
+## 実行状況の分析（プレビュー）
+
+ポータルの Copilot に「昨日失敗したフローは？」のように聞くと、実行、エラー、マシンの状況を表やグラフで答えます。米国の環境が必要です。
+
+## 終わる機能
+
+- **フローのエラーを修復**：実行中に Copilot がセレクターの直し方を提案するプレビュー機能です。廃止予定になりました。
+- **Copilot による記録（Record with Copilot）**：もう使えません。
+
+## AI を使うアクション
+
+GPT での文章作成、翻訳、文書の読み取り、ローカル LLM の呼び出しは、[AI のアクション一覧]({{ '/features/pad-actions-ai/' | relative_url }})で紹介しています。

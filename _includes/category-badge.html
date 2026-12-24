@@ -1,1 +1,1 @@
-{% for c in include.categories %}<span class="badge badge-{{ c }}">{{ site.category_labels[c] | default: c }}</span>{% endfor %}
+{% for c in include.categories %}<span class="badge badge-{{ c }}">{% if c == 'features' %}機能一覧{% else %}{{ site.category_labels[c] | default: c }}{% endif %}</span>{% endfor %}

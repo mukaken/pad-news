@@ -38,6 +38,12 @@ category_labels:
   roadmap: ロードマップ
   tips: 小ネタ
 
+# 機能一覧の記事。ニュース（_posts）とは別に置き、/features/ のページにだけ並べます。
+collections:
+  features:
+    output: true
+    permalink: /features/:name/
+
 exclude:
   - README.md
   - Gemfile

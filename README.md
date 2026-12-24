@@ -13,6 +13,8 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `assets/css/style.css` | 見た目 |
 | `index.html` | 新着10本の一覧（分類で絞り込み可） |
 | `archive.html` | 過去の記事（11本目より前）。記事を足すと自動で移ります |
+| `_features/` | PAD の機能一覧の記事。ニュースとは別で、トップや過去の記事には出ません |
+| `features.html` | 機能一覧の記事を並べるページ（`/features/`） |
 | `categories.html` `about.md` `404.html` | 分類ページ、このサイトについて、404 |
 
 RSS（`feed.xml`）は自動で作られます。

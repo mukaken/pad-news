@@ -1,0 +1,21 @@
+---
+layout: default
+title: PADの機能一覧
+description: Power Automate for desktop の機能とアクションを、公式の一覧に沿って日本語でまとめた記事の一覧です。
+permalink: /features/
+---
+<section class="hero">
+  <h1>PADの機能一覧</h1>
+  <p>Power Automate for desktop の機能とアクションを、公式の一覧に沿って日本語でまとめました。全部で{{ site.features.size }}本です。</p>
+</section>
+
+{% assign docs = site.features | sort: "date" %}
+{% assign groups = "index:まとめ,functions:機能,howto:公式ハウツー記事のリンク集,actions:アクション" | split: "," %}
+{% for g in groups %}{% assign p = g | split: ":" %}{% assign items = docs | where: "group", p[0] %}
+<h2 class="group-title">{{ p[1] }} <small>{{ items | size }}本</small></h2>
+<ul class="post-list">
+{% for post in items %}
+{% include post-card.html post=post %}
+{% endfor %}
+</ul>
+{% endfor %}

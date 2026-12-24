@@ -11,6 +11,7 @@
   --docs: #0f7b6c;
   --roadmap: #c25e00;
   --tips: #6b7280;
+  --features: #a3266b;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -52,6 +53,9 @@ a { color: var(--accent); }
 .chip { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 4px 14px; font: inherit; font-size: .9rem; cursor: pointer; }
 .chip.is-active { background: var(--accent); border-color: var(--accent); color: #fff; }
 
+.group-title { font-size: 1.25rem; margin: 36px 0 12px; }
+.group-title small { color: var(--muted); font-weight: normal; font-size: .85rem; margin-left: 6px; }
+
 .post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
 .card h2 { font-size: 1.15rem; line-height: 1.5; margin: 4px 0 6px; }
@@ -69,6 +73,7 @@ a { color: var(--accent); }
 .badge-blog { background: var(--blog); }
 .badge-docs { background: var(--docs); }
 .badge-roadmap { background: var(--roadmap); }
+.badge-features { background: var(--features); }
 
 .post { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 28px clamp(18px, 4vw, 40px); }
 .post-title { font-size: 1.6rem; line-height: 1.4; margin: 8px 0; }

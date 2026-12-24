@@ -1,0 +1,83 @@
+---
+layout: post
+title: "PADの機能一覧　コンソール"
+date: 2026-12-24 11:28:00 +0900
+group: functions
+categories: [features]
+summary: "フローの一覧、実行、共有、タグ、テンプレート、バージョン管理など、コンソールでできることをまとめました。"
+sources:
+  - title: "コンソール（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/console"
+  - title: "デスクトップフローの作成（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-flow"
+  - title: "フローテンプレート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-desktop-flow-templates"
+  - title: "タグ（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/tags"
+  - title: "デスクトップフローの管理（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/manage"
+  - title: "バージョン管理（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/version-control"
+  - title: "実行専用のロール（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-only-user-role"
+  - title: "フローの共有と書き出し（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/share-export-desktop-flows"
+---
+
+コンソールは、PAD を開いたときに最初に出る画面です。フローを探し、動かし、設定を変えます。
+
+## 画面の中身
+
+- **ホーム**：最初の画面です。始め方の案内が並びます。
+- **自分のフロー**：自分が作ったフローの一覧です。
+- **自分と共有**：ほかの人から共有されたフローの一覧です。
+- **サンプル**：見本のフローです。コピーして自分のフローとして使えます。
+- **テスト**：テストケースの一覧です。
+- **環境の切り替え**：使う環境を選びます。組織が複数あるときは、組織も切り替えられます。
+- **検索**：フローを名前で探します。
+
+## フローを作る
+
+「新しいフロー」で名前を付けて作ります。このとき Power Fx を有効にするかも選べます。サンプルのコピー、テンプレートからの作成もできます。
+
+- **テンプレート**：2610 で加わった機能です。エラー処理やログの形をそろえたフローをひな形にして、何度も使えます。テンプレートから作ったフローは独立したコピーなので、あとからひな形を直しても変わりません。
+
+## フローを動かす
+
+フローの行の実行ボタンで動かします。入力変数があるときは、値を入れる画面が出ます。状態の列で、実行中かどうかがわかります。ほかの動かし方は[実行方法の記事]({{ '/features/pad-features-run/' | relative_url }})で紹介しています。
+
+## フローのプロパティ
+
+- **名前と説明**：説明は Copilot に書かせることもできます。
+- **キーボードショートカット**：フローを動かすキーを決めます。
+- **タグ**：フローを分類する札です。複数のタグで絞り込めます。名前はあとから変えられません。
+- **エラーのとき**：失敗したときの動きを決めます。画面の画像をログに残す設定もあります。
+- **タイムアウト**：決めた時間を超えたら止めます。既定ではオフです。
+- **詳細**：所有者、作成日、ID、実行用の URL を確認できます。
+- **依存関係**：フローが使っている接続、環境変数、資格情報、子フロー、作業キューの一覧です。2612 で加わりました。
+
+## 設定
+
+- **外観**：ライト、ダーク、システムに合わせる、から選びます。
+- **監視/通知**：Windows の通知、専用の監視ウィンドウ、なし、から選びます。
+- **ショートカットキー**：フローの一時停止と再開、停止のキーを決めます。
+- **外部からの実行の確認**：URL やショートカットで動かすときに、確認の画面を出すかを決めます。
+- **データ収集**：診断データを Microsoft に送るかを決めます。変えられるのは管理者だけです。
+- **更新**：更新の確認ができます。
+
+## 共有
+
+フローの共有には、組織のプレミアムアカウントが必要です。
+
+- **ユーザー**：実行だけができます。
+- **共同所有者**：編集、共有、削除もできます。
+
+2611 からは、コンソールの中で共有の追加、変更、解除ができます。実行だけを許す「Desktop Flows Machine User」という役割もあり、作る人と使う人を分けられます。
+
+## バージョン管理
+
+下書きと公開版を分けて残せます。前の版を見る、戻す、2つの版を並べて比べる、といったことができます。
+
+- 2.62 以降と、管理者による有効化が必要です。
+- 古い版は12か月で消えます。最後に公開した版は残ります。
+- 一度有効にすると、元には戻せません。
