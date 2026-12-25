@@ -1,6 +1,11 @@
-<footer class="site-footer">
+{% if page.lang == 'en' %}<footer class="site-footer">
+  <div class="wrap">
+    <p>PAD News is an unofficial site run by an individual. It isn't affiliated with Microsoft. Product names are trademarks of their respective companies.</p>
+    <p>Always check the sources listed in each article.</p>
+  </div>
+</footer>{% else %}<footer class="site-footer">
   <div class="wrap">
     <p>{{ site.title }} は個人が運営する非公式サイトです。Microsoft とは関係ありません。製品名は各社の商標です。</p>
     <p>内容は各記事の出典で必ずご確認ください。</p>
   </div>
-</footer>
+</footer>{% endif %}

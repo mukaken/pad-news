@@ -4,11 +4,11 @@ layout: default
 <article class="post">
   <header class="post-header">
     <p class="post-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y年%-m月%-d日" }}</time>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{% if page.lang == 'en' %}{{ page.date | date: "%B %-d, %Y" }}{% else %}{{ page.date | date: "%Y年%-m月%-d日" }}{% endif %}</time>
       {% include category-badge.html categories=page.categories %}
     </p>
     <h1 class="post-title">{{ page.title }}</h1>
-    {% if page.version %}<p class="post-version">バージョン {{ page.version }}</p>{% endif %}
+    {% if page.version %}<p class="post-version">{% if page.lang == 'en' %}Version{% else %}バージョン{% endif %} {{ page.version }}</p>{% endif %}
     {% assign sum = page.summary | default: page.description %}{% if sum %}<p class="post-summary">{{ sum }}</p>{% endif %}
   </header>
   <div class="post-body">
@@ -16,7 +16,7 @@ layout: default
   </div>
   {% if page.sources %}
   <aside class="sources">
-    <h2>出典</h2>
+    <h2>{% if page.lang == 'en' %}Sources{% else %}出典{% endif %}</h2>
     <ul>
       {% assign has_ja = false %}{% for s in page.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a>{% if s.url_ja %}{% assign has_ja = true %}／<a href="{{ s.url_ja }}" rel="noopener" hreflang="ja">日本語版ページ</a>{% endif %}</li>{% endfor %}
     </ul>

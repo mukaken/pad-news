@@ -1,0 +1,86 @@
+---
+layout: post
+title: "PAD features: Flow designer"
+date: 2026-12-24 11:29:00 +0900
+group: functions
+categories: [features]
+summary: "The role of each part of the screen where you arrange actions to build a flow, and its handy features."
+sources:
+  - title: "Power Automate desktop flow designer (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/flow-designer"
+  - title: "Configure actions and the actions pane (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-pane"
+  - title: "Manage the flow designer workspace (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/designer-workspace"
+  - title: "Use flowchart mode in Power Automate for desktop (preview) (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/flowchart-flow-designer"
+  - title: "Assets library (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/assets-library"
+  - title: "Create custom forms (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/custom-forms"
+  - title: "Use conditionals (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/use-conditionals"
+  - title: "Use loops (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/use-loops"
+---
+
+This is the screen where you build flows. The list of actions is on the left, the flow is in the middle, and variables, UI elements, and so on are on the right.
+
+## Actions pane
+
+- You can search by part of a name (two or more characters).
+- Mark the actions you use often to collect them under "Favorites".
+- Double-click or drag an action to add it to the flow.
+- In environments where it's available, Copilot suggests the next action.
+
+## Action settings
+
+- **Input parameters**: Enter a value directly or choose a variable.
+- **Variables produced**: The variables that receive the results. You can turn off the ones you don't use.
+- **On error**: Sets what happens when the action fails.
+- **Names and notes**: Starting with 2609, you can give actions your own names and write notes on them.
+- **Enable and disable**: Right-click an action to switch. Disabled actions are skipped.
+- **Logs**: Starting with 2610, you can choose for each action not to keep logs other than errors.
+- **Auto-complete**: Starting with 2612, expression suggestions appear in flows that don't use Power Fx.
+
+## Workspace
+
+- **Reorder**: Drag actions to change their order.
+- **Copy and paste**: You can also paste into another subflow or another designer window.
+- **Subflows**: Split the work into parts and manage them in tabs. Main always comes first. You can sort subflows by name, by creation order, or in any order you like.
+- **Search**: Press Ctrl+F to find text, actions, or variables.
+- **Go to line**: Jumps to the line you specify.
+- **Run from here**: Runs the flow from an action partway through. You can't start inside a conditional or a loop.
+- **Save**: Press Ctrl+S to save. You can also save the flow under a new name.
+
+## Flowchart mode (preview)
+
+This view shows the flow as a connected diagram. It was added in 2607. It's rolling out gradually by region, so you might not see it yet. You can switch between it and the usual list in the "View" menu. Both show the same flow, so a change you make in one appears in the other. You can't switch if the flow has errors.
+
+## Panes on the right
+
+- **Variables**: View the values of variables, rename them, and so on. For details, see [the variables article]({{ '/en/features/pad-features-variables/' | relative_url }}).
+- **UI elements**: Manage the elements that the flow works with. For details, see [the UI elements article]({{ '/en/features/pad-features-ui-elements/' | relative_url }}).
+- **Images**: Manage the images used for image recognition.
+
+## Assets library
+
+Open it from the upper right of the designer. This is where you add components that aren't included by default to a flow.
+
+- **Custom actions**: Actions made by your organization.
+- **UI elements collections**: Shared sets of UI elements.
+- **Connectors**: Actions that connect to cloud services.
+
+## Custom forms
+
+You can use a dedicated designer to create the form that the "Display custom form" action shows. You can place the following elements.
+
+- **Input**: Text, number, date, time, on/off toggle, choices, file
+- **Display**: Text, image
+- **Buttons**: Submit, open URL
+
+## See who else has the flow open
+
+Starting with 2605, icons on the screen show other people who have the same flow open. Changes aren't merged automatically. The version from the last person to save overwrites the others.
+
+To see what the actions do, go to the article for each group from [the feature index]({{ '/en/features/pad-features-index/' | relative_url }}). The features for finding out why a flow stops are in [the debugging and testing article]({{ '/en/features/pad-features-debug-test/' | relative_url }}).

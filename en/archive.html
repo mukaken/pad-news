@@ -1,0 +1,17 @@
+---
+layout: default
+title: Past articles
+permalink: /en/archive/
+---
+{% assign posts = site.en_news | sort: "date" | reverse %}<section class="hero">
+  <h1>Past articles</h1>
+  <p>These are the articles older than the 10 latest ones on the top page, newest first.</p>
+</section>
+
+<ul class="post-list">
+{% for post in posts offset:10 %}
+{% include post-card.html post=post %}
+{% endfor %}
+</ul>
+{% if posts.size <= 10 %}<p class="empty">There are no past articles yet.</p>{% endif %}
+<p class="more"><a href="{{ '/en/' | relative_url }}">Back to the latest articles</a></p>

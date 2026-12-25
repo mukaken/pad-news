@@ -16,6 +16,8 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `_features/` | PAD の機能一覧の記事。ニュースとは別で、トップや過去の記事には出ません |
 | `features.html` | 機能一覧の記事を並べるページ（`/features/`） |
 | `categories.html` `about.md` `404.html` | 分類ページ、このサイトについて、404 |
+| `_en_news/` `_en_features/` | 英語版の記事。日本語の記事と同じファイル名です |
+| `en/` | 英語版の固定ページと RSS（`/en/`） |
 
 RSS（`feed.xml`）は自動で作られます。
 
@@ -35,6 +37,15 @@ RSS（`feed.xml`）は自動で作られます。
 GitHub のサイト上で「Add file → Create new file」を使えば、ブラウザだけで追加できます。
 
 未来の日付の記事は、その日時になるまで表示されません（GitHub Pages が次にビルドしたときに出ます）。
+
+## 英語版を追加する
+
+1. 日本語の記事が `_posts/` なら `_en_news/`、`_features/` なら `_en_features/` に、**同じファイル名**で英語の記事を置きます。
+2. `date`、`categories`、`group` は日本語の記事と同じにします。`title`、`summary`、`version`、`sources` の題名は英語にします。
+3. 記事の中のサイト内リンクは `/en/` で始めます（例：`/en/features/pad-features-console/`）。画像は日本語版と同じファイルを使います。
+4. アドレスがそろうと、右上の「English」「日本語」で互いに行き来できます。英語版がない記事の「English」は、英語版のトップに移ります。
+
+`_config.yml` の `category_labels` に分類を足したら、`category_labels_en` にも同じキーで足します。
 
 ## 初めて公開するとき
 

@@ -1,0 +1,16 @@
+---
+layout: page
+title: Articles by category
+permalink: /en/categories/
+---
+{% assign all = site.en_news | sort: "date" | reverse %}{% for c in site.category_labels_en %}
+{% assign key = c[0] %}{% assign posts = all | where_exp: "p", "p.categories contains key" %}
+<section class="cat-section" id="{{ c[0] }}">
+  <h2>{{ c[1] }} <small>{{ posts | size }} {% if posts.size == 1 %}article{% else %}articles{% endif %}</small></h2>
+  {% if posts.size > 0 %}
+  <ul class="simple-list">
+    {% for post in posts %}<li><time>{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endfor %}
+  </ul>
+  {% else %}<p class="muted">There are no articles yet.</p>{% endif %}
+</section>
+{% endfor %}

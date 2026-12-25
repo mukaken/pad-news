@@ -1,4 +1,19 @@
-<header class="site-header">
+{% include alt-lang.html %}{% if page.lang == 'en' %}<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/en/' | relative_url }}">
+      <span class="brand-mark" aria-hidden="true">PAD</span>
+      <span class="brand-text">PAD News</span>
+    </a>
+    <nav class="nav" aria-label="Site">
+      <a href="{{ '/en/' | relative_url }}">Latest</a>
+      <a href="{{ '/en/features/' | relative_url }}">Feature guide</a>
+      <a href="{{ '/en/categories/' | relative_url }}">Categories</a>
+      <a href="{{ '/en/about/' | relative_url }}">About</a>
+      <a href="{{ '/en/feed.xml' | relative_url }}">RSS</a>
+      <a class="lang-link" href="{{ alt_url | default: '/' | relative_url }}" lang="ja" hreflang="ja">日本語</a>
+    </nav>
+  </div>
+</header>{% else %}<header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="{{ '/' | relative_url }}">
       <span class="brand-mark" aria-hidden="true">PAD</span>
@@ -10,6 +25,7 @@
       <a href="{{ '/categories/' | relative_url }}">分類</a>
       <a href="{{ '/about/' | relative_url }}">このサイトについて</a>
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      <a class="lang-link" href="{{ alt_url | default: '/en/' | relative_url }}" lang="en" hreflang="en">English</a>
     </nav>
   </div>
-</header>
+</header>{% endif %}

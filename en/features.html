@@ -1,0 +1,21 @@
+---
+layout: default
+title: PAD feature guide
+description: A list of articles that cover the features and actions of Power Automate for desktop in English, following the official lists.
+permalink: /en/features/
+---
+<section class="hero">
+  <h1>PAD feature guide</h1>
+  <p>Articles that cover the features and actions of Power Automate for desktop in English, following the official lists. There are {{ site.en_features.size }} articles in total.</p>
+</section>
+
+{% assign docs = site.en_features | sort: "date" %}
+{% assign groups = "index:Summary,functions:Features,howto:Links to official how-to articles,actions:Actions" | split: "," %}
+{% for g in groups %}{% assign p = g | split: ":" %}{% assign items = docs | where: "group", p[0] %}
+<h2 class="group-title">{{ p[1] }} <small>{{ items | size }} {% if items.size == 1 %}article{% else %}articles{% endif %}</small></h2>
+<ul class="post-list">
+{% for post in items %}
+{% include post-card.html post=post %}
+{% endfor %}
+</ul>
+{% endfor %}

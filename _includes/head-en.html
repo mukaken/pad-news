@@ -1,0 +1,13 @@
+{% assign en_desc = page.summary | default: page.description | default: "News about new versions of Power Automate for desktop and related topics, in English." | strip_html | normalize_whitespace | escape_once %}{% assign en_title = page.title | default: "PAD News" | escape_once %}<link rel="alternate" type="application/atom+xml" title="PAD News" href="{{ '/en/feed.xml' | relative_url }}">
+<title>{{ en_title }}{% unless page.title == "PAD News" %} | PAD News{% endunless %}</title>
+<meta name="description" content="{{ en_desc }}">
+<meta name="author" content="PAD News">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ en_title }}">
+<meta property="og:description" content="{{ en_desc }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:site_name" content="PAD News">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">{% if page.date %}
+<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% endif %}
+<meta name="twitter:card" content="summary">

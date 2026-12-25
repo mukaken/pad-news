@@ -1,5 +1,7 @@
-<meta charset="utf-8">
+{% include alt-lang.html %}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
-{% seo %}
+{% if page.lang == 'en' %}{% include head-en.html %}{% else %}<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+{% seo %}{% endif %}{% if alt_url %}
+<link rel="alternate" hreflang="{% if page.lang == 'en' %}en{% else %}ja{% endif %}" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="{% if page.lang == 'en' %}ja{% else %}en{% endif %}" href="{{ alt_url | absolute_url }}">{% endif %}

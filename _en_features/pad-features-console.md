@@ -1,0 +1,86 @@
+---
+layout: post
+title: "PAD features: Console"
+date: 2026-12-24 11:28:00 +0900
+group: functions
+categories: [features]
+summary: "What you can do in the console: list, run, and share flows, and use tags, templates, version control, and more."
+sources:
+  - title: "Power Automate console (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/console"
+  - title: "Create desktop flows (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-flow"
+  - title: "Create and manage desktop flow templates (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-desktop-flow-templates"
+  - title: "Tags in desktop flows (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/tags"
+  - title: "Manage desktop flows (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/manage"
+  - title: "Version control in Power Automate for desktop (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/version-control"
+  - title: "Run-only user role (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-only-user-role"
+  - title: "Share/export a desktop flow (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/share-export-desktop-flows"
+---
+
+The console is the first screen you see when you open PAD. You use it to find flows, run them, and change settings.
+
+## What's on the screen
+
+- **Home**: The first screen. It shows getting-started guides.
+- **My flows**: The list of flows you created.
+- **Shared with me**: The list of flows other people have shared with you.
+- **Examples**: Sample flows. You can copy one and use it as your own flow.
+- **Tests**: The list of test cases.
+- **Templates**: The list of flow templates, divided into your own and those shared with you.
+- **Environment switcher**: Selects the environment to use. If you have more than one organization, you can switch organizations too.
+- **Search**: Finds flows by name.
+
+## Create a flow
+
+Select "New flow" and give the flow a name. At this point you can also choose whether to enable Power Fx. You can also copy an example or create a flow from a template.
+
+- **Templates**: Added in 2610. You can turn a flow with standardized error handling and logging into a template and use it again and again. A flow created from a template is an independent copy, so it doesn't change if you edit the template later. You can only use templates that have been published.
+
+## Run a flow
+
+Select the run button in the flow's row. If the flow has input variables, a screen appears where you enter their values. The status column shows whether the flow is running. For other ways to run a flow, see [the article on running flows]({{ '/en/features/pad-features-run/' | relative_url }}).
+
+## Flow properties
+
+- **Name and description**: You can also have Copilot write the description.
+- **Keyboard shortcut**: Sets the keys that run the flow.
+- **Tags**: Labels for categorizing flows. You can filter by more than one tag. You can't rename a tag later.
+- **On error**: Sets what happens when the flow fails. There's also a setting that saves a screenshot in the logs.
+- **Flow timeout**: Stops the flow when it runs longer than the time you set. It's off by default.
+- **Details**: Shows the owner, creation date, ID, and run URL.
+- **Dependencies**: Lists the connections, environment variables, credentials, child flows, and work queues that the flow uses. Added in 2612.
+
+Tags and the timeout are available with a work or school account.
+
+## Settings
+
+- **Appearance**: Choose light, dark, or match the system.
+- **Monitoring/Notifications**: Choose Windows notifications, a dedicated monitoring window, or none.
+- **Hotkeys**: Set the keys that pause and resume a flow, and the keys that stop it.
+- **Confirmation for external runs**: Choose whether to show a confirmation dialog when a flow is run from a URL or shortcut.
+- **Data collection**: Choose whether to send diagnostic data to Microsoft. Only admins can change this.
+- **Updates**: Check for updates.
+
+## Sharing
+
+You need an organization premium account to share flows.
+
+- **User**: Can only run the flow.
+- **Co-owner**: Can also edit, share, and delete the flow.
+
+Starting with 2611, you can grant, change, and revoke access to a flow inside the console. There's also a role called "Desktop Flows Machine User" that only allows running flows, so you can separate the people who build flows from the people who use them.
+
+## Version control
+
+You can keep drafts and published versions separately. You can view an earlier version, restore it, or compare two versions side by side.
+
+- You need 2.62 or later and an environment that stores flows in the format called the v2 schema. The feature reaches environments gradually, and admins can check for it in the environment settings in the Power Platform admin center.
+- Old versions are deleted after 12 months. The last published version is kept.
+- According to the official documentation, you can't turn the feature off once it reaches your environment. On the other hand, the 2606 release notes say that an organization-level opt-out was added.

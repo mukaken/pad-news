@@ -1,0 +1,46 @@
+---
+layout: default
+title: Latest
+permalink: /en/
+---
+{% assign posts = site.en_news | sort: "date" | reverse %}<section class="hero">
+  <h1>The latest on Power Automate for desktop, in English.</h1>
+  <p>A site that covers new versions of Power Automate for desktop and related news in English.</p>
+  <p class="hero-link"><a href="{{ '/en/features/' | relative_url }}">See the PAD feature guide ({{ site.en_features.size }} articles)</a></p>
+</section>
+
+<div class="filters" role="group" aria-label="Filter by category">
+  <button type="button" class="chip is-active" data-filter="all">All</button>
+  {% for c in site.category_labels_en %}<button type="button" class="chip" data-filter="{{ c[0] }}">{{ c[1] }}</button>{% endfor %}
+</div>
+
+<ul class="post-list">
+{% for post in posts limit:10 %}
+{% include post-card.html post=post %}
+{% endfor %}
+</ul>
+<p class="empty" hidden>None of the 10 latest articles are in this category.</p>
+{% if posts.size > 10 %}<p class="more"><a href="{{ '/en/archive/' | relative_url }}">See past articles ({{ posts.size | minus: 10 }})</a></p>{% endif %}
+
+<script>
+(function () {
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.post-list .card');
+  var empty = document.querySelector('.empty');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function (card) {
+        var cats = (card.getAttribute('data-categories') || '').split(' ');
+        var show = f === 'all' || cats.indexOf(f) !== -1;
+        card.hidden = !show;
+        if (show) shown++;
+      });
+      empty.hidden = shown !== 0;
+    });
+  });
+})();
+</script>

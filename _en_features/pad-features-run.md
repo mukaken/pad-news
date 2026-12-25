@@ -1,0 +1,85 @@
+---
+layout: post
+title: "PAD features: Ways to run a flow"
+date: 2026-12-24 11:35:00 +0900
+group: functions
+categories: [features]
+summary: "Every way to run a flow: the console, shortcuts, URLs, cloud flows, unattended runs, picture-in-picture, and more."
+sources:
+  - title: "Trigger desktop flows from cloud flows (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/trigger-desktop-flows"
+  - title: "Run unattended desktop flows (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-unattended-desktop-flows"
+  - title: "Run desktop flows sequentially (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-desktop-flows-sequentially"
+  - title: "Run desktop flows concurrently (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-desktop-flows-concurrently"
+  - title: "Best practices (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-desktop-flows-best-practices"
+  - title: "Run desktop flows via URL or desktop shortcuts (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-desktop-flows-url-shortcuts"
+  - title: "Run desktop flows via keyboard shortcuts (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-desktop-flows-via-keyboard-shortcuts"
+  - title: "Runtime notifications (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/runtime-notifications"
+  - title: "Run desktop flows in picture-in-picture (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-desktop-flows-pip"
+  - title: "Set screen resolution on unattended mode (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/set-screen-resolution-unattended-mode"
+  - title: "Power Automate for desktop 2607 release notes (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2607"
+---
+
+## Run flows on your own PC
+
+- **Console**: Run a flow with the run button in its row.
+- **Keyboard shortcuts**: Assign keys in the flow's properties, and you can run it from anywhere. There are also keys to pause, resume, and stop.
+- **Desktop shortcut**: Right-click a flow to create one.
+- **URL**: Run a flow from a browser, the Windows "Run" dialog, the command prompt, Task Scheduler, and so on. The format is as follows.
+
+```
+ms-powerautomate:/console/flow/run?workflowId=[workflowId]
+```
+
+You can also add input variable values to the URL. When you run a flow from a URL or shortcut, a confirmation dialog appears. It's there to prevent flows from being run without your knowledge, so it's safer to leave it on.
+
+### What you see during a run
+
+When you run a flow from the console, you can follow its progress in Windows notifications or in a dedicated flow monitoring window. The monitoring window shows the names of the subflow and action that are running.
+
+### Picture-in-picture
+
+This feature runs a flow on a separate screen while you carry on with your own work.
+
+- **Child session**: Opens another Windows screen. Mouse and keyboard operations also work.
+- **Virtual desktop**: Runs each flow in its own isolated space. It became generally available in 2607. Physical mouse and key operations, actions that use images, and screenshots aren't supported.
+
+You can use it on the Pro or Enterprise edition of Windows 10 and 11, or on Windows Server. You need administrator rights to enable it the first time. You can't open the same browser profile on both screens at the same time.
+
+## Run flows from a cloud flow
+
+Add the "Run a flow built with Power Automate for desktop" action to a cloud flow, and you can run a desktop flow on a schedule, when an email arrives, and so on. You can pass input variables and receive output variables. You need a premium license.
+
+- **Attended runs**: Run on a PC where someone is signed in.
+- **Unattended runs**: Power Automate signs in to a PC where nobody is signed in, and runs the flow. You need a separate Process license.
+
+Before an unattended run, check the following points.
+
+- All users are signed out. On Windows 10 and 11, flows don't run if a user is still signed in, even with the screen locked.
+- The account you use can connect through Remote Desktop
+- The screen resolution. If it's different from when you built the flow, elements might not be found. You can set a fixed resolution in the flow's details.
+
+There are also "video logs", which keep a video of what happened just before an unattended run failed.
+
+### Limits
+
+- One connection can start up to 70 runs per minute.
+- The input you pass can be up to 2 MB.
+
+## Run many flows
+
+- **Run in sequence**: Flows that overlap on the same PC wait in order of priority and time. They can wait up to 12 hours (up to 1 hour for connections that use "Connect with sign-in").
+- **Run at the same time**: On Windows Server, you can run flows at the same time under different users. To run three or more at the same time, you need Remote Desktop Services (RDS).
+- **Machine groups**: Distribute work across several PCs. For details, see the [article on machines]({{ '/en/features/pad-features-machines/' | relative_url }}).
+
+For long flows, such as ones that take more than 24 hours, extend the timeout of the action in the cloud flow.

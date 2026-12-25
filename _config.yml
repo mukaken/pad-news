@@ -38,11 +38,42 @@ category_labels:
   roadmap: ロードマップ
   tips: 小ネタ
 
+# 英語版（/en/）での分類の名前。上の category_labels と同じ順・同じキーにします。
+category_labels_en:
+  release: Releases
+  blog: Official blog
+  docs: Docs updates
+  roadmap: Roadmap
+  tips: Tips
+
 # 機能一覧の記事。ニュース（_posts）とは別に置き、/features/ のページにだけ並べます。
 collections:
   features:
     output: true
     permalink: /features/:name/
+  # 英語版。日本語の記事と同じファイル名で置くと、日本語版と英語版が互いにリンクします。
+  en_news:
+    output: true
+    permalink: /en/:year/:month/:day/:title/
+  en_features:
+    output: true
+    permalink: /en/features/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: en_news
+    values:
+      lang: en
+  - scope:
+      path: ""
+      type: en_features
+    values:
+      lang: en
+  - scope:
+      path: en
+    values:
+      lang: en
 
 exclude:
   - README.md
