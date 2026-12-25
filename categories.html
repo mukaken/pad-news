@@ -4,7 +4,7 @@ title: 分類ごとの記事
 permalink: /categories/
 ---
 {% for c in site.category_labels %}
-{% assign posts = site.categories[c[0]] %}
+{% assign key = c[0] %}{% assign posts = site.categories[key] %}
 <section class="cat-section" id="{{ c[0] }}">
   <h2>{{ c[1] }} <small>{{ posts | size }}件</small></h2>
   {% if posts and posts.size > 0 %}
