@@ -1,1 +1,1 @@
-<a class="shot" href="{{ '/assets/img/' | append: include.file | relative_url }}"><img src="{{ '/assets/img/' | append: include.file | relative_url }}" alt="{{ include.alt }}" width="{{ include.w }}" height="{{ include.h }}" loading="lazy"></a>
+<a class="shot"{% if include.max %} style="max-width: {{ include.max }}px"{% endif %} href="{{ '/assets/img/' | append: include.file | relative_url }}"><img src="{{ '/assets/img/' | append: include.file | relative_url }}" alt="{{ include.alt }}" width="{{ include.w }}" height="{{ include.h }}" loading="lazy"></a>
