@@ -1,0 +1,30 @@
+---
+layout: default
+title: PADの練習問題200問
+description: Power Automate for desktop の4択の練習問題です。初級70問、中級80問、上級50問。1問ずつ解いて、その場で答え、解説、出典を確かめられます。
+permalink: /quiz/
+---
+<link rel="stylesheet" href="{{ '/assets/quiz/quiz.css' | relative_url }}">
+<section class="hero">
+  <h1>PADの練習問題200問</h1>
+  <p>Power Automate for desktop の4択の問題です。選ぶとすぐに、答えと解説と出典が出ます。2612 版（2.75）の画面の言葉で作りました。</p>
+</section>
+<div id="quiz" data-src="{{ '/assets/quiz/questions.json' | relative_url }}">
+<div class="top"><p id="score" aria-live="polite">読み込んでいます</p>
+<div class="views" role="group" aria-label="表示"><button type="button" id="v-solve" aria-pressed="true">1問ずつ</button><button type="button" id="v-list" aria-pressed="false">一覧と検索</button><button type="button" id="v-big" aria-pressed="false">大きく表示</button></div></div>
+<div class="filters">
+<label>レベル<select id="f-level"><option value="">すべて</option><option>初級</option><option>中級</option><option>上級</option></select></label>
+<label>分野<select id="f-area"><option value="">すべて</option></select></label>
+<label>しぼり込み<select id="f-state"><option value="">すべて</option><option value="new">まだ解いていない</option><option value="ng">まちがえた</option><option value="mark">印を付けた</option></select></label>
+<label id="l-order">出す順番<select id="f-order"><option value="">番号順</option><option value="r">ばらばら</option></select></label>
+<label id="l-find" hidden>検索<input id="f-find" type="search" placeholder="例: セレクター"></label>
+<p id="count"></p></div>
+<div class="sheet">
+<div id="solve"><p id="empty" hidden></p><div class="cols" id="cols"><article id="q" tabindex="-1"></article><aside><h3>200問の地図</h3><p>青は正解、赤は不正解。番号を押すと、その問題に移ります。</p><div id="map"></div></aside></div></div>
+<div class="list" id="list" hidden></div>
+</div>
+<div class="foot"><p>自作の問題です。答えは Microsoft Learn、リリースノート、アプリの説明文で確かめました。PAD の実機で1問ずつ動かしたものではありません。推測を含む8問には「実機で未確認」と書いてあります。</p>
+<p>解いた記録と印は、このブラウザーの中だけに残ります。別の端末には移りません。</p><button type="button" id="reset">記録を消して最初から</button> <button type="button" id="reset2" hidden>本当に消す</button></div>
+<noscript><p>このページは JavaScript を使います。ブラウザーの設定でオンにしてください。</p></noscript>
+</div>
+<script src="{{ '/assets/quiz/quiz.js' | relative_url }}"></script>

@@ -17,6 +17,7 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `features.html` | 機能一覧の記事を並べるページ（`/features/`） |
 | `_recipes/` | 逆引きレシピの記事。ニュースとは別で、トップや過去の記事には出ません |
 | `recipes.html` | 逆引きレシピを分野ごとに並べるページ（`/recipes/`） |
+| `quiz.html` `assets/quiz/` | 練習問題のページ（`/quiz/`）。問題は `assets/quiz/questions.json` にあり、直すときは `id` と選択肢の順番を変えません |
 | `categories.html` `about.md` `404.html` | 分類ページ、このサイトについて、404 |
 | `_en_news/` `_en_features/` | 英語版の記事。日本語の記事と同じファイル名です |
 | `en/` | 英語版の固定ページと RSS（`/en/`） |
