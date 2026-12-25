@@ -15,6 +15,8 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `archive.html` | 過去の記事（11本目より前）。記事を足すと自動で移ります |
 | `_features/` | PAD の機能一覧の記事。ニュースとは別で、トップや過去の記事には出ません |
 | `features.html` | 機能一覧の記事を並べるページ（`/features/`） |
+| `_errors/` | エラー逆引き集の記事。ニュースとは別で、トップや過去の記事には出ません |
+| `errors.html` `assets/js/error-search.js` | エラー逆引き集の一覧と、エラーの文で探す欄（`/errors/`） |
 | `_recipes/` | 逆引きレシピの記事。ニュースとは別で、トップや過去の記事には出ません |
 | `recipes.html` | 逆引きレシピを分野ごとに並べるページ（`/recipes/`） |
 | `quiz.html` `assets/quiz/` | 練習問題のページ（`/quiz/`）。問題は `assets/quiz/questions.json` にあり、直すときは `id` と選択肢の順番を変えません |

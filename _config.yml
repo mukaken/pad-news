@@ -55,6 +55,10 @@ collections:
   recipes:
     output: true
     permalink: /recipes/:name/
+  # エラー逆引き集。/errors/ のページにだけ並べます。
+  errors:
+    output: true
+    permalink: /errors/:name/
   # 英語版。日本語の記事と同じファイル名で置くと、日本語版と英語版が互いにリンクします。
   en_news:
     output: true

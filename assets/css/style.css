@@ -12,6 +12,7 @@
   --roadmap: #c25e00;
   --tips: #6b7280;
   --features: #a3266b;
+  --errors: #b3261e;
   --recipes: #9a4a00;
 }
 @media (prefers-color-scheme: dark) {
@@ -77,6 +78,7 @@ html[lang="en"] body { line-height: 1.65; }
 .badge-docs { background: var(--docs); }
 .badge-roadmap { background: var(--roadmap); }
 .badge-features { background: var(--features); }
+.badge-errors { background: var(--errors); }
 .badge-recipes { background: var(--recipes); }
 
 .post { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 28px clamp(18px, 4vw, 40px); }
@@ -117,3 +119,11 @@ html[lang="en"] body { line-height: 1.65; }
 .recipe-list a { font-weight: 700; text-decoration: none; }
 .recipe-list a:hover { text-decoration: underline; }
 .recipe-list p { margin: 2px 0 0; color: var(--muted); font-size: .93rem; }
+
+.err-search { margin: 0 0 20px; }
+.err-search label { display: block; font-weight: 700; margin-bottom: 4px; }
+.err-search input { width: 100%; min-height: 48px; font: inherit; font-size: 16px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 0 14px; }
+.err-search input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.err-search p { margin: 6px 0 0; min-height: 1.8em; color: var(--muted); font-size: .93rem; }
+.err-list li[hidden], .err-group[hidden] { display: none; }
+.post-body code { overflow-wrap: anywhere; }

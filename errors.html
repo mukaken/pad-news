@@ -1,0 +1,34 @@
+---
+layout: default
+title: PADのエラー逆引き集
+description: Power Automate for desktop のエラーの文から、原因と直し方を探せる記事の一覧です。
+permalink: /errors/
+---
+<section class="hero">
+  <h1>PADのエラー逆引き集</h1>
+  <p>Power Automate for desktop のエラーの文から、考えられる原因と直し方を探せます。公式ページ、アプリの案内、利用者の投稿を集めて整理しました。全部で{{ site.errors.size }}本です。</p>
+</section>
+
+<div class="err-search">
+  <label for="err-q">エラーの文か言葉で探す</label>
+  <input id="err-q" type="search" autocomplete="off" placeholder="例：ワークシートが見つかりません">
+  <p id="err-count" aria-live="polite"></p>
+</div>
+
+{% assign docs = site.errors | sort: "date" %}
+{% assign groups = "first:まず読む,design:式と変数（作っているとき）,excel:Excel,web:ブラウザーと Web,ui:アプリの画面操作,data:ファイル・文字・日付・表,office:メール・PDF・データベース,script:スクリプト・アプリの起動・印刷,run:サインイン・保存・クラウドからの実行" | split: "," %}
+<ul class="jump">
+{% for g in groups %}{% assign p = g | split: ":" %}<li><a class="chip" href="#{{ p[0] }}">{{ p[1] }}</a></li>
+{% endfor %}</ul>
+
+{% for g in groups %}{% assign p = g | split: ":" %}{% assign items = docs | where: "group", p[0] %}
+<section class="err-group">
+<h2 class="group-title" id="{{ p[0] }}">{{ p[1] }} <small>{{ items | size }}本</small></h2>
+<ul class="recipe-list err-list">
+{% for post in items %}<li data-msgs="{{ post.messages | default: "" | jsonify | escape }}"><a href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.summary }}</p></li>
+{% endfor %}</ul>
+</section>
+{% endfor %}
+
+<p class="muted">エラーの文は、PAD 2612 版の日本語と公式ページから写しました。直し方は、実機で再現して確かめたものではありません。公式ページは英語です。アドレスの en-us を ja-jp に変えると、多くは機械翻訳の日本語で読めます。</p>
+<script src="{{ '/assets/js/error-search.js' | relative_url }}"></script>
