@@ -16,30 +16,43 @@ sources:
 
 大量の処理を確実に回すためのグループです。
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
+
 ## 作業キュー（Work queues）
 
 プレミアムの機能です。先に Power Automate ポータルで作業キューを作っておきます。
 
 - **作業キュー項目を処理する**（Process work queue items）：キューから項目を1つずつ取り出し、なくなるまで中のアクションをくり返します。
+  {% include shot.html file="features/work-queues/01-process-work-queue-items.webp" alt="「作業キュー項目を処理する」の設定画面" w="582" h="393" %}
 - **作業キュー項目を更新する**（Update work queue item）：処理した項目を、処理済みやエラーの状態に変えます。
+  {% include shot.html file="features/work-queues/02-update-work-queue-item.webp" alt="「作業キュー項目を更新する」の設定画面" w="582" h="414" %}
 - **作業キュー項目を追加する**（Add work queue item）：項目を1つ足します。優先度と期限も付けられます。
+  {% include shot.html file="features/work-queues/03-add-work-queue-item.webp" alt="「作業キュー項目を追加する」の設定画面" w="582" h="776" %}
 - **複数の作業キュー項目を追加する**（Add multiple work queue items）：データテーブルから、項目をまとめて足します。
+  {% include shot.html file="features/work-queues/04-add-multiple-work-queue-items.webp" alt="「複数の作業キュー項目を追加する」の設定画面" w="582" h="393" %}
 - **遅延した項目を再キューする**（Requeue item with delay）：処理中の項目を、指定した日時まで保留にしてキューに戻します。
+  {% include shot.html file="features/work-queues/05-requeue-item-with-delay.webp" alt="「遅延した項目を再キューする」の設定画面" w="582" h="440" %}
 - **作業キュー項目の処理中のメモを更新する**（Update work queue item processing notes）：状態を変えずに、処理のメモだけを書き換えます。
+  {% include shot.html file="features/work-queues/06-update-work-queue-item-processing-notes.webp" alt="「作業キュー項目の処理中のメモを更新する」の設定画面" w="582" h="393" %}
 - **フィルターで作業キュー項目を取得する**（Get work queue items by filter）：FetchXML の条件に合う項目を一覧で取得します。
+  {% include shot.html file="features/work-queues/07-get-work-queue-items-by-filter.webp" alt="「フィルターで作業キュー項目を取得する」の設定画面" w="582" h="434" %}
 
 ## ログ（Logging）
 
 日本語版のアプリでは、グループ名が「ログイン中」と表示されます。サインインとは関係なく、ログを記録するグループです。
 
 - **ログ メッセージ**（Log message）：実行の詳細に、情報、警告、エラーのどれかの印を付けたメッセージを残します。長さは128文字までです。プレミアムの機能で、デザイナーからの実行では送られません。
+  {% include shot.html file="features/logging/01-log-message.webp" alt="「ログ メッセージ」の設定画面" w="620" h="362" %}
 
 ## テスト（Testing）
 
 テストケースの中で使います。プレミアムのライセンスが必要です。
 
 - **デスクトップ フローをテストする**（Test a desktop flow）：フローを実行し、出力変数を受け取ります。
+  {% include shot.html file="features/testing/03-test-desktop-flow.webp" alt="「デスクトップ フローをテストする」の設定画面" w="582" h="393" %}
 - **デスクトップ フローのサブフローをテストする**（Test a subflow of a desktop flow）：フローの中の1つのサブフローだけを実行します。グローバルサブフローには 2610 で対応したとリリースノートにあります。
+  {% include shot.html file="features/testing/02-test-subflow-of-desktop-flow.webp" alt="「デスクトップ フローのサブフローをテストする」の設定画面" w="582" h="393" %}
 - **アサート**（Assert）：結果が期待どおりかを式で確かめ、違うときはメッセージを出してテストを失敗にします。
+  {% include shot.html file="features/testing/01-assert.webp" alt="「アサート」の設定画面" w="582" h="393" %}
 
 作業キューの仕組みは[作業キューと監視の記事]({{ '/features/pad-features-work-queue-monitor/' | relative_url }})、テストケースの作り方は[デバッグとテストの記事]({{ '/features/pad-features-debug-test/' | relative_url }})で紹介しています。

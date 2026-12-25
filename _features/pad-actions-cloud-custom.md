@@ -75,7 +75,10 @@ SharePoint と Office 365 Outlook には、ほかにも多くの操作があり�
 
 ## Power Platform
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
+
 - **Run Power App**：デスクトップフローから Power Apps のアプリを開きます。アプリからフローのサブフローを呼び出し、結果を受け取れるので、入力画面を自由に作れます。アプリを閉じるとアクションが終わります。2605 で登場し、2608 で一般提供になりました。
+  {% include shot.html file="features/power-platform/01-run-power-app.webp" alt="「Run Power App」の設定画面" w="582" h="821" %}
 
 ## カスタムアクション（Custom actions）
 

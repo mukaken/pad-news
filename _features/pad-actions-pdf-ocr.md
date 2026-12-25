@@ -12,23 +12,33 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/ocr"
 ---
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
+
 ## PDF
 
 パスワード付きの PDF にも対応しています。
 
 - **PDF からテキストを抽出**（Extract text from PDF）：全ページ、1ページ、範囲を指定して文字を取り出します。表のような配置に合わせて読み取る設定もあります。
+  {% include shot.html file="features/pdf/01-extract-text-from-pdf.webp" alt="「PDF からテキストを抽出」の設定画面" w="582" h="394" %}
 - **PDF からテーブルを抽出する**（Extract tables from PDF）：表を見つけて取り出します。ページをまたぐ表を1つにまとめられます。OCR は使わないので、スキャンした画像の PDF からは取り出せません。
+  {% include shot.html file="features/pdf/02-extract-tables-from-pdf.webp" alt="「PDF からテーブルを抽出する」の設定画面" w="582" h="394" %}
 - **PDF から画像を抽出**（Extract images from PDF）：画像を PNG で保存します。
+  {% include shot.html file="features/pdf/03-extract-images-from-pdf.webp" alt="「PDF から画像を抽出」の設定画面" w="582" h="429" %}
 - **新しい PDF ファイルへの PDF ファイル ページの抽出**（Extract PDF file pages to new PDF file）：`1,3,17-24` のように選んだページだけで、新しい PDF を作ります。
+  {% include shot.html file="features/pdf/04-extract-pdf-file-pages-to-new-pdf-file.webp" alt="「新しい PDF ファイルへの PDF ファイル ページの抽出」の設定画面" w="582" h="465" %}
 - **PDF ファイルを統合**（Merge PDF files）：複数の PDF を1つにまとめます。元の PDF のしおりは残りません。保存先に元のファイルを指定すると、元のファイルが消えることがあるので避けてください。
+  {% include shot.html file="features/pdf/05-merge-pdf-files.webp" alt="「PDF ファイルを統合」の設定画面" w="582" h="417" %}
 
 ## OCR
 
 文字の読み取りはすべて PC の中で行われ、クラウドにはつながりません。
 
 - **OCR を使ってテキストを抽出**（Extract text with OCR）：画面、手前のウィンドウ、画像ファイルから文字を読み取ります。範囲を絞ることもできます。
+  {% include shot.html file="features/ocr/03-extract-text-with-ocr.webp" alt="「OCR を使ってテキストを抽出」の設定画面" w="582" h="417" %}
 - **テキストが画面に表示される場合 (OCR)**（If text on screen (OCR)）：画面に指定した文字があるかどうかで処理を分けます。
+  {% include shot.html file="features/ocr/02-if-text-on-screen-ocr.webp" alt="「テキストが画面に表示される場合 (OCR)」の設定画面" w="582" h="559" %}
 - **テキストが画面に表示されるまで待機 (OCR)**（Wait for text on screen (OCR)）：指定した文字が画面に現れるか消えるまで待ちます。
+  {% include shot.html file="features/ocr/01-wait-for-text-on-screen-ocr.webp" alt="「テキストが画面に表示されるまで待機 (OCR)」の設定画面" w="582" h="606" %}
 
 エンジンは2種類から選びます。
 
