@@ -51,6 +51,10 @@ collections:
   features:
     output: true
     permalink: /features/:name/
+  # 逆引きレシピ。/recipes/ のページにだけ並べます。
+  recipes:
+    output: true
+    permalink: /recipes/:name/
   # 英語版。日本語の記事と同じファイル名で置くと、日本語版と英語版が互いにリンクします。
   en_news:
     output: true

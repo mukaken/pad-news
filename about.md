@@ -11,6 +11,7 @@ PAD News は、Power Automate for desktop（PAD）の新しいバージョンや
 - PAD のリリースノート（新機能、改善、修正）
 - Microsoft Power Platform 公式ブログのうち、PAD やデスクトップフローに関係する記事
 - Microsoft Learn のドキュメント更新やロードマップの動き
+- PAD の機能一覧と、やりたいことから探せる逆引きレシピ
 
 ## 情報の扱い
 

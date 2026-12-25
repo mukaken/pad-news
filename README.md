@@ -15,6 +15,8 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `archive.html` | 過去の記事（11本目より前）。記事を足すと自動で移ります |
 | `_features/` | PAD の機能一覧の記事。ニュースとは別で、トップや過去の記事には出ません |
 | `features.html` | 機能一覧の記事を並べるページ（`/features/`） |
+| `_recipes/` | 逆引きレシピの記事。ニュースとは別で、トップや過去の記事には出ません |
+| `recipes.html` | 逆引きレシピを分野ごとに並べるページ（`/recipes/`） |
 | `categories.html` `about.md` `404.html` | 分類ページ、このサイトについて、404 |
 | `_en_news/` `_en_features/` | 英語版の記事。日本語の記事と同じファイル名です |
 | `en/` | 英語版の固定ページと RSS（`/en/`） |
