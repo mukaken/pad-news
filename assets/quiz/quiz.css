@@ -14,6 +14,7 @@ body:has(#quiz) .wrap { max-width: 1160px; }
 #quiz button { cursor:pointer;min-height:44px;border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:6px 14px }
 #quiz button:hover { border-color:var(--blue) }
 #quiz :focus-visible { outline:3px solid var(--blue);outline-offset:2px }
+#quiz article:focus { outline:none }
 #quiz button.next { background:var(--blue);color:var(--on);border-color:var(--blue);font-weight:700 }
 #quiz button[aria-pressed=true] { background:var(--blue);color:var(--on);border-color:var(--blue) }
 #quiz .filters { background: var(--zone); border-radius: 8px; padding: 10px 14px; margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: end; }
@@ -83,7 +84,6 @@ body:has(#quiz) .wrap { max-width: 1160px; }
 @media(max-width:600px) {
   #quiz .filters label { flex:1 1 calc(50% - 6px) }
   #quiz .bar button { flex:1 1 40% }
-  #quiz .bar { position:sticky;bottom:0;background:var(--panel);padding-block:10px;border-top:1px solid var(--line) }
   #quiz h2 { font-size:18px }
 
 }
