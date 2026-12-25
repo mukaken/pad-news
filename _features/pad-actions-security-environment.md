@@ -26,7 +26,7 @@ sources:
 
 - **AES でテキストを暗号化**（Encrypt text with AES）：文字を暗号化します。
 - **AES でテキストを解読する**（Decrypt text with AES）：暗号化した文字を元に戻します。
-- **AES でファイルから暗号化**（Encrypt from file with AES）：ファイルの中身を暗号化した文字に変えます。
+- **AES でファイルから暗号化**（Encrypt from file with AES）：テキストファイルの中身を、暗号化した文字に変えます。
 - **AES でファイルに解読する**（Decrypt to file with AES）：暗号化した文字を元に戻し、ファイルに保存します。
 - **テキストをハッシュ化します**（Hash text）：文字のハッシュ値を求めます。
 - **ファイルをハッシュ化します**（Hash from file）：ファイルのハッシュ値を求めます。中身が変わっていないかの確認に使えます。

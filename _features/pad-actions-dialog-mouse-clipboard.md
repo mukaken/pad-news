@@ -40,7 +40,7 @@ sources:
 - **キーを押す/離す**（Press or release key）：Ctrl、Alt、Shift、Win を押したままにするか、離します。
 - **キーの状態を設定**（Set key state）：Caps Lock、Num Lock、Scroll Lock をオンかオフにします。
 - **ショートカット キーを待機**（Wait for shortcut key）：決めたショートカットキーが押されるまで待ちます。
-- **入力のブロック**（Block Input）：フローが動いている間、人のマウスとキーボードの操作を止めます。管理者としての実行が必要です。
+- **入力のブロック**（Block Input）：人のマウスとキーボードの操作を止めるか、止めたのを解除します。フローの操作を邪魔されたくないときに使います。管理者としての実行が必要です。
 - **キーボード識別子を取得する**（Get keyboard identifier）：今のキーボード配列の番号を取得します。
 - **キーボード識別子の設定**（Set keyboard identifier）：キーボード配列を切り替えます。
 

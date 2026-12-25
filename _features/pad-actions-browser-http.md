@@ -10,16 +10,18 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/webautomation"
   - title: "HTTPのアクション リファレンス（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/web"
+  - title: "拡張機能の Manifest V3 への移行（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/manifest"
 ---
 
-最初に「起動」のアクションでブラウザーを開き、できたブラウザーの変数をあとのアクションに渡します。操作の方法は、Power Automate の拡張機能（既定）と WebDriver の2つです。
+最初に「起動」のアクションでブラウザーを開き、できたブラウザーの変数をあとのアクションに渡します。操作の方法は、Power Automate の拡張機能（既定）と WebDriver の2つです。WebDriver は Internet Explorer では使えず、つなげるのはフローが起動したブラウザーだけです。
 
 ## ブラウザーを開く・閉じる・移動する
 
 - **新しい Microsoft Edge を起動**（Launch new Microsoft Edge）：Edge を開くか、開いている Edge に接続します。
 - **新しい Chrome を起動する**（Launch new Chrome）：Chrome を開くか、開いている Chrome に接続します。
 - **新しい Firefox を起動する**（Launch new Firefox）：Firefox を開くか、開いている Firefox に接続します。
-- **新しい Internet Explorer を起動**（Launch new Internet Explorer）：Internet Explorer か、内蔵の「オートメーション ブラウザー」を開きます。オートメーション ブラウザーは段階的に廃止される予定なので、新しく作るなら Edge が無難です。
+- **新しい Internet Explorer を起動**（Launch new Internet Explorer）：Internet Explorer か、内蔵の「オートメーション ブラウザー」を開きます。オートメーション ブラウザーは12〜18か月かけて取り除かれる予定なので、新しく作るなら Edge が無難です。
 - **新しいタブを作成**（Create new tab）：開いているブラウザーに、指定した URL のタブを足します。
 - **Web ページに移動**（Go to web page）：指定した URL へ移動します。戻る、進む、再読み込みもできます。
 - **Web ブラウザーを閉じる**（Close web browser）：ブラウザーを閉じます。
@@ -35,7 +37,7 @@ sources:
 - **Web ページのラジオ ボタンを選択します**（Select radio button on web page）：ラジオボタンを選びます。
 - **Web ページでドロップ ダウン リストの値を設定します**（Set drop-down list value on web page）：一覧から名前か番号で項目を選びます。
 - **Web ページの要素にマウスをポイント**（Hover mouse over element on web page）：部品の上にマウスを乗せます。
-- **Web ページで JavaScript 関数を実行**（Run JavaScript function on web page）：ページの中で JavaScript の関数を動かし、戻り値を受け取ります。
+- **Web ページで JavaScript 関数を実行**（Run JavaScript function on web page）：ページの中で JavaScript の関数を動かし、戻り値を受け取ります。Firefox では使えません。
 
 ## ページを読み取る・待つ
 

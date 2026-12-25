@@ -10,13 +10,15 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/uiautomation"
   - title: "トリガーのアクション リファレンス（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/triggers"
+  - title: "UI アクセスの有効化（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/enable-ui-access"
 ---
 
-デスクトップアプリを、人の代わりに操作するグループです。ボタンや入力欄は「UI 要素」として取り込んで使います。管理者として動いているアプリを操作するときは、Power Automate も管理者として起動してください。
+デスクトップアプリを、人の代わりに操作するグループです。ボタンや入力欄は「UI 要素」として取り込んで使います。管理者として動いているアプリを操作するときは、Power Automate も管理者として起動するか、2.68 以降なら UI アクセスを有効にします。
 
 ## ウィンドウの操作
 
-対象のウィンドウは、UI 要素、ウィンドウの番号（ハンドル）、タイトルやクラス名のどれかで指定します。
+「ウィンドウの取得」のほかは、対象のウィンドウを UI 要素、ウィンドウの番号（ハンドル）、タイトルやクラス名のどれかで指定します。
 
 - **ウィンドウの取得**（Get window）：特定のウィンドウか、手前にあるウィンドウをつかみ、あとのアクションで使えるようにします。
 - **ウィンドウにフォーカスする**（Focus window）：ウィンドウを手前に出します。
@@ -52,7 +54,7 @@ sources:
 - **ウィンドウにある選択済みラジオ ボタンを取得する**（Get selected radio button in window）：選ばれているラジオボタンの名前か、1つの状態を取得します。
 - **ウィンドウからデータを抽出する**（Extract data from window）：単独の値、リスト、表を取り出し、変数か Excel に入れます。
 - **テーブルからデータを抽出する**（Extract data from table）：表やグリッドの中身を、データテーブルか Excel に取り出します。
-- **UI 要素のスクリーンショットを取得する**（Take screenshot of UI element）：指定した部品だけを画像にして保存します。
+- **UI 要素のスクリーンショットを取得する**（Take screenshot of UI element）：指定した部品だけを画像にして、クリップボード（既定）かファイルに保存します。
 
 ## 待つ・分ける
 

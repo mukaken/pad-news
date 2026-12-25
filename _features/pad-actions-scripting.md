@@ -27,7 +27,7 @@ sources:
 - **Python スクリプトの実行**（Run Python script）：Python を実行し、`print` の出力を受け取ります。内蔵の 2.7 と 3.4 のほか、2607 からは自分で入れた CPython 3.7 以降も使えます。
 - **.NET スクリプト実行**（Run .NET script）：C# か VB.NET のコードを実行します。入出力のパラメーターを自分で決められ、DLL も読み込めます。
 
-PowerShell、VBScript、DOS、Python、JavaScript のアクションでは、やりたいことを文章で書いて Copilot にコードを作らせる機能もあります。使えるのは一部のリージョンの、職場または学校アカウントです。
+PowerShell、VBScript、DOS、Python、JavaScript のアクションでは、やりたいことを文章で書いて Copilot にコードを作らせる機能もあります。使えるのは日本を含む18の国と地域の環境で、職場または学校アカウントが必要です。
 
 ## CMD セッション（CMD session）
 
@@ -43,7 +43,7 @@ PowerShell、VBScript、DOS、Python、JavaScript のアクションでは、や
 
 メインフレームや AS/400（IBM i）の端末ソフトを操作します。接続方法は Micro Focus Reflection と HLLAPI の2つです。閉じ忘れると次につながらない端末ソフトもあるので、最後に必ずセッションを閉じます。
 
-- **ターミナル セッションを開きます**（Open terminal session）：端末ソフトにつなぎます。開いているセッションに接続することもできます。
+- **ターミナル セッションを開きます**（Open terminal session）：端末ソフトにつなぎます。HLLAPI の場合は、先に端末ソフトを起動しておきます。開いているセッションに接続することもできます。
 - **ターミナル セッションを閉じます**（Close terminal session）：つないだセッションを閉じます。
 - **ターミナル セッションでカーソルを移動**（Move cursor on terminal session）：行と列を指定してカーソルを動かします。
 - **ターミナル セッションからテキストを取得**（Get text from terminal session）：項目、画面全体、カーソル位置、指定した位置のどれかから文字を読み取ります。

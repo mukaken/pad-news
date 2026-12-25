@@ -22,6 +22,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/natural-language-powerfx"
   - title: "予約語（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/reserved-keywords"
+  - title: "Power Automate for desktop 2612 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2612"
 ---
 
 ## 変数の種類
@@ -35,7 +37,7 @@ sources:
 
 - 検索、名前の変更、使っている場所の検索、ピン留め、種類での絞り込みができます。
 - **機密**の印を付けると、デバッグ中の値が隠れます。別の変数に移した値には引き継がれません。
-- **既定値**を決めておくと、値がないときに使われます。2606 で加わりました。
+- **既定値**をフロー変数に決めておくと、ほかに値が入っていないときに使われます。2606 で加わりました。途中のアクションから、既定値を使って動かすこともできます（Alt + F5）。
 - デバッグで止めている間に、値を書き換えられます。
 - 値をダブルクリックすると、表やカスタムオブジェクトの中身を開いて見られます。
 
@@ -97,10 +99,11 @@ sources:
 - **比較**：`=` `<>` `<` `<=` `>` `>=`
 - **論理**：`AND` `OR` `NOT`。例：`%Index = 1 OR Index = 2%`
 - **関数**：`StartsWith`、`NotStartsWith`、`EndsWith`、`NotEndsWith`、`Contains`、`NotContains`、`IsEmpty`、`IsNotEmpty`。前の6つは、3つ目の値で大文字と小文字の違いを無視するかを決めます。
+- **カスタムオブジェクトの関数**：`GetKeys` は項目名を、`GetValues` は値を、リストで取り出します。2612 で加わりました。
 
 ## Power Fx
 
-Excel の数式に似た、Power Platform 共通の式です。フローを作るときに「Power Fx を有効にする」をオンにして使います。いつもの式とは、次の点が違います。
+Excel の数式に似た、Power Platform 共通の式です。フローを作るときに「Power Fx を有効にする」をオンにして使います。2612 からは、オンにしていないフローでも、専用のアクション（Evaluate Power Fx expression）で Power Fx の式を計算できます。いつもの式とは、次の点が違います。
 
 - 式は `=` で始めます。
 - リストの番号は 1 から始まります。

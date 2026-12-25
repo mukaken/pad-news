@@ -10,7 +10,7 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/sap"
 ---
 
-SAP GUI 7.50 以降が必要です。画面の部品は、SAP が付けている ID で指定します。1つの SAP システムで同時に開けるセッションは6つまでです。
+SAP GUI 7.50 以降が必要です。動かないときは、[SAP GUI のスクリプトを有効にする公式の手順](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/sap-gui-scripting-configuration)を確かめてください。画面の部品は、SAP が付けている ID で指定します。1つの SAP システムで同時に開けるセッションは6つまでです。
 
 ## つなぐ・閉じる
 
@@ -32,4 +32,4 @@ SAP GUI 7.50 以降が必要です。画面の部品は、SAP が付けている
 - **SAP テキスト フィールド要素に入力する**（Populate SAP text field in element）：入力欄に文字を入れます。
 - **SAP UI 要素の詳細を取得する**（Get details of SAP UI element）：部品の文字や属性の値を取得します。
 
-SAP の内蔵ブラウザーで開く画面（Web Dynpro）は、これらのアクションでは操作できません。公式では、普通のブラウザーで開いて[ブラウザー自動化]({{ '/features/pad-actions-browser-http/' | relative_url }})のアクションを使う方法が案内されています。
+SAP の内蔵ブラウザーで開く画面（Web Dynpro）は、これらのアクションでも、UI オートメーションやブラウザー自動化のアクションでも操作できません。公式では、そのページを普通のブラウザーで直接開いて[ブラウザー自動化]({{ '/features/pad-actions-browser-http/' | relative_url }})のアクションを使う方法が案内されています。

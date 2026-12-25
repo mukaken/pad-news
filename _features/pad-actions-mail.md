@@ -12,11 +12,13 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/outlook"
   - title: "Exchange Serverのアクション リファレンス（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/exchange"
+  - title: "Exchange Online の基本認証の廃止（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online"
 ---
 
 メールを扱うグループは3つあります。どのメールを使うかで選びます。
 
-- **メール**：IMAP と SMTP に対応したメール全般
+- **メール**：ユーザー名とパスワードで IMAP・SMTP サーバーにつなげるメール。Microsoft 365（Exchange Online）は、パスワードだけでの IMAP の利用を廃止しています。
 - **Outlook**：PC に入っている従来の Outlook アプリ
 - **Exchange Server**：社内に置いた Exchange サーバー
 

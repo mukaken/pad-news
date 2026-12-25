@@ -24,6 +24,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/getting-started-org"
   - title: "Dataverse データベースの作成（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-database"
+  - title: "AI Builder クレジットの終了（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/ai-builder/endofaibcredits"
 ---
 
 Power Automate for desktop（PAD）は、Windows の操作を自動化するアプリです。Windows 11 には最初から入っています。Web ページ、デスクトップアプリ、Excel、ファイル、メールなどの操作を「デスクトップフロー」として組み立て、くり返し実行できます。
@@ -81,7 +83,7 @@ Power Automate for desktop（PAD）は、Windows の操作を自動化するア�
 
 - **Power Automate Premium**：無人実行とホスト型 RPA を除く、プレミアムの機能が使えます。
 - **Power Automate Process**：人がいない状態で動かす「無人実行」に必要です。
-- **AI Builder**：追加で購入します。Premium にも一定量のクレジットが付きます。
+- **AI Builder**：使った分だけクレジットを消費します。以前は専用のクレジットを追加で買え、Premium にも付いていましたが、2026年11月1日で終わりました。すでに持っている分は契約期間の終わりまで使え、そのあとは Copilot クレジットが必要です。
 - **従量課金**：Azure の契約を使い、使った分だけ支払います。
 - **試用版**：90日間使えます。
 

@@ -16,12 +16,14 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/install-browser-extensions"
   - title: "Manifest V3 への移行（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/manifest"
-  - title: "更新と以前のバージョンへの戻し方（Microsoft Learn・英語）"
+  - title: "更新と、以前のバージョンの扱い（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/update_power_automate"
   - title: "プロキシの設定（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/proxy-settings"
   - title: "管理者権限での実行（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/run-power-automate-elevated-rights"
+  - title: "UI アクセスの有効化（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/enable-ui-access"
 ---
 
 ## 2つの入れ方
@@ -55,7 +57,7 @@ Edge、Chrome、Firefox を操作するには、Power Automate の拡張機能�
 
 - Edge と Chrome では、バックグラウンドでアプリを動かし続ける設定をオフにするよう案内されています。
 - 2.27 以降は、新しい仕組み（Manifest V3）の拡張機能を使います。古い拡張機能は「Legacy」と付いたものです。
-- 「Web ページで JavaScript 関数を実行」を使うには、ブラウザーの開発者向けの設定を有効にする必要があります。
+- 「Web ページで JavaScript 関数を実行」は、会社のポリシーなどでブラウザーの開発者ツールが無効にされていると動きません。Firefox では使えません。
 
 ## WebDriver
 
@@ -64,4 +66,4 @@ Edge、Chrome、Firefox を操作するには、Power Automate の拡張機能�
 ## そのほかの準備
 
 - **プロキシ**：会社のプロキシを使う設定と、使わない設定があります。
-- **管理者としての実行**：管理者権限で動くアプリや、守られたフォルダーを扱うときは、Power Automate も管理者として起動します。
+- **管理者としての実行**：管理者権限で動くアプリや、守られたフォルダーを扱うときは、Power Automate も管理者として起動します。2.68 からは、レジストリの設定（UI アクセス）で、管理者として起動しなくても、管理者権限で動くアプリを操作できます。2.72 からは、フローを管理者の権限で動かす設定もあります。どちらも既定ではオフです。

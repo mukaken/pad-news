@@ -40,7 +40,7 @@ sources:
 
 ### Copilot による記録（非推奨）
 
-話しながら操作してフローを作る機能（Record with Copilot）は、廃止されて使えなくなりました。公式では、文章からフローを作る Copilot か、Copilot Studio のコンピューター操作の機能が代わりとして案内されています。
+話しながら操作してフローを作る機能（Record with Copilot）は、廃止されて使えなくなりました。公式では、文章からフローを作る Copilot（プレビュー、米国の環境だけ）か、Copilot Studio のコンピューター操作の機能が代わりとして案内されています。
 
 ## デスクトップアプリの自動化
 
@@ -56,5 +56,5 @@ sources:
 
 - **対応**：Citrix Desktop、Citrix Virtual Apps、Windows のリモートデスクトップ（RDP）、RemoteApp など
 - **準備**：リモート先に「仮想デスクトップ用の Power Automate エージェント」を入れて、動かしておきます。手元の PAD とバージョンをそろえます。
-- **使えない組み合わせ**：Microsoft Store 版の PAD、Windows Home
+- **使えない組み合わせ**：Windows Home。Microsoft Store 版の PAD もそのままでは使えず、公式は Microsoft Visual C++ 再頒布可能パッケージを入れる方法を案内しています。
 - **注意**：リモートのウィンドウを最小化すると、部品を見つけられません。取り込んだ部品は、取り込んだ相手のマシンに結び付きます。

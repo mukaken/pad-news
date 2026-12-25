@@ -26,6 +26,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-desktop-flows-pip"
   - title: "無人実行の画面解像度（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/set-screen-resolution-unattended-mode"
+  - title: "Power Automate for desktop 2607 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2607"
 ---
 
 ## 自分の PC で動かす
@@ -76,7 +78,7 @@ URL には、入力変数の値を付けることもできます。URL やショ
 
 ## たくさん動かす
 
-- **順番に動かす**：同じ PC で重なったフローは、優先度と時刻の順に待ちます。待てるのは12時間までです。
+- **順番に動かす**：同じ PC で重なったフローは、優先度と時刻の順に待ちます。待てるのは12時間までです（「サインインで接続」の接続では1時間まで）。
 - **同時に動かす**：Windows Server では、別々のユーザーで同時に動かせます。3つ以上を同時に動かすには、リモートデスクトップ サービス（RDS）が必要です。
 - **マシングループ**：複数の PC に仕事を振り分けます。くわしくは[マシンの記事]({{ '/features/pad-features-machines/' | relative_url }})へ。
 

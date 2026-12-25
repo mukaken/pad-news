@@ -20,6 +20,10 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/natural-language-powerfx"
   - title: "Copilot による記録（非推奨）（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-flow-using-ai-recorder"
+  - title: "スクリプトのアクション（コードを作る機能の地域）（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/scripting"
+  - title: "コンソール（説明文を作る機能の地域）（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/console"
 ---
 
 AI の機能は、使えるアカウントと地域が機能ごとに違います。個人の Microsoft アカウントでは使えません。変わりやすい部分なので、最新の条件は出典のページで確かめてください。
@@ -29,13 +33,13 @@ AI の機能は、使えるアカウントと地域が機能ごとに違いま�
 | 機能 | できること | 公式ページにある地域 |
 |---|---|---|
 | フローの作成（プレビュー） | 文章で説明したフローを作ります | 米国 |
-| 手順の追加（プレビュー） | 今のフローに、文章で説明したアクションを足します | 米国 |
+| 手順の追加と変更（プレビュー） | 今のフローに、文章で説明したアクションを足したり、フローを変えたりします（変更は 2605 から） | 米国 |
 | 質問への回答 | PAD の使い方に答え、公式の説明へ案内します | 日本を含む18の国と地域 |
 | アクションとサブフローの要約 | 選んだ部分が何をしているかを文章にします | 質問への回答と同じ |
-| スクリプトの作成 | PowerShell や Python などのコードを書きます | 一部の地域 |
+| スクリプトの作成 | PowerShell や Python などのコードを書きます | 質問への回答と同じ |
 | SQL の作成（プレビュー） | SQL を書きます | 米国 |
 | Power Fx の式の作成（プレビュー） | 式を書きます | 米国 |
-| フローの説明の作成 | フローの中身から説明文を作ります | 出典に個別の記載なし |
+| フローの説明の作成 | フローの中身から説明文を作ります | 質問への回答と同じ |
 
 - 文章は英語が前提で、ほかの言語への対応は限られるとされています。
 - 作られた内容は、必ず人が確かめてから使います。
@@ -60,7 +64,7 @@ AI の機能は、使えるアカウントと地域が機能ごとに違いま�
 
 ## 終わる機能
 
-- **フローのエラーを修復**：実行中に Copilot がセレクターの直し方を提案するプレビュー機能です。廃止予定になりました。
+- **フローのエラーを修復**：実行中に Copilot がセレクターの直し方を提案するプレビュー機能です。廃止予定になり、自己修復に置き換わるとされています。
 - **Copilot による記録（Record with Copilot）**：もう使えません。
 
 ## AI を使うアクション

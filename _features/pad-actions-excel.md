@@ -46,7 +46,7 @@ PAD でいちばんアクションの数が多いグループです。最初に�
 
 ## 読み書き
 
-- **Excel ワークシートから読み取る**（Read from Excel worksheet）：1つのセル、範囲、選択した部分、シート全体のどれかを読み取ります。範囲はデータテーブルになります。型どおりの値、ただの文字、見た目どおりの文字から読み取り方を選べます。
+- **Excel ワークシートから読み取る**（Read from Excel worksheet）：1つのセル、範囲、選択した部分、シート全体のどれかを読み取ります。範囲はデータテーブルになります。読み取り方は「入力された値」（値の型のまま）、「プレーン テキスト」、「書式設定されたテキスト値」の3つから選べます。
   {% include shot.html file="features/excel/13-read-from-excel-worksheet.webp" alt="「Excel ワークシートから読み取る」の設定画面" w="618" h="494" %}
 - **Excel ワークシートに書き込む**（Write to Excel worksheet）：セルに値を書きます。データテーブルを渡すと右と下へ、リストを渡すと下へ、続けて書き込みます。
   {% include shot.html file="features/excel/14-write-to-excel-worksheet.webp" alt="「Excel ワークシートに書き込む」の設定画面" w="618" h="468" %}

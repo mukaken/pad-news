@@ -14,6 +14,10 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/database"
   - title: "Power Automate for desktop 2607 リリースノート（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2607"
+  - title: "Power Automate for desktop 2609 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2609"
+  - title: "Power Automate for desktop 2611 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2611"
 ---
 
 どのグループも、最初に「起動」か「開く」のアクションで対象をつかみ、最後に閉じます。
@@ -33,17 +37,17 @@ Word 2013 以降が必要です。OneDrive や SharePoint と同期している�
 
 ## Access
 
-Access 2013 以降が必要です。表、クエリ、マクロの名前は、データベースの中の名前とぴったり合わせます。
+Access 2013 以降が必要です。表、クエリ、マクロの名前は、データベースの中の名前とぴったり合わせます。テーブルの読み取りとクエリの実行では、添付ファイルやバイナリの列は取得できません。
 
 - **Access を起動します**（Launch Access）：データベースを開きます。パスワードや排他モードも指定できます。
-- **Access テーブルを読み取ります**（Read Access table）：表の中身を読み取ります。添付ファイルやバイナリの列は読めません。
+- **Access テーブルを読み取ります**（Read Access table）：表の中身を読み取ります。
 - **Access クエリを実行します**（Run Access query）：保存してある選択クエリかアクションクエリを実行し、結果か変わった行数を受け取ります。
 - **Access マクロを実行します**（Run Access macro）：保存してあるマクロを実行します。VBA のマクロにも対応しています。
 - **Access を閉じる**（Close Access）：データベースを閉じます。変更を保存するかを選べます。
 
 ## データベース（Database）
 
-- **SQL 接続を開く**（Open SQL connection）：データベースにつなぎます。OLE DB と ODBC のほか、リリースノートによると 2609 で Oracle、2611 で SQL Server への直接接続が加わりました。OLE DB と ODBC では64ビットのドライバーが必要です。
+- **SQL 接続を開く**（Open SQL connection）：データベースにつなぎます。接続の種類は OLE DB/ODBC（既定）、Oracle、SQL Server から選べます。Oracle は 2609、SQL Server は 2611 で加わりました。OLE DB と ODBC では64ビットのドライバー、Oracle では自分で用意するクライアントライブラリが必要です。
 - **SQL ステートメントの実行**（Execute SQL statement）：SQL を実行し、結果をデータテーブルで受け取ります。待ち時間の上限は既定で30秒です。Copilot に SQL を書かせる機能（プレビュー）は、米国の環境だけで使えます。
 - **SQL 接続を閉じる**（Close SQL connection）：接続を閉じます。
 
