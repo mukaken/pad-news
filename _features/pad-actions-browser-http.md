@@ -18,21 +18,33 @@ sources:
 
 画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
 
+「試した設定」と「結果」は、2026年12月25日に、バージョン 2612（11.2612.152.0）で実際に動かした記録です。主な設定だけを書いています。書いてある設定で動いたことを示すもので、ほかの選択肢は、ほとんど試していません。値は試験用で、文字の値には、ファイルから変数に読み込んで渡したものもあります。この記録がないアクションは、確認が済んでいないだけで、動かないという意味ではありません。
+
 ## ブラウザーを開く・閉じる・移動する
 
 - **新しい Microsoft Edge を起動**（Launch new Microsoft Edge）：Edge を開くか、開いている Edge に接続します。
+  <span class="tested"><b>試した設定：</b>新しいインスタンス（既定）、`https://example.com/`、ブラウザー拡張機能で操作（既定）</span>
+  <span class="tested"><b>結果：</b>Edge が開き、ブラウザーの変数ができた。</span>
   {% include shot.html file="features/browser-automation/06-launch-new-microsoft-edge.webp" alt="「新しい Microsoft Edge を起動」の設定画面" w="582" h="471" %}
 - **新しい Chrome を起動する**（Launch new Chrome）：Chrome を開くか、開いている Chrome に接続します。
   {% include shot.html file="features/browser-automation/05-launch-new-chrome.webp" alt="「新しい Chrome を起動する」の設定画面" w="582" h="471" %}
 - **新しい Firefox を起動する**（Launch new Firefox）：Firefox を開くか、開いている Firefox に接続します。
   {% include shot.html file="features/browser-automation/04-launch-new-firefox.webp" alt="「新しい Firefox を起動する」の設定画面" w="582" h="471" %}
 - **新しい Internet Explorer を起動**（Launch new Internet Explorer）：Internet Explorer か、内蔵の「オートメーション ブラウザー」を開きます。オートメーション ブラウザーは廃止予定です。公式は2026年3月に、12〜18か月後の版で取り除く予定と案内しました（時期は変わることがあります）。取り除かれると、使っているフローは動かなくなります。新しいフローでは使わず、今あるフローも Edge（IE モード）などに移します。
+  <span class="tested"><b>試した設定：</b>オートメーション ブラウザー（既定は「新しい Internet Explorer を起動」）、`https://example.com/`</span>
+  <span class="tested"><b>結果：</b>PAD の専用ブラウザーで開き、ブラウザーの変数ができた。フローの行には警告の印が付いた。</span>
   {% include shot.html file="features/browser-automation/03-launch-new-internet-explorer.webp" alt="「新しい Internet Explorer を起動」の設定画面" w="582" h="423" %}
 - **新しいタブを作成**（Create new tab）：開いているブラウザーに、指定した URL のタブを足します。Edge、Chrome、Firefox で使えます。新しいタブは別の変数に入るので、そのタブを操作するときは新しい変数を使います。
+  <span class="tested"><b>試した設定：</b>`https://example.com/`</span>
+  <span class="tested"><b>結果：</b>新しいタブの変数ができた。</span>
   {% include shot.html file="features/browser-automation/07-create-new-tab.webp" alt="「新しいタブを作成」の設定画面" w="582" h="394" %}
 - **Web ページに移動**（Go to web page）：指定した URL へ移動します。戻る、進む、再読み込みもできます。
+  <span class="tested"><b>試した設定：</b>URL に移動（既定）、`https://example.com/`</span>
+  <span class="tested"><b>結果：</b>エラーなく終わった。</span>
   {% include shot.html file="features/browser-automation/08-go-to-web-page.webp" alt="「Web ページに移動」の設定画面" w="582" h="393" %}
 - **Web ブラウザーを閉じる**（Close web browser）：ブラウザーを閉じます。
+  <span class="tested"><b>試した設定：</b>タブが2つあるうちの1つを指定</span>
+  <span class="tested"><b>結果：</b>指定したタブだけが閉じ、ウィンドウは残った。</span>
   {% include shot.html file="features/browser-automation/13-close-web-browser.webp" alt="「Web ブラウザーを閉じる」の設定画面" w="582" h="393" %}
 
 ## ページを操作する
@@ -63,14 +75,22 @@ sources:
 - **Web ページからデータを抽出する**（Extract data from web page）：値、リスト、表を取り出し、変数か Excel に入れます。ページ送りをたどって、複数ページ分をまとめて取ることもできます。
   {% include shot.html file="features/browser-automation-web-data-extraction/01-extract-data-from-web-page.webp" alt="「Web ページからデータを抽出する」の設定画面" w="582" h="408" %}
 - **Web ページ上の詳細を取得します**（Get details of web page）：タイトル、本文、ソース、今の URL などを取得します。
+  <span class="tested"><b>試した設定：</b>Web ページのタイトル</span>
+  <span class="tested"><b>結果：</b>`Example Domain` が返った。</span>
   {% include shot.html file="features/browser-automation-web-data-extraction/02-get-details-of-web-page.webp" alt="「Web ページ上の詳細を取得します」の設定画面" w="582" h="393" %}
 - **Web ページ上の要素の詳細を取得します**（Get details of element on web page）：部品の文字や属性の値を取得します。
   {% include shot.html file="features/browser-automation-web-data-extraction/03-get-details-of-element-on-web-page.webp" alt="「Web ページ上の要素の詳細を取得します」の設定画面" w="582" h="393" %}
 - **Web ページのスクリーンショットを取得します**（Take screenshot of web page）：ページ全体か1つの部品を画像にして、クリップボード（既定）かファイルに保存します。
+  <span class="tested"><b>試した設定：</b>Web ページ全体（既定）、クリップボード（既定）</span>
+  <span class="tested"><b>結果：</b>エラーなく終わった。画像の中身は見ていない。</span>
   {% include shot.html file="features/browser-automation-web-data-extraction/04-take-screenshot-of-web-page.webp" alt="「Web ページのスクリーンショットを取得します」の設定画面" w="582" h="393" %}
 - **Web ページに次が含まれる場合**（If web page contains）：文字や部品があるかどうかで処理を分けます。
+  <span class="tested"><b>試した設定：</b>テキストを含む、`Example Domain`</span>
+  <span class="tested"><b>結果：</b>条件に合わないと判定された。この文字はページのタイトルで、本文には見当たらなかったためと思われる。条件に合う場合は試していない。</span>
   {% include shot.html file="features/browser-automation/01-if-web-page-contains.webp" alt="「Web ページに次が含まれる場合」の設定画面" w="582" h="395" %}
 - **Web ページのコンテンツを待機**（Wait for web page content）：文字や部品が現れるか消えるまで待ちます。
+  <span class="tested"><b>試した設定：</b>次のテキストを含む、本文にある `documentation`、タイムアウト エラーはオフ（既定）</span>
+  <span class="tested"><b>結果：</b>文字が見つかり、次へ進んだ。本文に見当たらない文字では、80秒以上待っても終わらなかった（既定では時間の上限がない）。</span>
   {% include shot.html file="features/browser-automation/02-wait-for-web-page-content.webp" alt="「Web ページのコンテンツを待機」の設定画面" w="582" h="442" %}
 
 ## HTTP
@@ -78,8 +98,12 @@ sources:
 ブラウザーを使わずに、Web 上のデータや API をやり取りします。NTLM 認証には対応していません。
 
 - **Web からダウンロードします**（Download from web）：URL からファイルや文字を取得します。
+  <span class="tested"><b>試した設定：</b>`https://example.com/`、GET（既定）、テキストを変数に入れる（既定）</span>
+  <span class="tested"><b>結果：</b>`<!doctype html>` で始まるページの内容が返った。</span>
   {% include shot.html file="features/http/02-download-from-web.webp" alt="「Web からダウンロードします」の設定画面" w="582" h="417" %}
 - **Web サービスを呼び出します**（Invoke web service）：REST などの API を呼び出します。GET や POST などのメソッド、ヘッダー、本文を指定でき、POST と PUT ではファイルの添付もできます。応答と状態コードが返ります。既定では、相手がエラーの応答を返してもアクションは成功として進みます。止めたいときは「エラー状態で失敗します」をオンにするか、状態コードで分岐します。
+  <span class="tested"><b>試した設定：</b>`https://example.com/`、GET（既定）</span>
+  <span class="tested"><b>結果：</b>状態コード 200 と、ページの内容、応答のヘッダーが返った。</span>
   {% include shot.html file="features/http/03-invoke-web-service.webp" alt="「Web サービスを呼び出します」の設定画面" w="582" h="689" %}
 - **SOAP Web サービスを呼び出す**（Invoke SOAP web service）：SOAP 形式の Web サービスを呼び出します。WSDL から要求の本文を組み立てる画面があります。
   {% include shot.html file="features/http/01-invoke-soap-web-service.webp" alt="「SOAP Web サービスを呼び出す」の設定画面" w="582" h="549" %}

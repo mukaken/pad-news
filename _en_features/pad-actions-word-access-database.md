@@ -79,12 +79,12 @@ This group was added in 2607. The list of actions on Learn doesn't have a page f
   {% include shot.html file="features/powerpoint/01-launch-powerpoint.webp" alt="Settings dialog of the Launch PowerPoint action, in Japanese" w="582" h="393" %}
 - **Attach to running PowerPoint**: Attaches to an open presentation.
   {% include shot.html file="features/powerpoint/07-attach-to-running-powerpoint.webp" alt="Settings dialog of the Attach to running PowerPoint action, in Japanese" w="582" h="393" %}
-- **Add PowerPoint slide**: Adds a slide.
-  {% include shot.html file="features/powerpoint/02-add-slide-to-powerpoint.webp" alt="Settings dialog of the Add PowerPoint slide action, in Japanese" w="582" h="393" %}
-- **Delete PowerPoint slide**: Deletes a slide.
-  {% include shot.html file="features/powerpoint/05-delete-slide-from-powerpoint.webp" alt="Settings dialog of the Delete PowerPoint slide action, in Japanese" w="582" h="393" %}
-- **Copy and paste PowerPoint slide**: Copies a slide. You can also copy it to another file.
-  {% include shot.html file="features/powerpoint/06-copy-and-paste-slide-in-powerpoint.webp" alt="Settings dialog of the Copy and paste PowerPoint slide action, in Japanese" w="582" h="393" %}
+- **Add slide to PowerPoint**: Adds a slide.
+  {% include shot.html file="features/powerpoint/02-add-slide-to-powerpoint.webp" alt="Settings dialog of the Add slide to PowerPoint action, in Japanese" w="582" h="393" %}
+- **Delete slide from PowerPoint**: Deletes a slide.
+  {% include shot.html file="features/powerpoint/05-delete-slide-from-powerpoint.webp" alt="Settings dialog of the Delete slide from PowerPoint action, in Japanese" w="582" h="393" %}
+- **Copy and paste slide in PowerPoint**: Copies a slide. You can also copy it to another file.
+  {% include shot.html file="features/powerpoint/06-copy-and-paste-slide-in-powerpoint.webp" alt="Settings dialog of the Copy and paste slide in PowerPoint action, in Japanese" w="582" h="393" %}
 - **Move PowerPoint slide**: Moves a slide.
   {% include shot.html file="features/powerpoint/08-move-powerpoint-slide.webp" alt="Settings dialog of the Move PowerPoint slide action, in Japanese" w="582" h="393" %}
 - **Read from PowerPoint**: Reads the contents of a slide.
@@ -96,4 +96,4 @@ This group was added in 2607. The list of actions on Learn doesn't have a page f
 - **Close PowerPoint**: Closes PowerPoint.
   {% include shot.html file="features/powerpoint/04-close-powerpoint.webp" alt="Settings dialog of the Close PowerPoint action, in Japanese" w="582" h="393" %}
 
-The English names of the PowerPoint actions are based on the app's internal names, and may differ slightly from what the app displays.
+The PowerPoint actions appear under these English names even in the Japanese version of the app.

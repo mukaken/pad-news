@@ -28,25 +28,43 @@ sources:
 
 画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
 
+「試した設定」と「結果」は、2026年12月25日に、バージョン 2612（11.2612.152.0）で実際に動かした記録です。主な設定だけを書いています。書いてある設定で動いたことを示すもので、ほかの選択肢は、ほとんど試していません。値は試験用で、文字の値には、ファイルから変数に読み込んで渡したものもあります。この記録がないアクションは、確認が済んでいないだけで、動かないという意味ではありません。
+
 ## 暗号化（Cryptography）
 
 暗号化は AES、ハッシュは SHA256、SHA384、SHA512 に対応しています。元に戻すときは、暗号化したときと同じキー、文字コード、キーの長さなどが必要です。ソルトや初期化ベクトルを使ったときは、出力された値も元に戻すのに使うので、保存しておきます。キーを設定画面に直接入力したときは、その PC でしか使えません。別の PC でフローを開いたら、入れ直してください。
 
 - **AES でテキストを暗号化**（Encrypt text with AES）：文字を暗号化します。
+  <span class="tested"><b>試した設定：</b>カンマだけのテキスト、キー `0`（変数で指定）、エンコードは Unicode（既定）</span>
+  <span class="tested"><b>結果：</b>暗号化した文字が返った。キーを変数で渡すと、フロー チェッカーに「安全でないパスワード セキュリティ」の警告が出る（実行はできる）。</span>
   {% include shot.html file="features/cryptography/01-encrypt-text-with-aes.webp" alt="「AES でテキストを暗号化」の設定画面" w="582" h="417" %}
 - **AES でテキストを解読する**（Decrypt text with AES）：暗号化した文字を元に戻します。
+  <span class="tested"><b>試した設定：</b>「AES でテキストを暗号化」の結果と、同じキー `0`</span>
+  <span class="tested"><b>結果：</b>元のテキストに戻った。</span>
   {% include shot.html file="features/cryptography/02-decrypt-text-with-aes.webp" alt="「AES でテキストを解読する」の設定画面" w="582" h="417" %}
 - **AES でファイルから暗号化**（Encrypt from file with AES）：テキストファイルの中身を、暗号化した文字に変えます。
+  <span class="tested"><b>試した設定：</b>テキストファイル、キー `44`、エンコードは Unicode（既定）</span>
+  <span class="tested"><b>結果：</b>暗号化した文字がテキストで返った。44文字のキーでは「ファイルを暗号化できませんでした」のエラーになった。</span>
   {% include shot.html file="features/cryptography/03-encrypt-from-file-with-aes.webp" alt="「AES でファイルから暗号化」の設定画面" w="582" h="417" %}
 - **AES でファイルに解読する**（Decrypt to file with AES）：暗号化した文字を元に戻し、ファイルに保存します。
+  <span class="tested"><b>試した設定：</b>暗号化したテキストと同じキー `44`、同じ名前があるときは連番を付ける（既定）</span>
+  <span class="tested"><b>結果：</b>名前に (2) が付いたファイルができ、中身は元と同じだった。</span>
   {% include shot.html file="features/cryptography/04-decrypt-to-file-with-aes.webp" alt="「AES でファイルに解読する」の設定画面" w="582" h="512" %}
 - **テキストをハッシュ化します**（Hash text）：文字のハッシュ値を求めます。
+  <span class="tested"><b>試した設定：</b>SHA256（既定）、エンコードは Unicode（既定）、テキスト `0`</span>
+  <span class="tested"><b>結果：</b>`5PYNCqbX` で始まる Base64 の文字が返った。</span>
   {% include shot.html file="features/cryptography/05-hash-text.webp" alt="「テキストをハッシュ化します」の設定画面" w="582" h="393" %}
 - **ファイルをハッシュ化します**（Hash from file）：ファイルのハッシュ値を求めます。中身が変わっていないかの確認に使えます。
+  <span class="tested"><b>試した設定：</b>SHA256（既定）、エンコードは Unicode（既定）、BOM 付きのテキストファイル</span>
+  <span class="tested"><b>結果：</b>`aQ7qaCHZ` で始まる Base64 の文字が返った。ファイル全体の SHA256 とは一致せず、ほかの道具で出した値と違うことがある。</span>
   {% include shot.html file="features/cryptography/06-hash-from-file.webp" alt="「ファイルをハッシュ化します」の設定画面" w="582" h="393" %}
 - **キーを使ってテキストをハッシュ化**（Hash text with key）：キー付きのハッシュ値（HMAC）を文字から求めます。
+  <span class="tested"><b>試した設定：</b>HMAC SHA256（既定）、テキスト `0`、キー `0`</span>
+  <span class="tested"><b>結果：</b>`wiHkf4M/` で始まる Base64 の文字が返った。</span>
   {% include shot.html file="features/cryptography/07-hash-text-with-key.webp" alt="「キーを使ってテキストをハッシュ化」の設定画面" w="582" h="429" %}
 - **キーを使ってファイルをハッシュ化**（Hash from file with key）：キー付きのハッシュ値（HMAC）をファイルから求めます。
+  <span class="tested"><b>試した設定：</b>HMAC SHA256（既定）、エンコードは Unicode（既定）</span>
+  <span class="tested"><b>結果：</b>`1IAAL6d8` で始まる Base64 の文字が返った。</span>
   {% include shot.html file="features/cryptography/08-hash-from-file-with-key.webp" alt="「キーを使ってファイルをハッシュ化」の設定画面" w="582" h="429" %}
 
 ## PGP 暗号化（PGP Cryptography）
@@ -71,12 +89,20 @@ sources:
 新しいグループなので、使えるバージョンに注意してください。1つ読み取るアクションは 2602、環境とフローの情報を取るアクションは 2609、まとめて読み取るアクションは 2610 で加わりました。
 
 - **環境変数を取得する**（Retrieve environment variable）：Power Platform の環境変数を1つ読み取ります。
+  <span class="tested"><b>試した設定：</b>環境に最初からある環境変数を1つ選択</span>
+  <span class="tested"><b>結果：</b>値の False が返った。</span>
   {% include shot.html file="features/power-automate-environment/04-get-environment-variable.webp" alt="「環境変数を取得する(1件)」の設定画面" w="582" h="393" %}
 - **環境変数を取得する**（Retrieve environment variables）：環境変数をまとめて読み取ります。日本語の表示名は1つ用のアクションと同じです。一部が失敗しても、取れた分だけ受け取る設定があります。
+  <span class="tested"><b>試した設定：</b>環境に最初からある環境変数を2つ選択</span>
+  <span class="tested"><b>結果：</b>2つの値が、1つのカスタム オブジェクトで返った。</span>
   {% include shot.html file="features/power-automate-environment/03-get-environment-variables.webp" alt="「環境変数を取得する(複数)」の設定画面" w="582" h="393" %}
 - **Get environment metadata**：今の環境の ID と名前を取得します。
+  <span class="tested"><b>試した設定：</b>設定なし</span>
+  <span class="tested"><b>結果：</b>環境の ID と名前が、テキストで返った。</span>
   {% include shot.html file="features/power-automate-environment/01-get-environment-metadata.webp" alt="「Get environment metadata」の設定画面" w="582" h="393" %}
 - **Get flow metadata**：今のフローの名前と ID、実行中のサブフロー名、実行 ID を取得します。通知やログに実行の情報を残すときに便利です。
+  <span class="tested"><b>試した設定：</b>設定なし</span>
+  <span class="tested"><b>結果：</b>フローの名前 `無題` と、フローの ID、実行の ID が返った。保存していないフローでも ID が入る。</span>
   {% include shot.html file="features/power-automate-environment/02-get-flow-metadata.webp" alt="「Get flow metadata」の設定画面" w="582" h="425" %}
 
 Windows の環境変数を扱うアクションは、[システムの記事]({{ '/features/pad-actions-system/' | relative_url }})にあります。名前が似ているので、取り違えに注意してください。

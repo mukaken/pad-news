@@ -88,6 +88,7 @@ html[lang="en"] body { line-height: 1.65; }
 .post-body h2 { font-size: 1.25rem; margin-top: 2em; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
 .post-body h3 { font-size: 1.05rem; margin-top: 1.6em; }
 .post-body li { margin: 4px 0; }
+.post-body .tested { display: block; color: var(--muted); font-size: .93rem; }
 .post-body .shot { display: block; max-width: 620px; margin: 8px 0 24px; }
 .post-body .shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
 @media (max-width: 600px) {

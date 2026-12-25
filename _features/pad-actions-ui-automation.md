@@ -22,23 +22,39 @@ sources:
 
 画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
 
+「試した設定」と「結果」は、2026年12月25日に、バージョン 2612（11.2612.152.0）で実際に動かした記録です。主な設定だけを書いています。書いてある設定で動いたことを示すもので、ほかの選択肢は、ほとんど試していません。値は試験用で、文字の値には、ファイルから変数に読み込んで渡したものもあります。この記録がないアクションは、確認が済んでいないだけで、動かないという意味ではありません。
+
 ## ウィンドウの操作
 
 「ウィンドウの取得」のほかは、対象のウィンドウを UI 要素、ウィンドウの番号（ハンドル）、タイトルやクラス名のどれかで指定します。
 
 - **ウィンドウの取得**（Get window）：特定のウィンドウか、手前にあるウィンドウをつかみ、あとのアクションで使えるようにします。
+  <span class="tested"><b>試した設定：</b>フォアグラウンド ウィンドウ</span>
+  <span class="tested"><b>結果：</b>ウィンドウのインスタンスと、`Power Automate` で始まるタイトルが返った。タイトルが返るのは、フォアグラウンド ウィンドウを選んだときだけ。</span>
   {% include shot.html file="features/ui-automation-windows/01-get-window.webp" alt="「ウィンドウの取得」の設定画面" w="582" h="419" %}
 - **ウィンドウにフォーカスする**（Focus window）：ウィンドウを手前に出します。
+  <span class="tested"><b>試した設定：</b>インスタンス/ハンドルごと</span>
+  <span class="tested"><b>結果：</b>エラーなく終わった。もともと手前にあるウィンドウなので、見た目は変わらない。インスタンスを空のまま保存すると「空にできません。」になった。</span>
   {% include shot.html file="features/ui-automation-windows/02-focus-window.webp" alt="「ウィンドウにフォーカスする」の設定画面" w="582" h="393" %}
 - **ウィンドウの状態の設定**（Set window state）：元のサイズ、最大化、最小化を切り替えます。
+  <span class="tested"><b>試した設定：</b>インスタンス/ハンドルごと、復元済み（既定）と最大化の2回</span>
+  <span class="tested"><b>結果：</b>どちらもエラーなく終わり、最後に最大化された。</span>
   {% include shot.html file="features/ui-automation-windows/03-set-window-state.webp" alt="「ウィンドウの状態の設定」の設定画面" w="582" h="393" %}
 - **ウィンドウの表示方法を設定する**（Set window visibility）：ウィンドウを隠す、または表示します。
+  <span class="tested"><b>試した設定：</b>インスタンス/ハンドルごと、表示</span>
+  <span class="tested"><b>結果：</b>エラーなく終わった。もともと見えているウィンドウなので、見た目は変わらない。非表示は試していない。</span>
   {% include shot.html file="features/ui-automation-windows/04-set-window-visibility.webp" alt="「ウィンドウの表示方法を設定する」の設定画面" w="582" h="393" %}
 - **ウィンドウの移動**（Move window）：指定した位置にウィンドウを動かします。
+  <span class="tested"><b>試した設定：</b>インスタンス/ハンドルごと、X 2、Y 2</span>
+  <span class="tested"><b>結果：</b>エラーなく終わった。移動した位置は目で見ていない。</span>
   {% include shot.html file="features/ui-automation-windows/05-move-window.webp" alt="「ウィンドウの移動」の設定画面" w="582" h="405" %}
 - **ウィンドウのサイズ変更**（Resize window）：幅と高さを指定してサイズを変えます。
+  <span class="tested"><b>試した設定：</b>インスタンス/ハンドルごと、幅 2、高さ 2</span>
+  <span class="tested"><b>結果：</b>エラーなく終わった。変わったあとの大きさは目で見ていない。</span>
   {% include shot.html file="features/ui-automation-windows/06-resize-window.webp" alt="「ウィンドウのサイズ変更」の設定画面" w="582" h="405" %}
 - **ウィンドウを閉じる**（Close window）：ウィンドウを閉じます。
+  <span class="tested"><b>試した設定：</b>タイトルやクラスごと、開いている画像のウィンドウ（一覧から選択）、クラスは空</span>
+  <span class="tested"><b>結果：</b>そのウィンドウが閉じた。クラスは空でも動いた。</span>
   {% include shot.html file="features/ui-automation-windows/07-close-window.webp" alt="「ウィンドウを閉じる」の設定画面" w="582" h="393" %}
 
 ## 画面の部品の操作
@@ -92,12 +108,16 @@ sources:
 ## 待つ・分ける
 
 - **ウィンドウが次の条件を満たす場合**（If window）：ウィンドウが開いているか、手前にあるかで処理を分けます。
+  <span class="tested"><b>試した設定：</b>インスタンス/ハンドルごと、開いている（既定）</span>
+  <span class="tested"><b>結果：</b>条件に合い、中のアクションが動いた。</span>
   {% include shot.html file="features/ui-automation/14-if-window.webp" alt="「ウィンドウが次の条件を満たす場合」の設定画面" w="620" h="346" %}
 - **ウィンドウが次を含む場合**（If window contains）：ウィンドウの中に文字や部品があるかどうかで処理を分けます。
   {% include shot.html file="features/ui-automation/02-if-window-contains.webp" alt="「ウィンドウが次を含む場合」の設定画面" w="582" h="393" %}
 - **画像が存在する場合**（If image）：画面に指定した画像があるかどうかで処理を分けます。
   {% include shot.html file="features/ui-automation/06-if-image.webp" alt="「画像が存在する場合」の設定画面" w="582" h="687" %}
 - **ウィンドウを待機する**（Wait for window）：ウィンドウが開く、閉じる、手前に出る、手前から外れるまで待ちます。
+  <span class="tested"><b>試した設定：</b>インスタンス/ハンドルごと、開く（既定）</span>
+  <span class="tested"><b>結果：</b>すでに開いているウィンドウなので、待たずに次へ進んだ。</span>
   {% include shot.html file="features/ui-automation/15-wait-for-window.webp" alt="「ウィンドウを待機する」の設定画面" w="582" h="401" %}
 - **ウィンドウ コンテンツを待機**（Wait for window content）：文字や部品が現れるか消えるまで待ちます。「UI 要素の状態を確認する」をオンにすると、部品が有効か無効になるまで待つこともできます。
   {% include shot.html file="features/ui-automation/01-wait-for-window-content.webp" alt="「ウィンドウ コンテンツを待機」の設定画面" w="582" h="395" %}

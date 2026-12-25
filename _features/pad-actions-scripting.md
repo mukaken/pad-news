@@ -22,6 +22,8 @@ sources:
 
 画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
 
+「試した設定」と「結果」は、2026年12月25日に、バージョン 2612（11.2612.152.0）で実際に動かした記録です。主な設定だけを書いています。書いてある設定で動いたことを示すもので、ほかの選択肢は、ほとんど試していません。値は試験用で、文字の値には、ファイルから変数に読み込んで渡したものもあります。この記録がないアクションは、確認が済んでいないだけで、動かないという意味ではありません。
+
 ## スクリプト（Scripting）
 
 スクリプトの中に `%変数名%` と書くと、実行の前にフローの変数の値に置き換わります。
@@ -46,14 +48,24 @@ PowerShell、VBScript、DOS、Python、JavaScript のアクションでは、や
 コマンドプロンプトを開いたままにして、続けて何度もやり取りしたいときに使います。
 
 - **CMD セッションを開く**（Open CMD session）：コマンドプロンプトのセッションを始めます。
+  <span class="tested"><b>試した設定：</b>作業ディレクトリは空欄（既定）、コード ページの変更はオフ（既定）</span>
+  <span class="tested"><b>結果：</b>セッションの変数ができた。</span>
   {% include shot.html file="features/cmd-session/01-open-cmd-session.webp" alt="「CMD セッションを開く」の設定画面" w="582" h="393" %}
 - **CMD セッションに書き込む**（Write to CMD session）：開いているセッションにコマンドを送ります。
+  <span class="tested"><b>試した設定：</b>カンマだけの文字、Enter を送る（既定）</span>
+  <span class="tested"><b>結果：</b>エラーなく終わった。何も起こさない文字で試したので、コマンドの結果は見ていない。</span>
   {% include shot.html file="features/cmd-session/03-write-to-cmd-session.webp" alt="「CMD セッションに書き込む」の設定画面" w="582" h="393" %}
 - **CMD セッションでテキストを待機**（Wait for text on CMD session）：指定した文字が出力に現れるまで待ちます。正規表現も使えます。
+  <span class="tested"><b>試した設定：</b>待機するテキスト `0`、正規表現はオフ（既定）</span>
+  <span class="tested"><b>結果：</b>開いた直後の表示にある文字なので、待たずに次へ進んだ。</span>
   {% include shot.html file="features/cmd-session/04-wait-for-text-on-cmd-session.webp" alt="「CMD セッションでテキストを待機」の設定画面" w="582" h="429" %}
 - **CMD セッションから読み取る**（Read from CMD session）：出力を読み取ります。エラーの出力を分けて受け取ることもできます。
+  <span class="tested"><b>試した設定：</b>出力とエラーを分けない（既定）</span>
+  <span class="tested"><b>結果：</b>`Microsoft Windo` で始まる、開いた直後の表示がテキストで取れた。</span>
   {% include shot.html file="features/cmd-session/02-read-from-cmd-session.webp" alt="「CMD セッションから読み取る」の設定画面" w="582" h="393" %}
 - **CMD セッションの終了**（Close CMD session）：セッションを閉じます。
+  <span class="tested"><b>試した設定：</b>開いておいたセッション</span>
+  <span class="tested"><b>結果：</b>エラーなく終わった。</span>
   {% include shot.html file="features/cmd-session/05-close-cmd-session.webp" alt="「CMD セッションの終了」の設定画面" w="620" h="295" %}
 
 ## ターミナル エミュレーション（Terminal emulation）

@@ -67,7 +67,7 @@ There are 17 actions that were announced in the release notes but don't appear i
 - [Variables (numbers, lists, data tables, and JSON)]({{ '/en/features/pad-actions-variables/' | relative_url }}): Filter list, Evaluate Power Fx expression
 - [UI automation and triggers]({{ '/en/features/pad-actions-ui-automation/' | relative_url }}): Get UI control, If virtual desktop available, Wait for virtual desktop
 - [Browser automation and HTTP]({{ '/en/features/pad-actions-browser-http/' | relative_url }}): Get web control
-- [Word, PowerPoint, Access, and databases]({{ '/en/features/pad-actions-word-access-database/' | relative_url }}): Launch PowerPoint, Attach to running PowerPoint, Add PowerPoint slide, Delete PowerPoint slide, Copy and paste PowerPoint slide, Move PowerPoint slide, Read from PowerPoint, Write to PowerPoint, Save PowerPoint, Close PowerPoint
+- [Word, PowerPoint, Access, and databases]({{ '/en/features/pad-actions-word-access-database/' | relative_url }}): Launch PowerPoint, Attach to running PowerPoint, Add slide to PowerPoint, Delete slide from PowerPoint, Copy and paste slide in PowerPoint, Move PowerPoint slide, Read from PowerPoint, Write to PowerPoint, Save PowerPoint, Close PowerPoint
 - [AI Builder, local LLM, and cognitive services]({{ '/en/features/pad-actions-ai/' | relative_url }}): Invoke Local LLM
 
 ## How names are written

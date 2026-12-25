@@ -73,7 +73,7 @@ In If, Else if, and Case, you can choose from 16 comparison operators, such as "
   {% include shot.html file="features/flow-control/12-get-last-error.webp" alt="Settings dialog of the Get last error action, in Japanese" w="658" h="314" %}
 - **Throw custom error**: Raises an error with a name and message that you define. You must place it inside "On block error". Add a custom error with the same name there to choose how to handle it.
   {% include shot.html file="features/flow-control/01-throw-custom-error.webp" alt="Settings dialog of the Throw custom error action, in Japanese" w="658" h="314" %}
-- **If safe stop requested**: Checks whether a safe stop has been requested and, if so, runs the actions inside. Use it when you want to clean up before the flow stops. "Stop the flow" is off by default, so the flow doesn't stop unless you turn it on or add a "Stop flow" action inside.
+- **If safe stop requested**: Checks whether a safe stop has been requested and, if so, runs the actions inside. Use it when you want to clean up before the flow stops. "Stop the flow" is on by default, so the flow stops after the actions inside finish.
   {% include shot.html file="features/flow-control/02-if-safe-stop-is-requested.webp" alt="Settings dialog of the If safe stop requested action, in Japanese" w="658" h="314" %}
 
 ## Run flow

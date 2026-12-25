@@ -67,7 +67,7 @@ Power Automate for desktop（PAD）でできることを、公式ドキュメン
 - [変数（数値・リスト・データテーブル・JSON）]({{ '/features/pad-actions-variables/' | relative_url }})：フィルター リスト（Filter list）、Power Fx 式を実行する（Evaluate Power Fx expression）
 - [UI オートメーションとトリガー]({{ '/features/pad-actions-ui-automation/' | relative_url }})：UI コントロールを取得（Get UI control）、仮想デスクトップが使用可能な場合（If virtual desktop available）、仮想デスクトップを待機する（Wait for virtual desktop）
 - [ブラウザー自動化と HTTP]({{ '/features/pad-actions-browser-http/' | relative_url }})：Web コントロールを取得（Get web control）
-- [Word・PowerPoint・Access・データベース]({{ '/features/pad-actions-word-access-database/' | relative_url }})：Launch PowerPoint、Attach to running PowerPoint、Add PowerPoint slide、Delete PowerPoint slide、Copy and paste PowerPoint slide、Move PowerPoint slide、Read from PowerPoint、Write to PowerPoint、Save PowerPoint、Close PowerPoint
+- [Word・PowerPoint・Access・データベース]({{ '/features/pad-actions-word-access-database/' | relative_url }})：Launch PowerPoint、Attach to running PowerPoint、Add slide to PowerPoint、Delete slide from PowerPoint、Copy and paste slide in PowerPoint、Move PowerPoint slide、Read from PowerPoint、Write to PowerPoint、Save PowerPoint、Close PowerPoint
 - [AI Builder・ローカル LLM・コグニティブ]({{ '/features/pad-actions-ai/' | relative_url }})：Invoke Local LLM
 
 ## 名前の書き方

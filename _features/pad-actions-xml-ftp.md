@@ -16,29 +16,51 @@ sources:
 
 画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
 
+「試した設定」と「結果」は、2026年12月25日に、バージョン 2612（11.2612.152.0）で実際に動かした記録です。主な設定だけを書いています。書いてある設定で動いたことを示すもので、ほかの選択肢は、ほとんど試していません。値は試験用で、文字の値には、ファイルから変数に読み込んで渡したものもあります。この記録がないアクションは、確認が済んでいないだけで、動かないという意味ではありません。
+
 ## XML
 
 場所の指定には XPath を使います。
 
 - **ファイルから XML を読み取る**（Read XML from file）：XML ファイルを読み込みます。
+  <span class="tested"><b>試した設定：</b>要素が2つの XML、システムの既定値（既定）</span>
+  <span class="tested"><b>結果：</b>XML の変数になった。</span>
   {% include shot.html file="features/xml/01-read-xml-from-file.webp" alt="「ファイルから XML を読み取る」の設定画面" w="582" h="393" %}
 - **XML をファイルに書き込む**（Write XML to file）：XML をファイルに保存します。字下げで見やすく整えられます。
+  <span class="tested"><b>試した設定：</b>システムの既定値（既定）、レベルごとに2文字の字下げ（既定）</span>
+  <span class="tested"><b>結果：</b>2文字の字下げが付いたファイルになった。</span>
   {% include shot.html file="features/xml/02-write-xml-to-file.webp" alt="「XML をファイルに書き込む」の設定画面" w="582" h="503" %}
 - **XPath 式を実行します**（Execute XPath expression）：XPath で条件に合う値を取り出します。
+  <span class="tested"><b>試した設定：</b>XPath `main`、最初の値のみはオフ（既定）</span>
+  <span class="tested"><b>結果：</b>合う要素のリストが返った。合う要素がないと、エラーにならず空のリストになった。大文字と小文字は区別され、要素 `Main` に `main` は合わない。</span>
   {% include shot.html file="features/xml/03-execute-xpath-expression.webp" alt="「XPath 式を実行します」の設定画面" w="582" h="393" %}
 - **XML 要素の値を取得**（Get XML element value）：要素の値を、文字、数値、日時、真偽値のどれかで取り出します。
+  <span class="tested"><b>試した設定：</b>XPath `main`、テキスト値（既定）</span>
+  <span class="tested"><b>結果：</b>中の要素 `item` の文字 `apple` が返った。</span>
   {% include shot.html file="features/xml/07-get-xml-element-value.webp" alt="「XML 要素の値を取得」の設定画面" w="582" h="393" %}
 - **XML 要素の値を設定**（Set XML element value）：要素の値を書き換えます。
+  <span class="tested"><b>試した設定：</b>XPath `main`、値 `main`</span>
+  <span class="tested"><b>結果：</b>中にあった要素 `item` は消え、文字に置き換わった。元の XML が直接変わる。</span>
   {% include shot.html file="features/xml/08-set-xml-element-value.webp" alt="「XML 要素の値を設定」の設定画面" w="582" h="393" %}
 - **XML 要素の属性を取得**（Get XML element attribute）：要素の属性の値を取り出します。
+  <span class="tested"><b>試した設定：</b>XPath `main`、属性 `main`、テキスト値（既定）</span>
+  <span class="tested"><b>結果：</b>値 `5` が返った。XPath に合う要素がないと「XPath 式は要素を返しませんでした。」になった。</span>
   {% include shot.html file="features/xml/04-get-xml-element-attribute.webp" alt="「XML 要素の属性を取得」の設定画面" w="582" h="429" %}
 - **XML 要素の属性を設定**（Set XML element attribute）：属性の値を書き換えます。
+  <span class="tested"><b>試した設定：</b>XPath `main`、属性 `main`、値 `main`</span>
+  <span class="tested"><b>結果：</b>エラーなく終わった。設定したあとの値は目で見ていない。</span>
   {% include shot.html file="features/xml/05-set-xml-element-attribute.webp" alt="「XML 要素の属性を設定」の設定画面" w="582" h="393" %}
 - **XML 要素の属性を削除**（Remove XML element attribute）：属性を消します。
+  <span class="tested"><b>試した設定：</b>XPath `main`、属性 `main`</span>
+  <span class="tested"><b>結果：</b>属性が消えた。元の XML が直接変わる。</span>
   {% include shot.html file="features/xml/06-remove-xml-element-attribute.webp" alt="「XML 要素の属性を削除」の設定画面" w="582" h="393" %}
 - **XML 要素を挿入します**（Insert XML element）：親の要素の中に、新しい要素を足します。
+  <span class="tested"><b>試した設定：</b>XPath `main`、要素 `main` を入れる</span>
+  <span class="tested"><b>結果：</b>指定した要素の中の、最後に入った。元の XML が直接変わる。</span>
   {% include shot.html file="features/xml/09-insert-xml-element.webp" alt="「XML 要素を挿入します」の設定画面" w="582" h="409" %}
 - **XML 要素を削除します**（Remove XML element）：1つ以上の要素を消します。
+  <span class="tested"><b>試した設定：</b>XPath `main`（一番上の要素）</span>
+  <span class="tested"><b>結果：</b>一番上の要素も消え、XML 宣言だけが残った。元の XML が直接変わる。</span>
   {% include shot.html file="features/xml/10-remove-xml-element.webp" alt="「XML 要素を削除します」の設定画面" w="582" h="393" %}
 
 ## FTP
