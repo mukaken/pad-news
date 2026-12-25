@@ -10,13 +10,13 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/sap"
 ---
 
-You need SAP GUI 7.50 or later. If the actions don't work, check [the official steps for enabling SAP GUI scripting](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/sap-gui-scripting-configuration). You specify screen elements by the IDs that SAP assigns to them. You can have up to 6 sessions open at the same time on one SAP system.
+You need SAP GUI 7.50 or later. If the actions don't work, check [the official steps for enabling SAP GUI scripting](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/sap-gui-scripting-configuration). You specify screen elements by the IDs that SAP assigns to them. If you don't know an ID, you can point to the element on the SAP screen from the action's settings dialog to capture it. You can have up to 6 sessions open at the same time on one SAP system.
 
 The screenshots show each action's settings dialog just after you open the action in version 2612, in the Japanese version of the app. Select an image to enlarge it.
 
 ## Connect and close
 
-- **Launch SAP**: Opens SAP GUI and logs in. It supports manual login and single sign-on.
+- **Launch SAP**: Opens SAP GUI and logs in. It supports manual login and single sign-on. If the user is already logged in, by default the login made by this action is ended. You can change this with "Multiple logon options".
   {% include shot.html file="features/sap-automation/01-launch-sap.webp" alt="Settings dialog of the Launch SAP action, in Japanese" w="582" h="606" %}
 - **Attach**: Attaches to an SAP window that's already open.
   {% include shot.html file="features/sap-automation-advanced/01-attach-to-running-sap.webp" alt="Settings dialog of the Attach action, in Japanese" w="582" h="393" %}

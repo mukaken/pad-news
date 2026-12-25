@@ -12,6 +12,8 @@ sources:
 
 This group has the most actions in PAD. You first open or attach to a workbook with "Launch Excel" or "Attach to running Excel", then pass the resulting variable to the actions that follow. Row and column numbers start at 1.
 
+Workbooks in folders synced with OneDrive or SharePoint can cause a flow to fail, for example with a "file not found" error. The official guidance is to make a local copy, work on that, and then replace the file in the synced folder.
+
 The screenshots show each action's settings dialog just after you open the action in version 2612, in the Japanese version of the app. Select an image to enlarge it.
 
 ## Open, save, and close
@@ -46,9 +48,9 @@ The screenshots show each action's settings dialog just after you open the actio
 
 ## Read and write
 
-- **Read from Excel worksheet**: Reads a single cell, a range, the selected cells, or the whole worksheet. A range becomes a data table. You can choose from three ways to read the contents: "Typed values" (keeps the type of each value), "Plain text", and "Formatted text values".
+- **Read from Excel worksheet**: Reads a single cell, a range, the selected cells, or the whole worksheet. A range becomes a data table. You can choose from three ways to read the contents: "Typed values" (keeps the type of each value), "Plain text", and "Formatted text values". Even with "Formatted text values", a single cell comes back as its own type, such as a date or number, not as text. "Plain text" reads what you see in Excel, so a cell that shows ### because the column is too narrow comes back as ###.
   {% include shot.html file="features/excel/13-read-from-excel-worksheet.webp" alt="Settings dialog of the Read from Excel worksheet action, in Japanese" w="618" h="494" %}
-- **Write to Excel worksheet**: Writes a value to a cell. A data table fills the cells to the right and down, and a list fills the cells down.
+- **Write to Excel worksheet**: Writes a value to a cell. A data table fills the cells to the right and down, and a list fills the cells down. Any data already in those cells is overwritten.
   {% include shot.html file="features/excel/14-write-to-excel-worksheet.webp" alt="Settings dialog of the Write to Excel worksheet action, in Japanese" w="618" h="468" %}
 - **Append cells in Excel worksheet**: Adds data directly below the existing data.
   {% include shot.html file="features/excel/15-append-cells.webp" alt="Settings dialog of the Append cells in Excel worksheet action, in Japanese" w="618" h="418" %}
@@ -93,13 +95,13 @@ The screenshots show each action's settings dialog just after you open the actio
 
 ## Find, sort, and filter
 
-- **Find and replace cells in Excel worksheet**: Finds text and, if needed, replaces it. You can also get all the locations where it was found.
+- **Find and replace cells in Excel worksheet**: Finds text and, if needed, replaces it. By default, it handles only the first match. Turn on "All matches" to replace every match or to get all the locations where the text was found.
   {% include shot.html file="features/excel/32-find-and-replace-cells.webp" alt="Settings dialog of the Find and replace cells in Excel worksheet action, in Japanese" w="618" h="606" %}
 - **Lookup range in Excel worksheet**: Retrieves the corresponding value by using the same lookup method as the LOOKUP function in Excel.
   {% include shot.html file="features/excel/33-lookup-range.webp" alt="Settings dialog of the Lookup range in Excel worksheet action, in Japanese" w="618" h="556" %}
 - **Sort cells in Excel worksheet**: Sorts a worksheet, a table, or a range by one or more columns.
   {% include shot.html file="features/excel/34-sort-cells.webp" alt="Settings dialog of the Sort cells in Excel worksheet action, in Japanese" w="618" h="418" %}
-- **Filter cells in Excel worksheet**: Applies a filter to a column. To filter several columns, add one of these actions for each column.
+- **Filter cells in Excel worksheet**: Applies a filter to a column. To filter several columns, add one of these actions for each column. Make sure every action targets the same worksheet, table, or range. If the range is different, the earlier filters are cleared and only the new one applies.
   {% include shot.html file="features/excel/35-filter-cells.webp" alt="Settings dialog of the Filter cells in Excel worksheet action, in Japanese" w="618" h="418" %}
 - **Clear filters in Excel worksheet**: Removes filters from the whole worksheet, a table, or a specific column.
   {% include shot.html file="features/excel/36-clear-filters.webp" alt="Settings dialog of the Clear filters in Excel worksheet action, in Japanese" w="618" h="418" %}

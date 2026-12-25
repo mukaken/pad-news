@@ -56,7 +56,7 @@ sources:
 
 - **テキストを数値に変換**（Convert text to number）：数字の文字を、計算できる数値に変えます。
   {% include shot.html file="features/text/08-convert-text-to-number.webp" alt="「テキストを数値に変換」の設定画面" w="582" h="393" %}
-- **数値をテキストに変換**（Convert number to text）：小数点以下の桁数や3桁区切りを決めて、数値を文字に変えます。
+- **数値をテキストに変換**（Convert number to text）：小数点以下の桁数や3桁区切りを決めて、数値を文字に変えます。既定は小数点以下2桁、3桁区切りありなので、番号などをそのまま文字にしたいときは変えておきます。
   {% include shot.html file="features/text/09-convert-number-to-text.webp" alt="「数値をテキストに変換」の設定画面" w="620" h="382" %}
 - **テキスト値を日時の値に変換**（Convert text to datetime）：文字を日時に変えます。`yyyyMMdd` のように元の形を指定できます。
   {% include shot.html file="features/text/10-convert-text-to-datetime.webp" alt="「テキスト値を日時の値に変換」の設定画面" w="582" h="393" %}
@@ -69,5 +69,5 @@ sources:
   {% include shot.html file="features/date-time/03-get-current-date-and-time.webp" alt="「現在の日時を取得」の設定画面" w="582" h="393" %}
 - **加算する日時**（Add to datetime）：日時に秒、分、時間、日、月、年を足します。マイナスの数で引き算になります。
   {% include shot.html file="features/date-time/01-add-to-datetime.webp" alt="「加算する日時」の設定画面" w="582" h="393" %}
-- **日付の減算**（Subtract dates）：2つの日時の差を、日、時間、分、秒で求めます。
+- **日付の減算**（Subtract dates）：2つの日時の差を、日、時間、分、秒のどれかで求めます。「元となる日付」から「日付の減算」の日時を引くので、ふつうは後の日時を「元となる日付」に入れます。
   {% include shot.html file="features/date-time/02-subtract-dates.webp" alt="「日付の減算」の設定画面" w="620" h="382" %}

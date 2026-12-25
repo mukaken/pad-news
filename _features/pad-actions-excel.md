@@ -12,6 +12,8 @@ sources:
 
 PAD でいちばんアクションの数が多いグループです。最初に「Excel の起動」か「実行中の Excel に添付」でブックをつかみ、できた変数をあとのアクションに渡します。行と列の番号は 1 から始まります。
 
+OneDrive や SharePoint と同期しているフォルダーのブックでは、「見つからない」エラーになるなど、フローが失敗することがあります。公式では、手元にコピーして作業し、終わったら同期フォルダーのファイルと置き換える方法が案内されています。
+
 画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
 
 ## 開く・保存する・閉じる
@@ -46,9 +48,9 @@ PAD でいちばんアクションの数が多いグループです。最初に�
 
 ## 読み書き
 
-- **Excel ワークシートから読み取る**（Read from Excel worksheet）：1つのセル、範囲、選択した部分、シート全体のどれかを読み取ります。範囲はデータテーブルになります。読み取り方は「入力された値」（値の型のまま）、「プレーン テキスト」、「書式設定されたテキスト値」の3つから選べます。
+- **Excel ワークシートから読み取る**（Read from Excel worksheet）：1つのセル、範囲、選択した部分、シート全体のどれかを読み取ります。範囲はデータテーブルになります。読み取り方は「入力された値」（値の型のまま）、「プレーン テキスト」、「書式設定されたテキスト値」の3つから選べます。「書式設定されたテキスト値」でも、1つのセルだけを読むときは、文字ではなく日付や数値などの型で入ります。「プレーン テキスト」は見えているとおりに読むので、列の幅が足りずに「###」と表示されているセルは「###」になります。
   {% include shot.html file="features/excel/13-read-from-excel-worksheet.webp" alt="「Excel ワークシートから読み取る」の設定画面" w="618" h="494" %}
-- **Excel ワークシートに書き込む**（Write to Excel worksheet）：セルに値を書きます。データテーブルを渡すと右と下へ、リストを渡すと下へ、続けて書き込みます。
+- **Excel ワークシートに書き込む**（Write to Excel worksheet）：セルに値を書きます。データテーブルを渡すと右と下へ、リストを渡すと下へ、続けて書き込みます。書き込む範囲にデータがあると上書きします。
   {% include shot.html file="features/excel/14-write-to-excel-worksheet.webp" alt="「Excel ワークシートに書き込む」の設定画面" w="618" h="468" %}
 - **Excel ワークシートのセルを追加**（Append cells in Excel worksheet）：すでにあるデータの下に、続けて書き足します。
   {% include shot.html file="features/excel/15-append-cells.webp" alt="「Excel ワークシートのセルを追加」の設定画面" w="618" h="418" %}
@@ -93,13 +95,13 @@ PAD でいちばんアクションの数が多いグループです。最初に�
 
 ## 探す・並べ替える・絞り込む
 
-- **Excel ワークシート内のセルを検索して置換する**（Find and replace cells in Excel worksheet）：文字を探し、必要なら置き換えます。見つかった場所をすべて受け取ることもできます。
+- **Excel ワークシート内のセルを検索して置換する**（Find and replace cells in Excel worksheet）：文字を探し、必要なら置き換えます。既定では最初に見つかった1つだけが対象です。「すべての一致」をオンにすると、全部を置き換えたり、見つかった場所をすべて受け取ったりできます。
   {% include shot.html file="features/excel/32-find-and-replace-cells.webp" alt="「Excel ワークシート内のセルを検索して置換する」の設定画面" w="618" h="606" %}
 - **Excel ワークシートの検索範囲**（Lookup range in Excel worksheet）：Excel の LOOKUP 関数と同じ探し方で、対応する値を取り出します。
   {% include shot.html file="features/excel/33-lookup-range.webp" alt="「Excel ワークシートの検索範囲」の設定画面" w="618" h="556" %}
 - **Excel ワークシート内のセルを並べ替える**（Sort cells in Excel worksheet）：シート、テーブル、範囲のどれかを、いくつかの列を基準に並べ替えます。
   {% include shot.html file="features/excel/34-sort-cells.webp" alt="「Excel ワークシート内のセルを並べ替える」の設定画面" w="618" h="418" %}
-- **Excel ワークシートのセルをフィルター処理する**（Filter cells in Excel worksheet）：列に絞り込みをかけます。複数の列を絞り込むときは、列ごとにこのアクションを並べます。
+- **Excel ワークシートのセルをフィルター処理する**（Filter cells in Excel worksheet）：列に絞り込みをかけます。複数の列を絞り込むときは、列ごとにこのアクションを並べます。そのときは、どのアクションでも同じ対象（シート、テーブル、範囲）を指定します。範囲が違うと、前の絞り込みが消えて新しいものだけになります。
   {% include shot.html file="features/excel/35-filter-cells.webp" alt="「Excel ワークシートのセルをフィルター処理する」の設定画面" w="618" h="418" %}
 - **Excel ワークシートのフィルターをクリアする**（Clear filters in Excel worksheet）：シート全体、テーブル、特定の列の絞り込みを外します。
   {% include shot.html file="features/excel/36-clear-filters.webp" alt="「Excel ワークシートのフィルターをクリアする」の設定画面" w="618" h="418" %}

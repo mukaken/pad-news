@@ -38,7 +38,7 @@ sources:
   {% include shot.html file="features/xml/06-remove-xml-element-attribute.webp" alt="「XML 要素の属性を削除」の設定画面" w="582" h="393" %}
 - **XML 要素を挿入します**（Insert XML element）：親の要素の中に、新しい要素を足します。
   {% include shot.html file="features/xml/09-insert-xml-element.webp" alt="「XML 要素を挿入します」の設定画面" w="582" h="409" %}
-- **XML 要素を削除します**（Remove XML element）：要素を消します。
+- **XML 要素を削除します**（Remove XML element）：1つ以上の要素を消します。
   {% include shot.html file="features/xml/10-remove-xml-element.webp" alt="「XML 要素を削除します」の設定画面" w="582" h="393" %}
 
 ## FTP
@@ -51,17 +51,17 @@ sources:
   {% include shot.html file="features/ftp/03-open-secure-ftp-connection.webp" alt="「Secure FTP 接続を開く」の設定画面" w="582" h="570" %}
 - **接続を閉じる**（Close connection）：接続を閉じます。
   {% include shot.html file="features/ftp/04-close-connection.webp" alt="「接続を閉じる」の設定画面" w="582" h="393" %}
-- **FTP ディレクトリの一覧表示**（List FTP directory）：今いる場所のフォルダーとファイルの一覧を取得します。
+- **FTP ディレクトリの一覧表示**（List FTP directory）：今いる場所か、「パス」で指定した場所の、フォルダーとファイルの一覧を取得します。
   {% include shot.html file="features/ftp/02-list-ftp-directory.webp" alt="「FTP ディレクトリの一覧表示」の設定画面" w="582" h="393" %}
 - **作業ディレクトリの変更**（Change working directory）：作業する場所を移ります。
   {% include shot.html file="features/ftp/05-change-working-directory.webp" alt="「作業ディレクトリの変更」の設定画面" w="582" h="393" %}
-- **FTP からファイルをダウンロード**（Download file(s) from FTP）：ファイルをダウンロードします。
+- **FTP からファイルをダウンロード**（Download file(s) from FTP）：ファイルをダウンロードします。同じ名前のファイルがあると、既定では上書きされて元に戻せません。ダウンロードしない、別の名前で保存する、も選べます。
   {% include shot.html file="features/ftp/06-download-files-from-ftp.webp" alt="「FTP からファイルをダウンロード」の設定画面" w="582" h="440" %}
 - **FTP からフォルダーをダウンロード**（Download folder(s) from FTP）：フォルダーごとダウンロードします。
   {% include shot.html file="features/ftp/07-download-folders-from-ftp.webp" alt="「FTP からフォルダーをダウンロード」の設定画面" w="582" h="393" %}
-- **ファイルを FTP にアップロード**（Upload File(s) to FTP）：ファイルをアップロードします。
+- **ファイルを FTP にアップロード**（Upload File(s) to FTP）：ファイルをアップロードします。こちらも、同じ名前のファイルは既定で上書きされます。
   {% include shot.html file="features/ftp/08-upload-files-to-ftp.webp" alt="「ファイルを FTP にアップロード」の設定画面" w="582" h="440" %}
-- **フォルダーを FTP にアップロード**（Upload folder(s) to FTP）：フォルダーごとアップロードします。
+- **フォルダーを FTP にアップロード**（Upload folder(s) to FTP）：フォルダーごとアップロードします。送るフォルダーは、サーバーの今の場所にまだないものにします。
   {% include shot.html file="features/ftp/09-upload-folders-to-ftp.webp" alt="「フォルダーを FTP にアップロード」の設定画面" w="582" h="393" %}
 - **FTP ファイルを削除**（Delete FTP file）：サーバーのファイルを消します。
   {% include shot.html file="features/ftp/10-delete-ftp-file.webp" alt="「FTP ファイルを削除」の設定画面" w="582" h="393" %}
@@ -73,5 +73,5 @@ sources:
   {% include shot.html file="features/ftp/13-delete-ftp-directory.webp" alt="「FTP ディレクトリを削除」の設定画面" w="582" h="393" %}
 - **FTP コマンドの呼び出し**（Invoke FTP command）：FTP のコマンドをそのまま送ります。
   {% include shot.html file="features/ftp/14-invoke-ftp-command.webp" alt="「FTP コマンドの呼び出し」の設定画面" w="582" h="393" %}
-- **ディレクトリの同期**（Synchronize directories）：PC のフォルダーとサーバーのフォルダーをそろえます。片方にしかないファイルを消すかどうかも選べます。
+- **ディレクトリの同期**（Synchronize directories）：PC のフォルダーとサーバーのフォルダーをそろえます。どちらに合わせるかは「同期の方向」で選び、既定はサーバーから PC です。「ソースが存在しない場合は削除」をオンにすると、同期元にないファイルやフォルダーが同期先から消えます。既定はオフです。
   {% include shot.html file="features/ftp/15-synchronize-directories.webp" alt="「ディレクトリの同期」の設定画面" w="582" h="711" %}

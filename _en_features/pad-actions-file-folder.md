@@ -24,9 +24,9 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/file/01-if-file-exists.webp" alt="Settings dialog of the If file exists action, in Japanese" w="658" h="318" %}
 - **Wait for file**: Waits until a file is created or deleted.
   {% include shot.html file="features/file/02-wait-for-file.webp" alt="Settings dialog of the Wait for file action, in Japanese" w="618" h="418" %}
-- **Copy file(s)**: Copies one or more files to another folder. If a file with the same name exists, you choose whether to do nothing or overwrite it.
+- **Copy file(s)**: Copies one or more files to another folder. If a file with the same name exists, nothing happens by default. You can choose to overwrite it instead.
   {% include shot.html file="features/file/03-copy-file.webp" alt="Settings dialog of the Copy file(s) action, in Japanese" w="618" h="418" %}
-- **Move file(s)**: Moves files to another folder.
+- **Move file(s)**: Moves files to another folder. If a file with the same name exists in the destination, nothing happens by default. You can choose to overwrite it instead.
   {% include shot.html file="features/file/04-move-file.webp" alt="Settings dialog of the Move file(s) action, in Japanese" w="582" h="393" %}
 - **Delete file(s)**: Deletes files.
   {% include shot.html file="features/file/05-delete-file.webp" alt="Settings dialog of the Delete file(s) action, in Japanese" w="618" h="418" %}
@@ -34,11 +34,11 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/file/06-rename-file.webp" alt="Settings dialog of the Rename file(s) action, in Japanese" w="582" h="476" %}
 - **Read text from file**: Reads the contents as a single text value or as a list with one item per line.
   {% include shot.html file="features/file/07-read-text-from-file.webp" alt="Settings dialog of the Read text from file action, in Japanese" w="618" h="418" %}
-- **Write text to file**: Writes text to a file. It creates the file if it doesn't exist, and you can choose whether to overwrite or append.
+- **Write text to file**: Writes text to a file. It creates the file if it doesn't exist, and you can choose whether to overwrite (the default) or append. The default encoding is Unicode, which differs from the UTF-8 default of "Read text from file".
   {% include shot.html file="features/file/08-write-text-to-file.webp" alt="Settings dialog of the Write text to file action, in Japanese" w="618" h="535" %}
 - **Read from CSV file**: Reads a CSV file into a data table. You can choose the encoding, the delimiter, and whether to use the first line as column names.
   {% include shot.html file="features/file/09-read-from-csv-file.webp" alt="Settings dialog of the Read from CSV file action, in Japanese" w="618" h="418" %}
-- **Write to CSV file**: Writes a data table, data row, or list to a CSV file.
+- **Write to CSV file**: Writes a data table, data row, or list to a CSV file. By default, it overwrites any existing content and doesn't write column names. To write them too, turn on "Include column names" (they aren't added when you append to a file that already has content).
   {% include shot.html file="features/file/10-write-to-csv-file.webp" alt="Settings dialog of the Write to CSV file action, in Japanese" w="582" h="393" %}
 - **Get file path part**: Splits a path into parts such as the drive, folder, file name, and extension.
   {% include shot.html file="features/file/11-get-file-path-part.webp" alt="Settings dialog of the Get file path part action, in Japanese" w="582" h="393" %}
@@ -46,11 +46,11 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/file/12-get-temporary-file.webp" alt="Settings dialog of the Get temporary file action, in Japanese" w="582" h="393" %}
 - **Convert file to Base64**: Converts a file to Base64 text. Use it when you send a file to an API.
   {% include shot.html file="features/file/13-convert-file-to-base64.webp" alt="Settings dialog of the Convert file to Base64 action, in Japanese" w="582" h="393" %}
-- **Convert Base64 to file**: Converts Base64 text back to a file.
+- **Convert Base64 to file**: Converts Base64 text back to a file. If a file with the same name exists, nothing happens by default, so select "Overwrite" if you want to replace it.
   {% include shot.html file="features/file/14-convert-base64-to-file.webp" alt="Settings dialog of the Convert Base64 to file action, in Japanese" w="582" h="393" %}
 - **Convert file to binary data**: Converts a file to binary data. You need this when you pass a file to a cloud connector action.
   {% include shot.html file="features/file/15-convert-file-to-binary-data.webp" alt="Settings dialog of the Convert file to binary data action, in Japanese" w="582" h="393" %}
-- **Convert binary data to file**: Saves binary data as a file.
+- **Convert binary data to file**: Saves binary data as a file. If a file with the same name exists, nothing happens by default, so select "Overwrite" if you want to replace it.
   {% include shot.html file="features/file/16-convert-binary-data-to-file.webp" alt="Settings dialog of the Convert binary data to file action, in Japanese" w="582" h="393" %}
 
 ## Folder
@@ -67,7 +67,7 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/folder/05-delete-folder.webp" alt="Settings dialog of the Delete folder action, in Japanese" w="582" h="393" %}
 - **Empty folder**: Deletes only the contents and keeps the folder itself.
   {% include shot.html file="features/folder/06-empty-folder.webp" alt="Settings dialog of the Empty folder action, in Japanese" w="582" h="393" %}
-- **Copy folder**: Copies a folder to another location. If you add `\` to the end of the path, only the contents are copied.
+- **Copy folder**: Copies a folder to another location. Normally, the folder itself is copied into the destination folder. If you add `\` to the end of the path in "Folder to copy", only its contents are copied. If the folder already exists, nothing happens by default. You can choose to overwrite, but existing files with different names stay in the folder.
   {% include shot.html file="features/folder/07-copy-folder.webp" alt="Settings dialog of the Copy folder action, in Japanese" w="582" h="393" %}
 - **Move folder**: Moves a folder to another location.
   {% include shot.html file="features/folder/08-move-folder.webp" alt="Settings dialog of the Move folder action, in Japanese" w="582" h="393" %}
@@ -78,7 +78,7 @@ The screenshots show each action's settings dialog just after you open the actio
 
 ## Compression
 
-- **ZIP files**: Compresses files and folders into a ZIP file. You can set the compression level and a password, and you can also add to an existing ZIP file.
+- **ZIP files**: Compresses files and folders into a ZIP file. You can set the compression level and a password, and you can also add to an existing ZIP file. Files and folders in it with the same name are overwritten.
   {% include shot.html file="features/compression/01-zip-files.webp" alt="Settings dialog of the ZIP files action, in Japanese" w="582" h="476" %}
 - **Unzip files**: Extracts a ZIP file. You can specify which files to extract or exclude with a pattern such as `*.txt`. Files with the same name are overwritten.
   {% include shot.html file="features/compression/02-unzip-files.webp" alt="Settings dialog of the Unzip files action, in Japanese" w="582" h="440" %}

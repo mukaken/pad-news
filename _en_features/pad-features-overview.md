@@ -26,6 +26,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-database"
   - title: "End of AI Builder credits (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/ai-builder/endofaibcredits"
+  - title: "Desktop flow action logs configuration (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/configure-desktop-flow-logs"
 ---
 
 Power Automate for desktop (PAD) is an app that automates work on Windows. It's preinstalled on Windows 11. You build operations on web pages, desktop apps, Excel, files, email, and more into a "desktop flow" that you can run again and again.
@@ -56,7 +58,7 @@ You can use the app with these three types of accounts.
 | Centralized management of run records | No | No | Yes |
 | AI Builder, premium connectors, unattended runs (separate license) | No | No | Yes |
 
-To use the app with a work or school account, you need a Dataverse database in the default environment.
+To use the app with a work or school account, you need a Dataverse database in the default environment. If you use the app for free, the database is created automatically the first time you sign in after installation.
 
 ## Premium features
 
@@ -84,7 +86,7 @@ These are the premium RPA features in the official list.
 - **Power Automate Premium**: Lets you use the premium features, except unattended runs and hosted RPA.
 - **Power Automate Process**: Required for "unattended runs", which run with nobody present.
 - **AI Builder**: Uses up credits according to how much you use it. You used to be able to buy dedicated credits as an add-on, and Premium also included some, but this ended on November 1, 2026. You can use the credits you already have until the end of your contract term. After that, you need Copilot credits.
-- **Pay-as-you-go**: Uses your Azure subscription, and you pay only for what you use.
+- **Pay-as-you-go**: Uses your Azure subscription, and you pay only for what you use. It is turned on per environment, and most of the premium features are available within that environment.
 - **Trial**: Available for 90 days.
 
 Prices can change, so check Microsoft's pricing page.
@@ -98,7 +100,7 @@ Prices can change, so check Microsoft's pricing page.
 
 ## Limitations to know about
 
-- Up to 10,000 actions are logged in a single run. Actions beyond that still run, but they aren't logged (you can keep many more if you use the new log format).
+- Up to 10,000 actions are logged in a single run. Actions beyond that still run, but they aren't logged (for runs started from a cloud flow, you can keep many more if an admin switches the logs to the newer V2 format).
 - An older version might not be able to open a flow that was built in a newer version.
 - Using a desktop flow as a tool in Microsoft Copilot Studio isn't supported.
 

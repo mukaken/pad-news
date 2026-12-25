@@ -26,11 +26,11 @@ Alerts in Monitor, the monitoring feature of the Power Platform admin center, ar
 | Who creates them | Microsoft | A tenant or environment administrator |
 | Condition for desktop flows | The success rate of flows that run 100 or more times a day falls below 90% | You choose the metric and the threshold |
 | Environments | All environments | Managed environments only |
-| Email | Not sent (shown in the admin center) | Sent |
+| Email | Not sent (shown in the admin center) | Sent if you choose email as the notification type |
 
 The conditions in the table come from the official documentation, which was updated in November. You can't edit predefined alerts or turn them off yet.
 
-**If you want to be notified by email, you need to create an alert yourself.** The documentation says you can add up to four recipients besides yourself.
+**If you want to be notified by email, you need to create an alert yourself and choose email under "Notification type".** The documentation says you can add up to four recipients besides yourself.
 
 ## Metrics for desktop flows
 
@@ -55,6 +55,6 @@ In November, a preview of alerts that are checked every hour began. However, the
 
 ## What was added later
 
-In November, a trigger that runs when an alert fires was added in preview. You can use it to post to Teams, for example. You need a tenant administrator account to use it. The trigger doesn't work yet with predefined alerts or with the hourly alerts.
+In November, a trigger that runs when an alert fires was added in preview. You can use it to post to Teams, for example. You need a tenant administrator account to use it. In the alert itself, you also have to choose a notification type that includes the connector ("Connector" or "Email and connector"). The trigger doesn't work yet with predefined alerts or with the hourly alerts.
 
 For a description of work queues and the monitoring screens themselves, see [the article on work queues and monitoring features]({{ '/en/features/pad-features-work-queue-monitor/' | relative_url }}).

@@ -13,6 +13,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-desktop-flow-templates"
   - title: "Use flowchart mode in Power Automate for desktop (preview) (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/flowchart-flow-designer"
+  - title: "581784 Export Monitor metrics via API or PAC CLI (roadmap)"
+    url: "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581784"
 ---
 
 *The date is the day the original post was published. This article was written on December 25, 2026.*
@@ -27,7 +29,7 @@ Of the monthly update posts in 2026, this one had the most about PAD. All three 
 
 ## Scheduled triggers
 
-Until now, to run a desktop flow at a set time, you had to create a cloud flow that called it. With scheduled triggers, you set the time and the recurrence directly in the automation center in the portal. You can repeat by the minute, hour, day, week, or month, and you can also see a list of upcoming runs.
+Until now, to run a desktop flow at a set time, you had to create a cloud flow that called it. With scheduled triggers, you set the time and the recurrence directly in the automation center in the portal. You can repeat by the minute, hour, day, week, or month, and you can also see a list of upcoming runs. To create one, go to "Automation center" and select "Scheduled triggers (Preview)" under "Manage". Unless you turn on "Enable" when you create it, the trigger is saved as disabled and doesn't run.
 
 To use them, you need the following.
 
@@ -68,7 +70,7 @@ It has been in PAD as a preview since [2607]({{ '/en/2026/07/16/pad-2607-release
 
 ## Related updates for administrators
 
-The same post also introduced two new features of Power Platform monitoring (Monitor), both in preview.
+The same post also introduced two new features of Power Platform monitoring (Monitor), both in preview. As of December, only tenant administrators can use them.
 
 - **You can choose where alerts go**: A trigger that runs when an alert fires has been added, so you can post to Teams or create a work item in Azure DevOps, for example.
 - **You can export monitoring data**: You can keep the data in your own storage for longer than the 30 days it stays in Monitor. According to the roadmap, desktop flows are covered too.

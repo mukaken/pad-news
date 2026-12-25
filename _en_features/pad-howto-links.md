@@ -12,6 +12,8 @@ sources:
     url: "https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478"
   - title: "Deprecation of Basic authentication in Exchange Online (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online"
+  - title: "Modern authentication methods now needed to continue syncing Outlook email in non-Microsoft email apps (Microsoft Support)"
+    url: "https://support.microsoft.com/en-us/topic/c5d65390-9676-4763-b41f-d7986499a90d"
 ---
 
 Besides the descriptions of features and actions, Microsoft Learn has articles that explain how to do specific tasks. This page lists all of them by purpose. The linked articles are on Microsoft Learn.
@@ -28,7 +30,7 @@ Besides the descriptions of features and actions, Microsoft Learn has articles t
 
 - [Add images to the body of an email](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/add-images-email-messages)
 - [Use a shared mailbox](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/outlook-shared-mailbox)
-- [Use email with an account that has two-step verification](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/automate-emails-accounts-two-step-verification) (This method uses an app password. It no longer works for receiving Microsoft 365 and Outlook.com email.)
+- [Use email with an account that has two-step verification](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/automate-emails-accounts-two-step-verification) (This method uses an app password. It no longer works for sending or receiving Outlook.com email or for receiving Microsoft 365 email. It's also set to stop working for sending from Microsoft 365.)
 
 ## Excel and Word
 
@@ -106,7 +108,7 @@ VBScript is set to be retired from Windows. It will be off by default in Windows
 - [Set the screen resolution for unattended runs](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/set-screen-resolution-unattended-mode)
 - [Use the troubleshooter in unattended runs](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/run-troubleshooter-unattended)
 - [Investigate unattended run failures](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/troubleshoot-unattended-execution-failures)
-- [Run Power Automate as an administrator](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/run-power-automate-elevated-rights)
+- [Run Power Automate as an administrator](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/run-power-automate-elevated-rights) (This is for flows you start on the PC. It has no effect when a cloud flow starts the desktop flow.)
 - [Make it possible to automate apps that run with administrator rights (UI access, 2.68 and later)](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/enable-ui-access)
 - [Update Power Automate (going back to an earlier version isn't supported)](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/update_power_automate)
 - [Configure a proxy](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/proxy-settings)

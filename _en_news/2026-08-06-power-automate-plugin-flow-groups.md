@@ -53,7 +53,7 @@ We found nothing in this notice that says the Copilot that creates flows from te
 
 ## Flow groups
 
-Flow groups let up to 25 cloud flows share the capacity of one Process license (250,000 actions a day). Each flow must be in a solution.
+Flow groups let up to 25 cloud flows share the capacity of one Process license (250,000 actions a day). Each flow must be in a solution. Adding a parent flow doesn't add its child flows automatically. For a child flow to use the shared capacity too, you have to add it separately, and it counts toward the 25.
 
 **Desktop flows aren't eligible.** In an organization with many cloud flows that call PAD, flow groups may help when you review licenses on the cloud side.
 

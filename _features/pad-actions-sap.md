@@ -10,13 +10,13 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/sap"
 ---
 
-SAP GUI 7.50 以降が必要です。動かないときは、[SAP GUI のスクリプトを有効にする公式の手順](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/sap-gui-scripting-configuration)を確かめてください。画面の部品は、SAP が付けている ID で指定します。1つの SAP システムで同時に開けるセッションは6つまでです。
+SAP GUI 7.50 以降が必要です。動かないときは、[SAP GUI のスクリプトを有効にする公式の手順](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/sap-gui-scripting-configuration)を確かめてください。画面の部品は、SAP が付けている ID で指定します。ID がわからないときは、アクションの設定画面から SAP の画面の部品を指して取り込めます。1つの SAP システムで同時に開けるセッションは6つまでです。
 
 画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
 
 ## つなぐ・閉じる
 
-- **SAP を起動**（Launch SAP）：SAP GUI を開いてログインします。手動のログインとシングルサインオンに対応しています。
+- **SAP を起動**（Launch SAP）：SAP GUI を開いてログインします。手動のログインとシングルサインオンに対応しています。すでに同じユーザーでログインしていると、既定ではこのアクションのログインのほうが終わります。「複数のログオン オプション」で変えられます。
   {% include shot.html file="features/sap-automation/01-launch-sap.webp" alt="「SAP を起動」の設定画面" w="582" h="606" %}
 - **アタッチする**（Attach）：開いている SAP のウィンドウをつかみます。
   {% include shot.html file="features/sap-automation-advanced/01-attach-to-running-sap.webp" alt="「アタッチする」の設定画面" w="582" h="393" %}

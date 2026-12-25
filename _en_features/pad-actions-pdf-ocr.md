@@ -20,7 +20,7 @@ These actions also support password-protected PDF files.
 
 - **Extract text from PDF**: Extracts text from all pages, a single page, or a range of pages. There's also a setting that adapts the extraction to table-like layouts.
   {% include shot.html file="features/pdf/01-extract-text-from-pdf.webp" alt="Settings dialog of the Extract text from PDF action, in Japanese" w="582" h="394" %}
-- **Extract tables from PDF**: Finds tables and extracts them. It can combine a table that spans multiple pages into one. It doesn't use OCR, so it can't extract tables from PDF files made of scanned images.
+- **Extract tables from PDF**: Finds tables and extracts them. It can combine a table that spans multiple pages into one. It doesn't use OCR, so it can't extract tables from PDF files made of scanned images. The results can also include data that isn't a table.
   {% include shot.html file="features/pdf/02-extract-tables-from-pdf.webp" alt="Settings dialog of the Extract tables from PDF action, in Japanese" w="582" h="394" %}
 - **Extract images from PDF**: Saves images as PNG files.
   {% include shot.html file="features/pdf/03-extract-images-from-pdf.webp" alt="Settings dialog of the Extract images from PDF action, in Japanese" w="582" h="429" %}
@@ -42,5 +42,5 @@ All text recognition happens on your PC, with no connection to the cloud.
 
 You can choose between 2 engines.
 
-- **Windows OCR**: The default engine. It requires the Windows language pack for the language you want to read.
+- **Windows OCR**: The default engine. It requires the Windows language pack for the language you want to read. Select the language to read in "OCR engine settings". According to the official reference, the default is English, so check this setting before you read Japanese.
 - **Tesseract**: English, German, Spanish, French, and Italian are included from the start. For Japanese and other languages, you need to provide the language data files and specify them. It requires a CPU that supports AVX2.

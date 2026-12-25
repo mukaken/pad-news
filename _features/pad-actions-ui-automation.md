@@ -12,9 +12,13 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/triggers"
   - title: "UI アクセスの有効化（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/enable-ui-access"
+  - title: "Power Automate for desktop 2502 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2502"
+  - title: "Power Automate for desktop 2607 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2607"
 ---
 
-デスクトップアプリを、人の代わりに操作するグループです。ボタンや入力欄は「UI 要素」として取り込んで使います。管理者として動いているアプリを操作するときは、Power Automate も管理者として起動するか、2.68 以降なら UI アクセスを有効にします。
+デスクトップアプリを、人の代わりに操作するグループです。ボタンや入力欄は「UI 要素」として取り込んで使います。管理者として動いているアプリを操作するときは、Power Automate も管理者として起動するか、2.68 以降なら UI アクセスを有効にします（既定はオフで、レジストリで設定します）。UI アクセスを使うときも、管理者として動いているアプリの部品は、Ctrl キーを押しながらのクリックではうまく取り込めないので、「UI 要素を調査する」の画面から取り込みます。
 
 画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
 
@@ -39,7 +43,7 @@ sources:
 
 ## 画面の部品の操作
 
-「アクションをシミュレートする」に対応した部品なら、実際のマウスやキーボードを動かさずに操作できます。
+「ウィンドウの UI 要素をクリック」「ウィンドウ内のボタンを押す」「ウィンドウ内のテキスト フィールドに入力する」では、「アクションをシミュレートする」をオンにすると、ウィンドウを手前に出さず、実際のマウスやキーボードも使わずに操作できます。既定はオフです。対応していない部品もあり、クリックでは左クリックだけに使えます。
 
 - **デスクトップを使用する**（Use desktop）：デスクトップやタスクバーの項目をクリックします。
   {% include shot.html file="features/ui-automation/05-use-desktop.webp" alt="「デスクトップを使用する」の設定画面" w="582" h="393" %}
@@ -95,23 +99,23 @@ sources:
   {% include shot.html file="features/ui-automation/06-if-image.webp" alt="「画像が存在する場合」の設定画面" w="582" h="687" %}
 - **ウィンドウを待機する**（Wait for window）：ウィンドウが開く、閉じる、手前に出る、手前から外れるまで待ちます。
   {% include shot.html file="features/ui-automation/15-wait-for-window.webp" alt="「ウィンドウを待機する」の設定画面" w="582" h="401" %}
-- **ウィンドウ コンテンツを待機**（Wait for window content）：文字や部品が現れるか消えるまで待ちます。
+- **ウィンドウ コンテンツを待機**（Wait for window content）：文字や部品が現れるか消えるまで待ちます。「UI 要素の状態を確認する」をオンにすると、部品が有効か無効になるまで待つこともできます。
   {% include shot.html file="features/ui-automation/01-wait-for-window-content.webp" alt="「ウィンドウ コンテンツを待機」の設定画面" w="582" h="395" %}
 - **画像を待機**（Wait for image）：画像が現れるか消えるまで待ち、見つかった場所を返します。
   {% include shot.html file="features/ui-automation/08-wait-for-image.webp" alt="「画像を待機」の設定画面" w="582" h="769" %}
 
 ## トリガー（Triggers）
 
-- **UI element event trigger**：指定した部品へのクリックやキー操作を待ち、操作があったら中のアクションを実行します。1回だけか、くり返し待つかを選べます。
+- **UI element event trigger**：指定した部品へのクリックやキー操作を待ち、操作があったら中のアクションを実行します。1回だけ（既定）か、くり返し待つかを選べます。2607 で追加されました。
   {% include shot.html file="features/triggers/01-ui-element-event-trigger.webp" alt="「UI element event trigger」の設定画面" w="582" h="633" %}
 
 ## 公式リファレンスにまだ載っていないアクション
 
 - **UI コントロールを取得**（Get UI control）：実行時の値で対象が変わる UI 要素を変数に入れます。1つのアクションで、値に応じて別の部品を操作できます。2606 で追加されました。
   {% include shot.html file="features/ui-automation-data-extraction/08-get-ui-control.webp" alt="「UI コントロールを取得」の設定画面" w="620" h="295" %}
-- **If virtual desktop available**：リモートデスクトップが使える状態かどうかで処理を分けます。2502 で追加されました。
+- **仮想デスクトップが使用可能な場合**（If virtual desktop available）：リモートデスクトップが使える状態かどうかで処理を分けます。どのデスクトップかは、その中の UI 要素で指定します。2502 で追加されました。
   {% include shot.html file="features/ui-automation/03-if-virtual-desktop-is-available.webp" alt="「仮想デスクトップが使用可能な場合」の設定画面" w="582" h="393" %}
-- **Wait for virtual desktop**：リモートデスクトップが使えるようになるまで待ちます。2502 で追加されました。
+- **仮想デスクトップを待機する**（Wait for virtual desktop）：リモートデスクトップが使えるようになるまで待ちます。こちらも、その中の UI 要素で指定します。2502 で追加されました。
   {% include shot.html file="features/ui-automation/04-wait-for-virtual-desktop.webp" alt="「仮想デスクトップを待機する」の設定画面" w="582" h="393" %}
 
 UI 要素の取り込み方は[UI 要素とセレクターの記事]({{ '/features/pad-features-ui-elements/' | relative_url }})をご覧ください。

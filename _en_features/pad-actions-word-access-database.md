@@ -36,9 +36,9 @@ Word 2013 or later is required. Files in folders synced with OneDrive or SharePo
   {% include shot.html file="features/word/05-read-from-word-document.webp" alt="Settings dialog of the Read from Word document action, in Japanese" w="582" h="393" %}
 - **Write to Word document**: Adds text at the beginning or end of a document, or before or after a bookmark.
   {% include shot.html file="features/word/06-write-to-word-document.webp" alt="Settings dialog of the Write to Word document action, in Japanese" w="582" h="456" %}
-- **Insert image in Word document**: Inserts an image from a file or the clipboard at the beginning, at the end, at a bookmark, or before or after the text you specify.
+- **Insert image in Word document**: Inserts an image from a file or the clipboard at the beginning, at the end, or before or after a bookmark or the text you specify.
   {% include shot.html file="features/word/07-insert-image-in-word-document.webp" alt="Settings dialog of the Insert image in Word document action, in Japanese" w="582" h="393" %}
-- **Find and replace words in Word document**: Finds text and replaces it. This is handy for filling in names and dates in a template.
+- **Find and replace words in Word document**: Finds text and replaces it. By default, it replaces only the first match, so turn on "All matches" to replace them all. This is handy for filling in names and dates in a template.
   {% include shot.html file="features/word/08-find-and-replace-words-in-word-document.webp" alt="Settings dialog of the Find and replace words in Word document action, in Japanese" w="582" h="535" %}
 - **Save Word**: Overwrites the existing file, or saves under a different name in the format you choose.
   {% include shot.html file="features/word/03-save-word.webp" alt="Settings dialog of the Save Word action, in Japanese" w="582" h="393" %}
@@ -57,14 +57,14 @@ Access 2013 or later is required. The table, query, and macro names you enter mu
   {% include shot.html file="features/access/03-run-access-query.webp" alt="Settings dialog of the Run Access query action, in Japanese" w="582" h="403" %}
 - **Run Access macro**: Runs a stored macro. VBA macros are supported too.
   {% include shot.html file="features/access/04-run-access-macro.webp" alt="Settings dialog of the Run Access macro action, in Japanese" w="582" h="393" %}
-- **Close Access**: Closes a database. You can choose whether to save changes.
+- **Close Access**: Closes a database. By default, it doesn't save changes, so choose "Save changes" if you want to keep them.
   {% include shot.html file="features/access/05-close-access.webp" alt="Settings dialog of the Close Access action, in Japanese" w="582" h="393" %}
 
 ## Database
 
 - **Open SQL connection**: Connects to a database. The connection type can be OLE DB/ODBC (default), Oracle, or SQL Server. Oracle was added in 2609 and SQL Server in 2611. OLE DB and ODBC require a 64-bit driver, and Oracle requires a client library that you provide yourself.
   {% include shot.html file="features/database/01-open-sql-connection.webp" alt="Settings dialog of the Open SQL connection action, in Japanese" w="582" h="393" %}
-- **Execute SQL statement**: Runs SQL and returns the results as a data table. The default timeout is 30 seconds. The feature that has Copilot write SQL (preview) is available only in US environments.
+- **Execute SQL statement**: Runs SQL and returns the results as a data table. The default timeout is 30 seconds. The feature that has Copilot write SQL (preview) is available only in US environments and only to users with a work or school account.
   {% include shot.html file="features/database/02-execute-sql-statement.webp" alt="Settings dialog of the Execute SQL statement action, in Japanese" w="582" h="543" %}
 - **Close SQL connection**: Closes a connection.
   {% include shot.html file="features/database/03-close-sql-connection.webp" alt="Settings dialog of the Close SQL connection action, in Japanese" w="620" h="295" %}

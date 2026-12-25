@@ -38,7 +38,7 @@ Word 2013 以降が必要です。OneDrive や SharePoint と同期している�
   {% include shot.html file="features/word/06-write-to-word-document.webp" alt="「Word 文書に書き込む」の設定画面" w="582" h="456" %}
 - **Word 文書に画像を挿入する**（Insert image in Word document）：ファイルかクリップボードの画像を、最初、最後、ブックマーク、指定した文字の前後に入れます。
   {% include shot.html file="features/word/07-insert-image-in-word-document.webp" alt="「Word 文書に画像を挿入する」の設定画面" w="582" h="393" %}
-- **Word 文書内の単語を検索して置換する**（Find and replace words in Word document）：文字を探して置き換えます。ひな形に名前や日付を差し込むときに便利です。
+- **Word 文書内の単語を検索して置換する**（Find and replace words in Word document）：文字を探して置き換えます。既定では最初に見つかった1つだけなので、全部を置き換えるときは「すべての一致」をオンにします。ひな形に名前や日付を差し込むときに便利です。
   {% include shot.html file="features/word/08-find-and-replace-words-in-word-document.webp" alt="「Word 文書内の単語を検索して置換する」の設定画面" w="582" h="535" %}
 - **Word を保存**（Save Word）：上書き保存か、形式を選んで別名で保存します。
   {% include shot.html file="features/word/03-save-word.webp" alt="「Word を保存」の設定画面" w="582" h="393" %}
@@ -57,14 +57,14 @@ Access 2013 以降が必要です。表、クエリ、マクロの名前は、�
   {% include shot.html file="features/access/03-run-access-query.webp" alt="「Access クエリを実行します」の設定画面" w="582" h="403" %}
 - **Access マクロを実行します**（Run Access macro）：保存してあるマクロを実行します。VBA のマクロにも対応しています。
   {% include shot.html file="features/access/04-run-access-macro.webp" alt="「Access マクロを実行します」の設定画面" w="582" h="393" %}
-- **Access を閉じる**（Close Access）：データベースを閉じます。変更を保存するかを選べます。
+- **Access を閉じる**（Close Access）：データベースを閉じます。既定では変更を保存しないので、残したいときは「変更を保存する」を選びます。
   {% include shot.html file="features/access/05-close-access.webp" alt="「Access を閉じる」の設定画面" w="582" h="393" %}
 
 ## データベース（Database）
 
 - **SQL 接続を開く**（Open SQL connection）：データベースにつなぎます。接続の種類は OLE DB/ODBC（既定）、Oracle、SQL Server から選べます。Oracle は 2609、SQL Server は 2611 で加わりました。OLE DB と ODBC では64ビットのドライバー、Oracle では自分で用意するクライアントライブラリが必要です。
   {% include shot.html file="features/database/01-open-sql-connection.webp" alt="「SQL 接続を開く」の設定画面" w="582" h="393" %}
-- **SQL ステートメントの実行**（Execute SQL statement）：SQL を実行し、結果をデータテーブルで受け取ります。待ち時間の上限は既定で30秒です。Copilot に SQL を書かせる機能（プレビュー）は、米国の環境だけで使えます。
+- **SQL ステートメントの実行**（Execute SQL statement）：SQL を実行し、結果をデータテーブルで受け取ります。待ち時間の上限は既定で30秒です。Copilot に SQL を書かせる機能（プレビュー）は、米国の環境で、職場または学校アカウントを使う場合だけ使えます。
   {% include shot.html file="features/database/02-execute-sql-statement.webp" alt="「SQL ステートメントの実行」の設定画面" w="582" h="543" %}
 - **SQL 接続を閉じる**（Close SQL connection）：接続を閉じます。
   {% include shot.html file="features/database/03-close-sql-connection.webp" alt="「SQL 接続を閉じる」の設定画面" w="620" h="295" %}

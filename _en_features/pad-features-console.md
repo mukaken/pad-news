@@ -22,6 +22,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-only-user-role"
   - title: "Share/export a desktop flow (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/share-export-desktop-flows"
+  - title: "Power Automate for desktop 2508 release notes (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2508"
 ---
 
 The console is the first screen you see when you open PAD. You use it to find flows, run them, and change settings.
@@ -35,13 +37,13 @@ The console is the first screen you see when you open PAD. You use it to find fl
 - **Tests**: The list of test cases.
 - **Templates**: The list of flow templates, divided into your own and those shared with you.
 - **Environment switcher**: Selects the environment to use. If you have more than one organization, you can switch organizations too.
-- **Search**: Finds flows by name.
+- **Search and filters**: Finds flows by name or tag. Starting with 2508, you can also filter by modified date and status.
 
 ## Create a flow
 
 Select "New flow" and give the flow a name. At this point you can also choose whether to enable Power Fx. You can also copy an example or create a flow from a template.
 
-- **Templates**: Added in 2610. You can turn a flow with standardized error handling and logging into a template and use it again and again. A flow created from a template is an independent copy, so it doesn't change if you edit the template later. You can only use templates that have been published.
+- **Templates**: Added in 2610. You can turn a flow with standardized error handling and logging into a template and use it again and again. A flow created from a template is an independent copy, so it doesn't change if you edit the template later. You need a work or school account, and you can only use templates that have been published.
 
 ## Run a flow
 
@@ -57,7 +59,7 @@ Select the run button in the flow's row. If the flow has input variables, a scre
 - **Details**: Shows the owner, creation date, ID, and run URL.
 - **Dependencies**: Lists the connections, environment variables, credentials, child flows, and work queues that the flow uses. Added in 2612.
 
-Tags and the timeout are available with a work or school account.
+Tags, the timeout, and descriptions written by Copilot are available only with a work or school account. Tags, the timeout, and the setting that saves a screenshot in the logs apply only to flows stored in the new storage format (v2 schema).
 
 ## Settings
 
@@ -72,14 +74,14 @@ Tags and the timeout are available with a work or school account.
 
 You need an organization premium account to share flows.
 
-- **User**: Can only run the flow.
+- **User**: Can run the flow locally and use it in a cloud flow. They can't edit, delete, or share the original flow, but they can use "Save as" to make a copy and work on that copy.
 - **Co-owner**: Can also edit, share, and delete the flow.
 
-Starting with 2611, you can grant, change, and revoke access to a flow inside the console. There's also a role called "Desktop Flows Machine User" that only allows running flows, so you can separate the people who build flows from the people who use them.
+Starting with 2611, you can grant, change, and revoke access to a flow inside the console. There's also a role called "Desktop Flows Machine User" that only allows running flows, so you can separate the people who build flows from the people who use them. However, users who also have another role, such as Environment Maker, might still be able to build flows.
 
 ## Version control
 
-You can keep drafts and published versions separately. You can view an earlier version, restore it, or compare two versions side by side.
+You can keep drafts and published versions separately. The published version is the one that runs from the console or the cloud, so select "Publish" in the designer to put your changes into effect. You can view an earlier version, restore it, or compare two versions side by side.
 
 - You need 2.62 or later and an environment that stores flows in the format called the v2 schema. The feature reaches environments gradually, and admins can check for it in the environment settings in the Power Platform admin center.
 - Old versions are deleted after 12 months. The last published version is kept.

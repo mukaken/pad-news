@@ -39,18 +39,18 @@ This is the screen where you build flows. The list of actions is on the left, th
 - **Variables produced**: The variables that receive the results. You can turn off the ones you don't use.
 - **On error**: Sets what happens when the action fails.
 - **Names and notes**: Starting with 2609, you can give actions your own names and write notes on them.
-- **Enable and disable**: Right-click an action to switch. Disabled actions are skipped.
+- **Enable and disable**: Right-click an action to switch. Disabled actions are skipped. Variables first created in a disabled action are hidden, so other actions that use them might show an error.
 - **Logs**: Starting with 2610, you can choose for each action not to keep logs other than errors.
 - **Auto-complete**: Starting with 2612, expression suggestions appear in flows that don't use Power Fx.
 
 ## Workspace
 
 - **Reorder**: Drag actions to change their order.
-- **Copy and paste**: You can also paste into another subflow or another designer window.
+- **Copy and paste**: You can also paste into another subflow or another designer window. The UI elements and images they use are copied too. When you paste on another PC, for example, make sure the PAD versions match. If they differ, the pasted content might not be recognized.
 - **Subflows**: Split the work into parts and manage them in tabs. Main always comes first. You can sort subflows by name, by creation order, or in any order you like.
 - **Search**: Press Ctrl+F to find text, actions, or variables.
 - **Go to line**: Jumps to the line you specify.
-- **Run from here**: Runs the flow from an action partway through. You can't start inside a conditional or a loop.
+- **Run from here**: Right-click an action and select this to run the flow from that action. The actions before it don't run. You can't start inside a conditional, a loop, or "On block error".
 - **Save**: Press Ctrl+S to save. You can also save the flow under a new name.
 
 ## Flowchart mode (preview)

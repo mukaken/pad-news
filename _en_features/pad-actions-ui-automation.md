@@ -12,9 +12,13 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/triggers"
   - title: "Enable UI Access to automate elevated applications (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/enable-ui-access"
+  - title: "Power Automate for desktop 2502 release notes (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2502"
+  - title: "Power Automate for desktop 2607 release notes (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2607"
 ---
 
-These actions operate desktop apps in place of a person. You capture buttons and input fields as "UI elements" and then use them. To work with an app that runs as an administrator, start Power Automate as an administrator too, or enable UI access in 2.68 or later.
+These actions operate desktop apps in place of a person. You capture buttons and input fields as "UI elements" and then use them. To work with an app that runs as an administrator, start Power Automate as an administrator too, or enable UI access in 2.68 or later (it's off by default, and you set it in the registry). Even with UI access, capturing elements with Ctrl+click doesn't work as expected in apps that run as an administrator, so capture them from the "Inspect UI elements" window instead.
 
 The screenshots show each action's settings dialog just after you open the action in version 2612, in the Japanese version of the app. Select an image to enlarge it.
 
@@ -39,7 +43,7 @@ Except for "Get window", you specify the target window by UI element, by window 
 
 ## Work with elements on the screen
 
-If an element supports "Simulate action", you can operate it without using the physical mouse or keyboard.
+In "Click UI element in window", "Press button in window", and "Populate text field in window", you can turn on "Simulate action" to work without bringing the window to the front and without using the physical mouse or keyboard. It's off by default. Some elements don't support it, and for clicks it works only with a left-click.
 
 - **Use desktop**: Clicks an item on the desktop or taskbar.
   {% include shot.html file="features/ui-automation/05-use-desktop.webp" alt="Settings dialog of the Use desktop action, in Japanese" w="582" h="393" %}
@@ -95,23 +99,23 @@ If an element supports "Simulate action", you can operate it without using the p
   {% include shot.html file="features/ui-automation/06-if-image.webp" alt="Settings dialog of the If image action, in Japanese" w="582" h="687" %}
 - **Wait for window**: Waits until a window opens, closes, comes to the foreground, or leaves the foreground.
   {% include shot.html file="features/ui-automation/15-wait-for-window.webp" alt="Settings dialog of the Wait for window action, in Japanese" w="582" h="401" %}
-- **Wait for window content**: Waits until text or an element appears or disappears.
+- **Wait for window content**: Waits until text or an element appears or disappears. If you turn on "Check UI element state", you can also wait until an element becomes enabled or disabled.
   {% include shot.html file="features/ui-automation/01-wait-for-window-content.webp" alt="Settings dialog of the Wait for window content action, in Japanese" w="582" h="395" %}
 - **Wait for image**: Waits until an image appears or disappears, and returns the location where it was found.
   {% include shot.html file="features/ui-automation/08-wait-for-image.webp" alt="Settings dialog of the Wait for image action, in Japanese" w="582" h="769" %}
 
 ## Triggers
 
-- **UI element event trigger**: Waits for a click or key press on the element you specify, and then runs the actions inside it. You can choose whether it waits only once or repeatedly.
+- **UI element event trigger**: Waits for a click or key press on the element you specify, and then runs the actions inside it. You can choose whether it waits only once (the default) or repeatedly. Added in 2607.
   {% include shot.html file="features/triggers/01-ui-element-event-trigger.webp" alt="Settings dialog of the UI element event trigger action, in Japanese" w="582" h="633" %}
 
 ## Actions not yet in the official reference
 
 - **Get UI control**: Stores in a variable a UI element whose target changes based on values at run time. A single action can then work with different elements depending on the value. Added in 2606.
   {% include shot.html file="features/ui-automation-data-extraction/08-get-ui-control.webp" alt="Settings dialog of the Get UI control action, in Japanese" w="620" h="295" %}
-- **If virtual desktop available**: Branches depending on whether a remote desktop is available. Added in 2502.
+- **If virtual desktop available**: Branches depending on whether a remote desktop is available. You specify which desktop by choosing a UI element in it. Added in 2502.
   {% include shot.html file="features/ui-automation/03-if-virtual-desktop-is-available.webp" alt="Settings dialog of the If virtual desktop available action, in Japanese" w="582" h="393" %}
-- **Wait for virtual desktop**: Waits until a remote desktop becomes available. Added in 2502.
+- **Wait for virtual desktop**: Waits until a remote desktop becomes available. Here too, you specify the desktop by choosing a UI element in it. Added in 2502.
   {% include shot.html file="features/ui-automation/04-wait-for-virtual-desktop.webp" alt="Settings dialog of the Wait for virtual desktop action, in Japanese" w="582" h="393" %}
 
 To learn how to capture UI elements, see [the article on UI elements and selectors]({{ '/en/features/pad-features-ui-elements/' | relative_url }}).

@@ -16,6 +16,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/power-platform"
   - title: "Custom actions (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/custommodule"
+  - title: "Assets library (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/assets-library"
 ---
 
 These groups let you use cloud services and Power Apps directly from a desktop flow.
@@ -36,9 +38,11 @@ The same connectors that cloud flows use are available as actions in desktop flo
 - RSS
 - Word Online (Business)
 
-According to later release notes, Microsoft Copilot Studio and Standard approvals were added, and OneDrive and RSS were removed. You can add the removed connectors, and other connectors, from the "Assets library" in the designer.
+According to later release notes, Microsoft Copilot Studio and Standard approvals were added, and OneDrive and RSS were removed. You can add the removed connectors, and other connectors, from the "Assets library" in the designer. It lists the connectors that are publicly available in Power Automate, not custom connectors that you built yourself.
 
 Premium connectors require an attended RPA license (Power Automate Premium). With a free work or school account, you can use only standard connectors.
+
+A flow that uses connectors can run from the cloud only if it uses the Power Automate v2 schema. If the flow is shared, also embed all the connection references in the flow.
 
 Before you pass a file, convert it with "Convert file to binary data". Save a file you receive with "Convert binary data to file".
 
@@ -77,7 +81,7 @@ SharePoint and Office 365 Outlook have many other operations. The full lists are
 
 The screenshot shows the action's settings dialog just after you open the action in version 2612, in the Japanese version of the app. Select an image to enlarge it.
 
-- **Run Power App**: Opens a Power Apps app from a desktop flow. The app can call the flow's subflows and receive the results, so you can build input screens however you like. The action ends when the app is closed. It was introduced in 2605 and became generally available in 2608.
+- **Run Power App**: Opens a Power Apps app from a desktop flow. The app can call the flow's subflows and receive the results, so you can build input screens however you like. The action ends when the app is closed. The app can call only local subflows, and their names must start with a letter and use only Latin characters (subflows with spaces or Japanese characters in their names don't appear on the app side). The PC that runs the flow needs the Microsoft Edge WebView2 Runtime. The action was introduced in 2605 and became generally available in 2608.
   {% include shot.html file="features/power-platform/01-run-power-app.webp" alt="Settings dialog of the Run Power App action, in Japanese" w="582" h="821" %}
 
 ## Custom actions

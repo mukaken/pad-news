@@ -68,7 +68,7 @@ Flowchart mode has been in PAD as a preview since [2607]({{ '/en/2026/07/16/pad-
 | [Measure time and cost savings for desktop flows](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576785) | July 2026 | None |
 | [Debug flows using variable default values](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576784) | June 2026 | [Article on 2606]({{ '/en/2026/06/23/pad-2606-release/' | relative_url }}) |
 
-**Be careful with scheduled triggers.** The roadmap says "Launched", but as of December 25 [the official documentation](https://learn.microsoft.com/en-us/power-automate/schedule-desktop-flows) still marks them as preview and says they aren't meant for production use.
+**Be careful with scheduled triggers.** On the roadmap, "Launched" means that a feature is fully released and generally available, but as of December 25 [the official documentation](https://learn.microsoft.com/en-us/power-automate/schedule-desktop-flows) still marks them as preview and says they aren't meant for production use.
 
 ## Items added in December
 

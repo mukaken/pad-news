@@ -20,7 +20,7 @@ sources:
 
 - **PDF からテキストを抽出**（Extract text from PDF）：全ページ、1ページ、範囲を指定して文字を取り出します。表のような配置に合わせて読み取る設定もあります。
   {% include shot.html file="features/pdf/01-extract-text-from-pdf.webp" alt="「PDF からテキストを抽出」の設定画面" w="582" h="394" %}
-- **PDF からテーブルを抽出する**（Extract tables from PDF）：表を見つけて取り出します。ページをまたぐ表を1つにまとめられます。OCR は使わないので、スキャンした画像の PDF からは取り出せません。
+- **PDF からテーブルを抽出する**（Extract tables from PDF）：表を見つけて取り出します。ページをまたぐ表を1つにまとめられます。OCR は使わないので、スキャンした画像の PDF からは取り出せません。表ではないデータが結果に混ざることもあります。
   {% include shot.html file="features/pdf/02-extract-tables-from-pdf.webp" alt="「PDF からテーブルを抽出する」の設定画面" w="582" h="394" %}
 - **PDF から画像を抽出**（Extract images from PDF）：画像を PNG で保存します。
   {% include shot.html file="features/pdf/03-extract-images-from-pdf.webp" alt="「PDF から画像を抽出」の設定画面" w="582" h="429" %}
@@ -42,5 +42,5 @@ sources:
 
 エンジンは2種類から選びます。
 
-- **Windows OCR**：既定のエンジンです。読みたい言語の Windows の言語パックが必要です。
+- **Windows OCR**：既定のエンジンです。読みたい言語の Windows の言語パックが必要です。読む言語は「OCR エンジンの設定」で選びます。公式の説明では既定は英語なので、日本語を読むときは確かめてください。
 - **Tesseract**：英語、ドイツ語、スペイン語、フランス語、イタリア語が最初から入っています。日本語など別の言語は、言語データのファイルを用意して指定します。AVX2 に対応した CPU が必要です。

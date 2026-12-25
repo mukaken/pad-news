@@ -16,6 +16,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/power-platform"
   - title: "カスタムアクションのアクション リファレンス（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/custommodule"
+  - title: "資産ライブラリ（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/assets-library"
 ---
 
 デスクトップフローの中から、クラウドのサービスや Power Apps を直接使うためのグループです。
@@ -36,9 +38,11 @@ sources:
 - RSS
 - Word Online (Business)
 
-そのあとのリリースノートでは、Microsoft Copilot Studio と標準の承認（Standard approvals）が加わり、OneDrive と RSS が外れたとされています。外れたものやほかのコネクタは、デザイナーの「資産ライブラリ」から足せます。
+そのあとのリリースノートでは、Microsoft Copilot Studio と標準の承認（Standard approvals）が加わり、OneDrive と RSS が外れたとされています。外れたものやほかのコネクタは、デザイナーの「資産ライブラリ」から足せます。並ぶのは Power Automate で公開されているコネクタで、自分たちで作ったカスタム コネクタは含まれません。
 
 プレミアムのコネクタには、有人 RPA のライセンス（Power Automate Premium）が必要です。無料の職場または学校アカウントで使えるのは、標準のコネクタだけです。
+
+コネクタを使うフローをクラウドから動かすには、フローが Power Automate v2 スキーマであることが必要です。共有しているフローなら、接続参照もすべてフローに埋め込んでおきます。
 
 ファイルを渡すときは「ファイルをバイナリ データに変換」で変換してから渡します。受け取ったファイルは「バイナリ データをファイルに変換」で保存します。
 
@@ -77,7 +81,7 @@ SharePoint と Office 365 Outlook には、ほかにも多くの操作があり�
 
 画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
 
-- **Run Power App**：デスクトップフローから Power Apps のアプリを開きます。アプリからフローのサブフローを呼び出し、結果を受け取れるので、入力画面を自由に作れます。アプリを閉じるとアクションが終わります。2605 で登場し、2608 で一般提供になりました。
+- **Run Power App**：デスクトップフローから Power Apps のアプリを開きます。アプリからフローのサブフローを呼び出し、結果を受け取れるので、入力画面を自由に作れます。アプリを閉じるとアクションが終わります。呼び出せるのはローカル サブフローだけで、名前は英字で始まるラテン文字だけにします（日本語や空白を入れると、アプリ側に出てきません）。動かす PC には Microsoft Edge WebView2 ランタイムが必要です。2605 で登場し、2608 で一般提供になりました。
   {% include shot.html file="features/power-platform/01-run-power-app.webp" alt="「Run Power App」の設定画面" w="582" h="821" %}
 
 ## カスタムアクション（Custom actions）

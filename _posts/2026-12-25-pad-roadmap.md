@@ -68,7 +68,7 @@ PAD には [2607]({{ '/2026/07/16/pad-2607-release/' | relative_url }})（7月�
 | [時間とコストの節約を測る](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576785) | 2026年7月 | なし |
 | [変数の既定値を使ったデバッグ](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576784) | 2026年6月 | [2606 の記事]({{ '/2026/06/23/pad-2606-release/' | relative_url }}) |
 
-**スケジュール トリガーには注意が必要です。** ロードマップでは「提供済み」ですが、[公式の説明ページ](https://learn.microsoft.com/en-us/power-automate/schedule-desktop-flows)は12月25日の時点でもプレビューのままで、本番での利用は想定していないと書かれています。
+**スケジュール トリガーには注意が必要です。** ロードマップの「提供済み」（Launched）は、一般提供まで済んだという意味です。しかし、[公式の説明ページ](https://learn.microsoft.com/en-us/power-automate/schedule-desktop-flows)は12月25日の時点でもプレビューのままで、本番での利用は想定していないと書かれています。
 
 ## 12月に増えた項目
 

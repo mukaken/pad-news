@@ -41,20 +41,20 @@ You can use C# to create actions that aren't included by default, and distribute
 1. In Visual Studio, create a .NET Framework 4.7.2 class library and add the official Actions SDK.
 2. Write the action's inputs, outputs, and behavior.
 3. Add the name and description to display.
-4. Sign the DLL with a certificate that your organization trusts.
+4. Sign the DLL you built and every other DLL it depends on with a certificate that your organization trusts.
 5. Package it into a .cab file with the official PowerShell script, and sign that file too.
 
 ### Distribute
 
-Upload from "Data" > "Custom actions" in the Power Automate portal. A group can be up to 30 MB. For each user, you can choose one of these permissions: use only, use and share, or co-owner.
+Upload from "Data" > "Custom actions" in the Power Automate portal. The person who uploads them, and any co-owners, need the "Desktop Flow Module Developer" role. A group can be up to 30 MB. For each user, you can choose one of these permissions: use only, use and share, or co-owner.
 
 ### Use
 
-When you add custom actions in the designer's "Assets library", they appear in the actions pane. Install the certificate both on the PCs where you build flows and on the PCs that run them. You need a premium license and 2.32 or later.
+When you add custom actions in the designer's "Assets library", they appear in the actions pane. Install the certificate under "Trusted Root Certification Authorities" both on the PCs where you build flows and on the PCs that run them. You need a premium license and 2.32 or later. Moving flows that use custom actions to another environment with solutions (ALM) isn't fully supported.
 
 ## Add connectors
 
-From "Connectors" in the assets library, you can add actions for cloud services. When you share a flow that uses connectors, the connections themselves aren't shared. Run-only users run the flow with their own connections. You can also embed your connection in the flow so that co-owners can use it. For details, see [the cloud connectors article]({{ '/en/features/pad-actions-cloud-custom/' | relative_url }}).
+From "Connectors" in the assets library, you can add actions for cloud services. When you share a flow that uses connectors, the connections themselves aren't shared. Run-only users run the flow from the console with their own connections. They can't run it from a cloud flow. You can also embed your connection in the flow so that co-owners can use it. For details, see [the cloud connectors article]({{ '/en/features/pad-actions-cloud-custom/' | relative_url }}).
 
 ## Templates for Dynamics 365
 

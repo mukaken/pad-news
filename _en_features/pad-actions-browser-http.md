@@ -14,7 +14,7 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/manifest"
 ---
 
-You first open a browser with one of the "Launch" actions, then pass the resulting browser variable to the actions that follow. There are two ways to control the browser: the Power Automate extension (the default) and WebDriver. WebDriver doesn't work with Internet Explorer, and it can connect only to browsers that the flow launched.
+You first open a browser with one of the "Launch" actions, then pass the resulting browser variable to the actions that follow. There are two ways to control the browser: the Power Automate extension (the default) and WebDriver. The one you choose must be installed on the PC (see the [article on installation]({{ '/en/features/pad-features-install/' | relative_url }}) for how to set them up). WebDriver doesn't work with Internet Explorer, and it can connect only to browsers that the flow launched.
 
 The screenshots show each action's settings dialog just after you open the action in version 2612, in the Japanese version of the app. Select an image to enlarge it.
 
@@ -26,9 +26,9 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/browser-automation/05-launch-new-chrome.webp" alt="Settings dialog of the Launch new Chrome action, in Japanese" w="582" h="471" %}
 - **Launch new Firefox**: Opens Firefox, or attaches to a Firefox window that's already open.
   {% include shot.html file="features/browser-automation/04-launch-new-firefox.webp" alt="Settings dialog of the Launch new Firefox action, in Japanese" w="582" h="471" %}
-- **Launch new Internet Explorer**: Opens Internet Explorer or the built-in "automation browser". The automation browser is planned to be removed over 12 to 18 months, so Edge is the safer choice if you're building something new.
+- **Launch new Internet Explorer**: Opens Internet Explorer or the built-in "automation browser". The automation browser is planned for deprecation. In March 2026, Microsoft announced plans to remove it in a release 12 to 18 months later, though the timing might change. After that, flows that still use it stop working. Don't use it in new flows, and move existing flows to an alternative such as Edge in IE mode.
   {% include shot.html file="features/browser-automation/03-launch-new-internet-explorer.webp" alt="Settings dialog of the Launch new Internet Explorer action, in Japanese" w="582" h="423" %}
-- **Create new tab**: Adds a tab with the URL you specify to an open browser.
+- **Create new tab**: Adds a tab with the URL you specify to an open browser. It works in Edge, Chrome, and Firefox. The new tab gets its own variable, so use that variable to work with the tab.
   {% include shot.html file="features/browser-automation/07-create-new-tab.webp" alt="Settings dialog of the Create new tab action, in Japanese" w="582" h="394" %}
 - **Go to web page**: Goes to the URL you specify. It can also go back, go forward, and reload.
   {% include shot.html file="features/browser-automation/08-go-to-web-page.webp" alt="Settings dialog of the Go to web page action, in Japanese" w="582" h="393" %}
@@ -55,7 +55,7 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/browser-automation-web-form-filling/05-set-drop-down-list-value-on-web-page.webp" alt="Settings dialog of the Set drop-down list value on web page action, in Japanese" w="582" h="393" %}
 - **Hover mouse over element on web page**: Moves the mouse over an element.
   {% include shot.html file="features/browser-automation/12-hover-mouse-over-element-on-web-page.webp" alt="Settings dialog of the Hover mouse over element on web page action, in Japanese" w="582" h="393" %}
-- **Run JavaScript function on web page**: Runs a JavaScript function in the page and receives its return value. It doesn't work in Firefox.
+- **Run JavaScript function on web page**: Runs a JavaScript function in the page and receives its return value. It doesn't work in Firefox. It also doesn't work if the browser's developer tools are disabled, for example by a company policy.
   {% include shot.html file="features/browser-automation/11-run-javascript-function-on-web-page.webp" alt="Settings dialog of the Run JavaScript function on web page action, in Japanese" w="582" h="398" %}
 
 ## Read a page and wait for it
@@ -66,7 +66,7 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/browser-automation-web-data-extraction/02-get-details-of-web-page.webp" alt="Settings dialog of the Get details of web page action, in Japanese" w="582" h="393" %}
 - **Get details of element on web page**: Gets the text or attribute values of an element.
   {% include shot.html file="features/browser-automation-web-data-extraction/03-get-details-of-element-on-web-page.webp" alt="Settings dialog of the Get details of element on web page action, in Japanese" w="582" h="393" %}
-- **Take screenshot of web page**: Captures the whole page or a single element as an image.
+- **Take screenshot of web page**: Captures the whole page or a single element as an image and saves it to the clipboard (default) or a file.
   {% include shot.html file="features/browser-automation-web-data-extraction/04-take-screenshot-of-web-page.webp" alt="Settings dialog of the Take screenshot of web page action, in Japanese" w="582" h="393" %}
 - **If web page contains**: Branches the flow depending on whether specific text or a specific element is on the page.
   {% include shot.html file="features/browser-automation/01-if-web-page-contains.webp" alt="Settings dialog of the If web page contains action, in Japanese" w="582" h="395" %}
@@ -79,7 +79,7 @@ These actions exchange data with the web and with APIs without using a browser. 
 
 - **Download from web**: Gets a file or text from a URL.
   {% include shot.html file="features/http/02-download-from-web.webp" alt="Settings dialog of the Download from web action, in Japanese" w="582" h="417" %}
-- **Invoke web service**: Calls REST and other APIs. You can specify the method (such as GET or POST), the headers, and the body, and you can attach files with POST and PUT. It returns the response and the status code.
+- **Invoke web service**: Calls REST and other APIs. You can specify the method (such as GET or POST), the headers, and the body, and you can attach files with POST and PUT. It returns the response and the status code. By default, the action continues as if it succeeded even when the service returns an error response. To stop on errors, turn on "Fail on error status" or branch on the status code.
   {% include shot.html file="features/http/03-invoke-web-service.webp" alt="Settings dialog of the Invoke web service action, in Japanese" w="582" h="689" %}
 - **Invoke SOAP web service**: Calls a SOAP web service. It has a screen for building the request body from a WSDL.
   {% include shot.html file="features/http/01-invoke-soap-web-service.webp" alt="Settings dialog of the Invoke SOAP web service action, in Japanese" w="582" h="549" %}

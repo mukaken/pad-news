@@ -32,7 +32,7 @@ You can't record conditionals or loops. Rather than using a recording as it is, 
 
 - **UI Automation (UIA)**: The default method, suited to most of today's Windows apps.
 - **MSAA**: Use this with older apps when elements can't be captured properly.
-- **Image-based recording**: For apps that don't expose information about their elements. It finds locations by using screen images and OCR.
+- **Image-based recording**: For apps that don't expose information about their elements. To use it, select the dots icon on the right side of the recorder and turn on "Image recording". It finds locations by using screen images and OCR.
 
 ### Web recording
 
@@ -44,7 +44,7 @@ Record with Copilot, the feature that built a flow as you performed the steps an
 
 ## Desktop app automation
 
-You combine [UI automation]({{ '/en/features/pad-actions-ui-automation/' | relative_url }}) actions with UI elements. Some actions work on a whole window, and others use the buttons and input fields inside it. You can also automate Java apps if you install the dedicated files.
+You combine [UI automation]({{ '/en/features/pad-actions-ui-automation/' | relative_url }}) actions with UI elements. Some actions work on a whole window, and others use the buttons and input fields inside it. You can also automate apps that run on Java 7 or later if you install the dedicated files. Select them in the PAD installer, or add them later by opening the troubleshooter from "Help" and running "Troubleshoot UI/Web automation issues".
 
 ## Web page automation
 
@@ -54,7 +54,8 @@ You use the [browser automation]({{ '/en/features/pad-actions-browser-http/' | r
 
 A flow on your local PC can also work with elements inside a remote screen.
 
-- **Supported**: Citrix Desktop, Citrix Virtual Apps, Windows Remote Desktop (RDP), RemoteApp, and others
-- **Setup**: Install the "Power Automate agent for virtual desktops" on the remote side and keep it running. Its version must match that of your local PAD.
+- **Supported**: Only Citrix Desktop, Citrix Virtual Apps, Windows Remote Desktop (RDP), and RemoteApp. Other virtual desktop platforms aren't supported.
+- **Setup**: Install the "Power Automate agent for virtual desktops" on the remote side and keep it running. If its version differs from your local PAD, select "Sync" when you're prompted at the start of recording or capturing. While a flow is running, the versions are synced automatically.
 - **Unsupported combinations**: Windows Home. The Microsoft Store version of PAD doesn't work as it is either, and Microsoft's guidance is to install the Microsoft Visual C++ Redistributable.
-- **Note**: If you minimize the remote window, elements can't be found. Captured elements are tied to the machine they were captured on.
+- **Note**: If you minimize the remote window, elements can't be found. Use the "Focus window" action first to bring that window to the front. Captured elements are tied to the machine they were captured on, so to use them on another machine, you need to capture them again there.
+- **Remote control software**: If you operate the PC that runs PAD through software that injects its own libraries into PAD, such as TeamViewer or Quick Assist, PAD might freeze. Microsoft recommends alternatives such as Remote Desktop Connection.

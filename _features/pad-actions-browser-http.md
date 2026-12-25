@@ -14,7 +14,7 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/manifest"
 ---
 
-最初に「起動」のアクションでブラウザーを開き、できたブラウザーの変数をあとのアクションに渡します。操作の方法は、Power Automate の拡張機能（既定）と WebDriver の2つです。WebDriver は Internet Explorer では使えず、つなげるのはフローが起動したブラウザーだけです。
+最初に「起動」のアクションでブラウザーを開き、できたブラウザーの変数をあとのアクションに渡します。操作の方法は、Power Automate の拡張機能（既定）と WebDriver の2つです。選んだほうが PC に入っている必要があります（準備のしかたは[インストールの記事]({{ '/features/pad-features-install/' | relative_url }})にあります）。WebDriver は Internet Explorer では使えず、つなげるのはフローが起動したブラウザーだけです。
 
 画像は、バージョン 2612 でアクションを開いた直後の設定画面です。押すと大きく表示できます。
 
@@ -26,9 +26,9 @@ sources:
   {% include shot.html file="features/browser-automation/05-launch-new-chrome.webp" alt="「新しい Chrome を起動する」の設定画面" w="582" h="471" %}
 - **新しい Firefox を起動する**（Launch new Firefox）：Firefox を開くか、開いている Firefox に接続します。
   {% include shot.html file="features/browser-automation/04-launch-new-firefox.webp" alt="「新しい Firefox を起動する」の設定画面" w="582" h="471" %}
-- **新しい Internet Explorer を起動**（Launch new Internet Explorer）：Internet Explorer か、内蔵の「オートメーション ブラウザー」を開きます。オートメーション ブラウザーは12〜18か月かけて取り除かれる予定なので、新しく作るなら Edge が無難です。
+- **新しい Internet Explorer を起動**（Launch new Internet Explorer）：Internet Explorer か、内蔵の「オートメーション ブラウザー」を開きます。オートメーション ブラウザーは廃止予定です。公式は2026年3月に、12〜18か月後の版で取り除く予定と案内しました（時期は変わることがあります）。取り除かれると、使っているフローは動かなくなります。新しいフローでは使わず、今あるフローも Edge（IE モード）などに移します。
   {% include shot.html file="features/browser-automation/03-launch-new-internet-explorer.webp" alt="「新しい Internet Explorer を起動」の設定画面" w="582" h="423" %}
-- **新しいタブを作成**（Create new tab）：開いているブラウザーに、指定した URL のタブを足します。
+- **新しいタブを作成**（Create new tab）：開いているブラウザーに、指定した URL のタブを足します。Edge、Chrome、Firefox で使えます。新しいタブは別の変数に入るので、そのタブを操作するときは新しい変数を使います。
   {% include shot.html file="features/browser-automation/07-create-new-tab.webp" alt="「新しいタブを作成」の設定画面" w="582" h="394" %}
 - **Web ページに移動**（Go to web page）：指定した URL へ移動します。戻る、進む、再読み込みもできます。
   {% include shot.html file="features/browser-automation/08-go-to-web-page.webp" alt="「Web ページに移動」の設定画面" w="582" h="393" %}
@@ -55,7 +55,7 @@ sources:
   {% include shot.html file="features/browser-automation-web-form-filling/05-set-drop-down-list-value-on-web-page.webp" alt="「Web ページでドロップ ダウン リストの値を設定します」の設定画面" w="582" h="393" %}
 - **Web ページの要素にマウスをポイント**（Hover mouse over element on web page）：部品の上にマウスを乗せます。
   {% include shot.html file="features/browser-automation/12-hover-mouse-over-element-on-web-page.webp" alt="「Web ページの要素にマウスをポイント」の設定画面" w="582" h="393" %}
-- **Web ページで JavaScript 関数を実行**（Run JavaScript function on web page）：ページの中で JavaScript の関数を動かし、戻り値を受け取ります。Firefox では使えません。
+- **Web ページで JavaScript 関数を実行**（Run JavaScript function on web page）：ページの中で JavaScript の関数を動かし、戻り値を受け取ります。Firefox では使えません。会社のポリシーなどでブラウザーの開発者ツールが無効にされている場合も動きません。
   {% include shot.html file="features/browser-automation/11-run-javascript-function-on-web-page.webp" alt="「Web ページで JavaScript 関数を実行」の設定画面" w="582" h="398" %}
 
 ## ページを読み取る・待つ
@@ -66,7 +66,7 @@ sources:
   {% include shot.html file="features/browser-automation-web-data-extraction/02-get-details-of-web-page.webp" alt="「Web ページ上の詳細を取得します」の設定画面" w="582" h="393" %}
 - **Web ページ上の要素の詳細を取得します**（Get details of element on web page）：部品の文字や属性の値を取得します。
   {% include shot.html file="features/browser-automation-web-data-extraction/03-get-details-of-element-on-web-page.webp" alt="「Web ページ上の要素の詳細を取得します」の設定画面" w="582" h="393" %}
-- **Web ページのスクリーンショットを取得します**（Take screenshot of web page）：ページ全体か1つの部品を画像にします。
+- **Web ページのスクリーンショットを取得します**（Take screenshot of web page）：ページ全体か1つの部品を画像にして、クリップボード（既定）かファイルに保存します。
   {% include shot.html file="features/browser-automation-web-data-extraction/04-take-screenshot-of-web-page.webp" alt="「Web ページのスクリーンショットを取得します」の設定画面" w="582" h="393" %}
 - **Web ページに次が含まれる場合**（If web page contains）：文字や部品があるかどうかで処理を分けます。
   {% include shot.html file="features/browser-automation/01-if-web-page-contains.webp" alt="「Web ページに次が含まれる場合」の設定画面" w="582" h="395" %}
@@ -79,7 +79,7 @@ sources:
 
 - **Web からダウンロードします**（Download from web）：URL からファイルや文字を取得します。
   {% include shot.html file="features/http/02-download-from-web.webp" alt="「Web からダウンロードします」の設定画面" w="582" h="417" %}
-- **Web サービスを呼び出します**（Invoke web service）：REST などの API を呼び出します。GET や POST などのメソッド、ヘッダー、本文を指定でき、POST と PUT ではファイルの添付もできます。応答と状態コードが返ります。
+- **Web サービスを呼び出します**（Invoke web service）：REST などの API を呼び出します。GET や POST などのメソッド、ヘッダー、本文を指定でき、POST と PUT ではファイルの添付もできます。応答と状態コードが返ります。既定では、相手がエラーの応答を返してもアクションは成功として進みます。止めたいときは「エラー状態で失敗します」をオンにするか、状態コードで分岐します。
   {% include shot.html file="features/http/03-invoke-web-service.webp" alt="「Web サービスを呼び出します」の設定画面" w="582" h="689" %}
 - **SOAP Web サービスを呼び出す**（Invoke SOAP web service）：SOAP 形式の Web サービスを呼び出します。WSDL から要求の本文を組み立てる画面があります。
   {% include shot.html file="features/http/01-invoke-soap-web-service.webp" alt="「SOAP Web サービスを呼び出す」の設定画面" w="582" h="549" %}

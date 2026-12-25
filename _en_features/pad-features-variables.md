@@ -24,6 +24,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/reserved-keywords"
   - title: "Power Automate for desktop 2612 release notes (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2612"
+  - title: "Use conditionals (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/use-conditionals"
 ---
 
 ## Kinds of variables
@@ -31,12 +33,12 @@ sources:
 - **Flow variables**: Variables that you use only inside the flow.
 - **Input variables**: Receive values from outside when the flow runs.
 - **Output variables**: Return results to a cloud flow or parent flow.
-- **Global variables and local variables**: If you select "Local" when you create a subflow, it can have variables that are used only inside it. When you use a global variable from a local subflow, it gets the prefix `global.`. You can't use this in Power Fx flows.
+- **Global variables and local variables**: If you select "Local" when you create a subflow, it can have variables that are used only inside it. You can't change this choice after you create the subflow. When you use a global variable from a local subflow, it gets the prefix `global.`. You can't use this in Power Fx flows.
 
 ## Variables pane
 
 - You can search, rename variables, find where they're used, pin them, and filter by type.
-- Mark a variable as **sensitive** to hide its value during debugging. The mark isn't carried over when you move the value to another variable.
+- Mark a variable as **sensitive** to hide its value during debugging. The mark isn't carried over when you move the value to another variable (credential variables are an exception and always stay sensitive). A password typed directly into an action stays visible in the action's settings and the flow definition even if the variable is marked, so don't hardcode one.
 - If you set a **default value** for a flow variable, it's used when no other value is set. This was added in 2606. You can also run from an action partway through the flow by using default values (Alt + F5).
 - You can change values while the flow is paused in debugging.
 - Double-click a value to open and view the contents of tables and custom objects.
@@ -52,7 +54,7 @@ sources:
 
 **Types that hold a set of values**
 
-- **List**: Values lined up in a single column. `%List[0]%` gets the first item, and `%List[2:4]%` gets part of the list.
+- **List**: Values lined up in a single column. `%List[0]%` gets the first item, and `%List[2:4]%` gets the third and fourth items. Numbering starts from 0, and the item at the end number isn't included.
 - **Data table**: A table. You get a value like this: `%Table[0]['ColumnName']%`.
 - **Data row**: One row of a table.
 - **Custom object**: Pairs of property names and values. You can convert it to and from JSON.
@@ -61,7 +63,7 @@ sources:
 
 **Types that represent an app or connection you're working with**
 
-- **Instances**: Web browser, window, Excel, Outlook
+- **Instances**: Web browser, window, Excel, Word, PowerPoint, Outlook, Access
 - **Connections**: SQL, Exchange, FTP
 - **Sessions and others**: CMD, terminal, Active Directory entry, EC2 client, Azure client
 
@@ -96,14 +98,14 @@ Use `%VariableName.PropertyName%` to get detailed information.
 Enclose calculations and conditions in `%`. To use the `%` character itself, write `%%`.
 
 - **Arithmetic**: `+` `-` `*` `/`. Between text values, `+` joins them. Example: `%'The total is ' + Total%`
-- **Comparison**: `=` `<>` `<` `<=` `>` `>=`
+- **Comparison**: `=` `<>` `<` `<=` `>` `>=`. You can only compare values of the same type. According to Microsoft, if you compare values of different types in "If", the condition is always false.
 - **Logical**: `AND` `OR` `NOT`. Example: `%Index = 1 OR Index = 2%`
 - **Functions**: `StartsWith`, `NotStartsWith`, `EndsWith`, `NotEndsWith`, `Contains`, `NotContains`, `IsEmpty`, `IsNotEmpty`. For the first six, the third value sets whether to ignore case.
 - **Custom object functions**: `GetKeys` returns the property names as a list, and `GetValues` returns the values as a list. They were added in 2612.
 
 ## Power Fx
 
-Power Fx is the expression language shared across Power Platform, and it's similar to Excel formulas. To use it, turn on "Enable Power Fx" when you create a flow. From 2612, even in flows where it isn't turned on, you can evaluate Power Fx expressions with a dedicated action (Evaluate Power Fx expression). It differs from the usual expressions in these ways.
+Power Fx is the expression language shared across Power Platform, and it's similar to Excel formulas. To use it, turn on "Enable Power Fx" when you create a flow. From 2612, even in flows where it isn't turned on, you can evaluate Power Fx expressions with the "Evaluate Power Fx expression" action. It differs from the usual expressions in these ways.
 
 - Expressions start with `=`.
 - List numbering starts from 1.
@@ -111,7 +113,7 @@ Power Fx is the expression language shared across Power Platform, and it's simil
 - You have to assign a value to a variable before you use it.
 - You can't use the Switch, Case, and Default case actions.
 
-There's also a Copilot feature (preview) that creates a Power Fx expression from a written description of what you want to do. It's available only in the United States.
+There's also a Copilot feature (preview) that creates a Power Fx expression from a written description of what you want to do. It's available only in environments located in the United States, with a work or school account, and in flows where Power Fx is turned on.
 
 ## Reserved keywords
 

@@ -19,7 +19,7 @@ The June update post introduced two PAD features. Both were added in [2605]({{ '
 
 ## Version comparison
 
-You can put two versions of a flow side by side and see what changed. You can compare subflows, actions, variables, UI elements, and images, and you can also search within the comparison view.
+You can put two versions of a flow side by side and see what changed. You can compare subflows, actions, variables, UI elements, and images, and you can also search within the comparison view. In the "Version history" pane of the designer, choose "Compare this version" from the menu of each of the two versions, and the comparison opens. The environment and the flow must use the v2 schema.
 
 The official documentation also gives these rules.
 

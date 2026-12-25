@@ -14,6 +14,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/flowcontrol"
   - title: "Run desktop flow action (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/runflow"
+  - title: "Safe stop (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/safe-stop"
 ---
 
 These actions determine the path a flow takes. This article covers 4 groups together.
@@ -22,7 +24,7 @@ The screenshots show each action's settings dialog just after you open the actio
 
 ## Conditionals
 
-You can choose from 16 comparison operators, such as "Equal to", "Greater than", "Contains", "Is empty", and "Is blank".
+In If, Else if, and Case, you can choose from 16 comparison operators, such as "Equal to", "Greater than", "Contains", "Is empty", and "Is blank".
 
 - **If**: Compares two values and runs the actions inside only when the condition is met.
   {% include shot.html file="features/conditionals/05-if.webp" alt="Settings dialog of the If action, in Japanese" w="658" h="388" %}
@@ -57,7 +59,7 @@ You can choose from 16 comparison operators, such as "Equal to", "Greater than",
   {% include shot.html file="features/flow-control/13-wait.webp" alt="Settings dialog of the Wait action, in Japanese" w="658" h="314" %}
 - **Label**: Places a marker for "Go to" to jump to.
   {% include shot.html file="features/flow-control/09-label.webp" alt="Settings dialog of the Label action, in Japanese" w="658" h="314" %}
-- **Go to**: Jumps to the place where you put a label. You can't jump across error blocks, loops, or subflows.
+- **Go to**: Jumps to the place where you put a label. You can jump to a label in a different scope, such as inside a conditional block, but error blocks, loops, and other subflows are exceptions.
   {% include shot.html file="features/flow-control/14-go-to.webp" alt="Settings dialog of the Go to action, in Japanese" w="658" h="314" %}
 - **Comment**: Leaves a note in the flow. It doesn't affect how the flow runs.
   {% include shot.html file="features/flow-control/04-comment.webp" alt="Settings dialog of the Comment action, in Japanese" w="658" h="314" %}
@@ -67,11 +69,11 @@ You can choose from 16 comparison operators, such as "Equal to", "Greater than",
 - **End**: Marks the end of a block, such as a condition or a loop.
 - **On block error**: Sets, in one place, what to do when an error occurs in the actions it encloses. You can also set the number of retries and the interval between them. You can also configure it to catch calculation errors, such as division by 0.
   {% include shot.html file="features/flow-control/08-on-block-error.webp" alt="Settings dialog of the On block error action, in Japanese" w="668" h="539" %}
-- **Get last error**: Stores the details of the most recent error, where it occurred, and the action name in a variable.
+- **Get last error**: Stores the details of the most recent error, where it occurred, and the action name in a variable. Unless you turn on "Clear error", you might get the same error again the next time you use the action.
   {% include shot.html file="features/flow-control/12-get-last-error.webp" alt="Settings dialog of the Get last error action, in Japanese" w="658" h="314" %}
-- **Throw custom error**: Raises an error with a name and message that you define. Use it inside "On block error".
+- **Throw custom error**: Raises an error with a name and message that you define. You must place it inside "On block error". Add a custom error with the same name there to choose how to handle it.
   {% include shot.html file="features/flow-control/01-throw-custom-error.webp" alt="Settings dialog of the Throw custom error action, in Japanese" w="658" h="314" %}
-- **If safe stop requested**: Checks whether a safe stop has been requested. Use it when you want to clean up before the flow stops.
+- **If safe stop requested**: Checks whether a safe stop has been requested and, if so, runs the actions inside. Use it when you want to clean up before the flow stops. "Stop the flow" is off by default, so the flow doesn't stop unless you turn it on or add a "Stop flow" action inside.
   {% include shot.html file="features/flow-control/02-if-safe-stop-is-requested.webp" alt="Settings dialog of the If safe stop requested action, in Japanese" w="658" h="314" %}
 
 ## Run flow
@@ -79,4 +81,4 @@ You can choose from 16 comparison operators, such as "Equal to", "Greater than",
 - **Run desktop flow**: Calls another desktop flow as a child flow. You can pass input variables to it and receive its output variables.
   {% include shot.html file="features/run-flow/01-run-desktop-flow.webp" alt="Settings dialog of the Run desktop flow action, in Japanese" w="618" h="418" %}
 
-If you turn off the "Wait for flow to complete" setting, the child flow can run at the same time as the parent flow. In that case, you can't receive the child flow's output variables. Up to 6 flows can run alongside the parent flow, including flows called from child flows. When the parent flow ends, any child flows still running stop too. You can't set up flows so that they call each other.
+If you turn off the "Wait for flow to complete" setting, which is on by default, the child flow can run at the same time as the parent flow. In that case, you can't receive the child flow's output variables. Up to 6 flows can run alongside the parent flow, including flows called from child flows. When the parent flow ends, any child flows still running stop too. You can't set up flows so that they call each other. In organization tenants, the flows must be in the same environment.

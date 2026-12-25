@@ -8,6 +8,8 @@ summary: "変数グループのアクションを、公式リファレンスに�
 sources:
   - title: "変数のアクション リファレンス（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/variables"
+  - title: "Power Automate for desktop 2612 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2612"
 ---
 
 「変数」グループには、値を入れる、数える、並べ替える、絞り込むといった、データを扱う基本のアクションが集まっています。リストの項目もデータテーブルの行と列も、番号は 0 から始まります（Power Fx を有効にしたフローの式では 1 から）。
@@ -81,11 +83,11 @@ sources:
 
 - **データ テーブル内で検索または置換する**（Find or replace in data table）：表全体か1つの列から文字を探し、必要なら置き換えます。正規表現も使え、見つかった場所が表で返ります。
   {% include shot.html file="features/variables-data-table/05-find-or-replace-in-data-table.webp" alt="「データ テーブル内で検索または置換する」の設定画面" w="618" h="656" %}
-- **データ テーブルを並べ替える**（Sort data table）：1つの列を基準に、昇順か降順で並べ替えます。
+- **データ テーブルを並べ替える**（Sort data table）：1つの列を基準に、昇順か降順で並べ替えます。その列の値のデータ型がそろっていないとエラーになります。
   {% include shot.html file="features/variables-data-table/11-sort-data-table.webp" alt="「データ テーブルを並べ替える」の設定画面" w="618" h="418" %}
 - **フィルター データ テーブル**（Filter data table）：条件に合う行だけを新しい表に取り出します。AND の条件が OR より先に判定されます。
   {% include shot.html file="features/variables-data-table/12-filter-data-table.webp" alt="「フィルター データ テーブル」の設定画面" w="582" h="393" %}
-- **データ テーブルをマージする**（Merge data tables）：1つ目の表の下に2つ目の表をつなげます。列が多いときは、足す、無視する、エラーにする、から選びます。
+- **データ テーブルをマージする**（Merge data tables）：1つ目の表の下に2つ目の表をつなげます。結果は1つ目の表の変数に入り、1つ目の表そのものが変わります。列の数が違うときは、足す、無視する、エラーにする、から選びます。
   {% include shot.html file="features/variables-data-table/13-merge-data-tables.webp" alt="「データ テーブルをマージする」の設定画面" w="618" h="418" %}
 - **データ テーブルを結合する**（Join data tables）：決めたルールで2つの表を横に結び付けます。内部、左、完全の3種類の結合があります。
   {% include shot.html file="features/variables-data-table/14-join-data-tables.webp" alt="「データ テーブルを結合する」の設定画面" w="582" h="395" %}
@@ -94,9 +96,9 @@ sources:
 
 ## CSV と JSON
 
-- **CSV テキスト変数から読み取る**（Read from CSV text variable）：CSV 形式の文字をデータテーブルに変えます。区切り文字と、1行目を見出しにするかを選べます。
+- **CSV テキスト変数から読み取る**（Read from CSV text variable）：CSV 形式の文字をデータテーブルに変えます。区切り文字と、1行目を見出しにするかを選べます。既定では、日付は日時、数字は数値のように、近い型に変わります。文字のまま受け取るには「CSV フィールドをテキストとして取得する」をオンにします。
   {% include shot.html file="features/variables-data-table/15-read-from-csv-text-variable.webp" alt="「CSV テキスト変数から読み取る」の設定画面" w="618" h="418" %}
-- **データ テーブルをテキストに変換する**（Convert data table to text）：データテーブルを CSV 形式の文字に変えます。
+- **データ テーブルをテキストに変換する**（Convert data table to text）：データテーブルを CSV 形式の文字に変えます。既定では列名が入らないので、必要なら「列名を含めます」をオンにします。
   {% include shot.html file="features/variables-data-table/16-convert-data-table-to-text.webp" alt="「データ テーブルをテキストに変換する」の設定画面" w="618" h="418" %}
 - **JSON をカスタム オブジェクトに変換**（Convert JSON to custom object）：JSON の文字を、項目名で値を取り出せる形に変えます。Web API の応答を読むときの定番です。
   {% include shot.html file="features/variables/13-convert-json-to-custom-object.webp" alt="「JSON をカスタム オブジェクトに変換」の設定画面" w="618" h="418" %}
@@ -109,7 +111,7 @@ sources:
 
 - **フィルター リスト**（Filter list）：条件に合う項目だけをリストから取り出します。2605 で追加されました。
   {% include shot.html file="features/variables/19-filter-list.webp" alt="「フィルター リスト」の設定画面" w="618" h="418" %}
-- **Evaluate Power Fx expression**：Power Fx を有効にしていない普通のフローの中で、Power Fx の式を計算します。フローの書き方は変わりません。2612 で追加されました。
+- **Power Fx 式を実行する**（Evaluate Power Fx expression）：Power Fx を有効にしていない普通のフローの中で、Power Fx の式を計算し、結果を変数に入れます。フローの書き方は変わりません。2612 で追加されました。上の「Power FX 式を実行する」（Run Power Fx expression）とは、名前が似ていますが別のアクションです。
   {% include shot.html file="features/variables/20-evaluate-power-fx-expression.webp" alt="「Power Fx 式を実行する」の設定画面" w="658" h="402" %}
 
 変数の種類や、%で囲む式の書き方は[変数と式の記事]({{ '/features/pad-features-variables/' | relative_url }})にまとめています。

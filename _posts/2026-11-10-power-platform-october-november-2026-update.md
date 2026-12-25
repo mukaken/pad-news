@@ -13,6 +13,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-desktop-flow-templates"
   - title: "Use flowchart mode in Power Automate for desktop (preview)（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/flowchart-flow-designer"
+  - title: "581784 Export Monitor metrics via API or PAC CLI（ロードマップ・英語）"
+    url: "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581784"
 ---
 
 *日付は元の記事の公開日です。この記事は2026年12月25日にまとめました。*
@@ -27,7 +29,7 @@ sources:
 
 ## スケジュール トリガー
 
-これまでデスクトップフローを決まった時刻に動かすには、クラウドフローを1つ作って呼び出す必要がありました。スケジュール トリガーを使うと、ポータルのオートメーション センターから直接、時刻と繰り返しを決められます。分、時間、日、週、月の単位で繰り返せて、これから動く予定も一覧で見られます。
+これまでデスクトップフローを決まった時刻に動かすには、クラウドフローを1つ作って呼び出す必要がありました。スケジュール トリガーを使うと、ポータルのオートメーション センターから直接、時刻と繰り返しを決められます。分、時間、日、週、月の単位で繰り返せて、これから動く予定も一覧で見られます。英語の画面では、「Automation center」の「Manage」にある「Scheduled triggers (Preview)」から作ります。作るときに「Enable」をオンにしないと、無効のまま保存されて動きません。
 
 使うには、次のものが必要です。
 
@@ -68,7 +70,7 @@ PAD には [2607]({{ '/2026/07/16/pad-2607-release/' | relative_url }}) から�
 
 ## 管理者向けの関連する更新
 
-同じ記事では、Power Platform の監視（Monitor）の新機能も2つ、プレビューとして紹介されました。
+同じ記事では、Power Platform の監視（Monitor）の新機能も2つ、プレビューとして紹介されました。どちらも、12月の時点で使えるのはテナント管理者だけです。
 
 - **アラートの送り先を選べる**：アラートが出たときに動くトリガーが加わり、Teams への投稿や Azure DevOps の作業項目の作成につなげられます。
 - **監視の数値を書き出せる**：Monitor に残る30日より長く、自分の保管場所に残せます。ロードマップによると、デスクトップフローも対象です。

@@ -26,6 +26,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-database"
   - title: "AI Builder クレジットの終了（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/ai-builder/endofaibcredits"
+  - title: "ログの設定（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/configure-desktop-flow-logs"
 ---
 
 Power Automate for desktop（PAD）は、Windows の操作を自動化するアプリです。Windows 11 には最初から入っています。Web ページ、デスクトップアプリ、Excel、ファイル、メールなどの操作を「デスクトップフロー」として組み立て、くり返し実行できます。
@@ -56,7 +58,7 @@ Power Automate for desktop（PAD）は、Windows の操作を自動化するア�
 | 実行の記録の一元管理 | 使えない | 使えない | 使える |
 | AI Builder、プレミアムのコネクタ、無人実行（別のライセンス） | 使えない | 使えない | 使える |
 
-職場または学校アカウントで使うには、既定の環境に Dataverse のデータベースが必要です。
+職場または学校アカウントで使うには、既定の環境に Dataverse のデータベースが必要です。無料で使う場合は、インストールしたあと初めてサインインしたときに、自動で作られます。
 
 ## プレミアムの機能
 
@@ -84,7 +86,7 @@ Power Automate for desktop（PAD）は、Windows の操作を自動化するア�
 - **Power Automate Premium**：無人実行とホスト型 RPA を除く、プレミアムの機能が使えます。
 - **Power Automate Process**：人がいない状態で動かす「無人実行」に必要です。
 - **AI Builder**：使った分だけクレジットを消費します。以前は専用のクレジットを追加で買え、Premium にも付いていましたが、2026年11月1日で終わりました。すでに持っている分は契約期間の終わりまで使え、そのあとは Copilot クレジットが必要です。
-- **従量課金**：Azure の契約を使い、使った分だけ支払います。
+- **従量課金**：Azure の契約を使い、使った分だけ支払います。環境ごとに有効にするもので、その環境の中で、プレミアムの機能のほとんどを使えます。
 - **試用版**：90日間使えます。
 
 金額は変わることがあるので、Microsoft の料金ページで確かめてください。
@@ -98,7 +100,7 @@ Power Automate for desktop（PAD）は、Windows の操作を自動化するア�
 
 ## 知っておきたい制限
 
-- 1回の実行で記録されるアクションは1万件までです。超えた分も動きますが、記録には残りません（ログの新しい形式を使う場合は、もっと多く残せます）。
+- 1回の実行で記録されるアクションは1万件までです。超えた分も動きますが、記録には残りません（クラウドフローから動かした実行では、管理者がログを新しい形式の V2 に変えると、もっと多く残せます）。
 - 新しいバージョンで作ったフローは、古いバージョンでは開けないことがあります。
 - デスクトップフローを Microsoft Copilot Studio のツールとして使うことには対応していません。
 

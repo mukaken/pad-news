@@ -63,7 +63,7 @@ These actions work with EC2 virtual machines and EBS disks. You need an AWS acco
   {% include shot.html file="features/aws-ec2/02-end-ec2-session.webp" alt="Settings dialog of the End EC2 session action, in Japanese" w="620" h="295" %}
 - **Start EC2 instance**: Starts an instance.
   {% include shot.html file="features/aws-ec2-instances/01-start-ec2-instance.webp" alt="Settings dialog of the Start EC2 instance action, in Japanese" w="582" h="393" %}
-- **Stop EC2 instance**: Stops an instance. You can also choose to force the stop or to hibernate.
+- **Stop EC2 instance**: Stops an instance. You can also choose to force the stop or to hibernate. A forced stop gives the instance no chance to save data that hasn't been written yet. Hibernation works only for instances that had it enabled at launch, and if it fails, the instance shuts down normally.
   {% include shot.html file="features/aws-ec2-instances/02-stop-ec2-instance.webp" alt="Settings dialog of the Stop EC2 instance action, in Japanese" w="582" h="429" %}
 - **Reboot EC2 instance**: Reboots an instance.
   {% include shot.html file="features/aws-ec2-instances/03-reboot-ec2-instance.webp" alt="Settings dialog of the Reboot EC2 instance action, in Japanese" w="582" h="393" %}
@@ -90,7 +90,7 @@ These actions work with EC2 virtual machines and EBS disks. You need an AWS acco
 
 ## Azure
 
-You need an Azure subscription, and the ID and secret of an app registered in Microsoft Entra ID.
+You need an Azure subscription, the ID and secret of an app registered in Microsoft Entra ID, and the tenant ID. If you don't enter a subscription ID, the default subscription is used.
 
 - **Create session**: Connects to Azure.
   {% include shot.html file="features/azure/01-create-session.webp" alt="Settings dialog of the Create session action, in Japanese" w="582" h="429" %}

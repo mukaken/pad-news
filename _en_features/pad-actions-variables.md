@@ -8,6 +8,8 @@ summary: "Covers the actions in the Variables group: the 36 in the official refe
 sources:
   - title: "Variable actions (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/variables"
+  - title: "Power Automate for desktop 2612 release notes (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2612"
 ---
 
 The "Variables" group brings together the basic actions for handling data, such as setting values, counting, sorting, and filtering. List items and the rows and columns of data tables are all numbered from 0 (from 1 in the formulas of flows with Power Fx enabled).
@@ -81,11 +83,11 @@ The screenshots show each action's settings dialog just after you open the actio
 
 - **Find or replace in data table**: Searches the whole table or a single column for text and replaces it if needed. You can also use regular expressions, and the locations found are returned as a table.
   {% include shot.html file="features/variables-data-table/05-find-or-replace-in-data-table.webp" alt="Settings dialog of the Find or replace in data table action, in Japanese" w="618" h="656" %}
-- **Sort data table**: Sorts by a single column, in ascending or descending order.
+- **Sort data table**: Sorts by a single column, in ascending or descending order. If the values in that column aren't all of the same data type, an error occurs.
   {% include shot.html file="features/variables-data-table/11-sort-data-table.webp" alt="Settings dialog of the Sort data table action, in Japanese" w="618" h="418" %}
 - **Filter data table**: Extracts only the rows that meet the conditions into a new table. AND conditions are evaluated before OR conditions.
   {% include shot.html file="features/variables-data-table/12-filter-data-table.webp" alt="Settings dialog of the Filter data table action, in Japanese" w="582" h="393" %}
-- **Merge data tables**: Appends the second table below the first. If there are extra columns, you choose whether to add them, ignore them, or throw an error.
+- **Merge data tables**: Appends the second table below the first. The result goes into the first table's variable, so the first table itself changes. If the tables have different numbers of columns, you choose whether to add the extra columns, ignore them, or throw an error.
   {% include shot.html file="features/variables-data-table/13-merge-data-tables.webp" alt="Settings dialog of the Merge data tables action, in Japanese" w="618" h="418" %}
 - **Join data tables**: Links two tables side by side according to the rules you set. There are three types of join: inner, left, and full.
   {% include shot.html file="features/variables-data-table/14-join-data-tables.webp" alt="Settings dialog of the Join data tables action, in Japanese" w="582" h="395" %}
@@ -94,9 +96,9 @@ The screenshots show each action's settings dialog just after you open the actio
 
 ## CSV and JSON
 
-- **Read from CSV text variable**: Converts text in CSV format to a data table. You can choose the delimiter and whether to use the first row as headers.
+- **Read from CSV text variable**: Converts text in CSV format to a data table. You can choose the delimiter and whether to use the first row as headers. By default, values are converted to the closest matching type, such as datetime for dates and numeric for numbers. To keep them as text, turn on "Get CSV fields as text".
   {% include shot.html file="features/variables-data-table/15-read-from-csv-text-variable.webp" alt="Settings dialog of the Read from CSV text variable action, in Japanese" w="618" h="418" %}
-- **Convert data table to text**: Converts a data table to text in CSV format.
+- **Convert data table to text**: Converts a data table to text in CSV format. Column names aren't included by default, so turn on "Include column names" if you need them.
   {% include shot.html file="features/variables-data-table/16-convert-data-table-to-text.webp" alt="Settings dialog of the Convert data table to text action, in Japanese" w="618" h="418" %}
 - **Convert JSON to custom object**: Converts JSON text to a form that lets you get values by property name. It's the standard choice for reading responses from web APIs.
   {% include shot.html file="features/variables/13-convert-json-to-custom-object.webp" alt="Settings dialog of the Convert JSON to custom object action, in Japanese" w="618" h="418" %}
@@ -109,7 +111,7 @@ The release notes announced these actions as new, but they don't appear in the l
 
 - **Filter list**: Extracts only the items that meet the conditions from a list. Added in 2605.
   {% include shot.html file="features/variables/19-filter-list.webp" alt="Settings dialog of the Filter list action, in Japanese" w="618" h="418" %}
-- **Evaluate Power Fx expression**: Evaluates a Power Fx formula inside a regular flow that doesn't have Power Fx enabled. The way you write the flow doesn't change. Added in 2612.
+- **Evaluate Power Fx expression**: Evaluates a Power Fx formula inside a regular flow that doesn't have Power Fx enabled, and stores the result in a variable. The way you write the flow doesn't change. Added in 2612. It's a different action from "Run Power Fx expression" above, despite the similar name.
   {% include shot.html file="features/variables/20-evaluate-power-fx-expression.webp" alt="Settings dialog of the Evaluate Power Fx expression action, in Japanese" w="658" h="402" %}
 
 For the types of variables and how to write expressions enclosed in %, see [the article on variables and expressions]({{ '/en/features/pad-features-variables/' | relative_url }}).

@@ -14,13 +14,17 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/exchange"
   - title: "Deprecation of Basic authentication in Exchange Online (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online"
+  - title: "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon"
+    url: "https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078"
 ---
 
 There are 3 groups that handle email. Choose one based on the email you use.
 
-- **Email**: Email accounts whose IMAP and SMTP servers you can connect to with a user name and password. Microsoft 365 (Exchange Online) has discontinued IMAP access with only a password.
+- **Email**: Email accounts whose IMAP and SMTP servers you can connect to with a user name and password. Microsoft 365 (Exchange Online) has discontinued IMAP access with only a password. Password authentication for sending (SMTP) will also be turned off by default, gradually from around the end of January 2027. Administrators can request an exemption for up to 50 mailboxes, which can then keep using it until March 31, 2027.
 - **Outlook**: The classic Outlook app installed on your PC
 - **Exchange Server**: An Exchange server hosted on your company's premises
+
+In all 3 groups, the action that retrieves messages marks them as read by default. To leave them unread, turn off "Mark as read".
 
 To work directly with Microsoft 365 email in the cloud, you can also use Office 365 Outlook, one of the [cloud connectors]({{ '/en/features/pad-actions-cloud-custom/' | relative_url }}).
 
@@ -41,7 +45,7 @@ These actions require the classic Outlook app. They don't support the new Outloo
 
 - **Launch Outlook**: Launches Outlook and attaches to it.
   {% include shot.html file="features/outlook/01-launch-outlook.webp" alt="Settings dialog of the Launch Outlook action, in Japanese" w="582" h="393" %}
-- **Retrieve email messages from Outlook**: Retrieves messages from the account and folder you specify. Write a subfolder as `Inbox\Work`, for example.
+- **Retrieve email messages from Outlook**: Retrieves messages from the account and folder you specify. Write a subfolder as `Inbox\Work`, for example. When you filter by sender or recipient, an ordinary email address doesn't match messages whose addresses are stored in x.500 format.
   {% include shot.html file="features/outlook/02-retrieve-email-messages-from-outlook.webp" alt="Settings dialog of the Retrieve email messages from Outlook action, in Japanese" w="582" h="758" %}
 - **Send email through Outlook**: Sends a message. You can also send from a shared mailbox.
   {% include shot.html file="features/outlook/03-send-email-message-through-outlook.webp" alt="Settings dialog of the Send email through Outlook action, in Japanese" w="582" h="785" %}
@@ -60,7 +64,7 @@ These actions support Exchange 2010 through 2013 SP1. For Exchange Online, the o
 
 - **Connect to Exchange server**: Connects to the server. Run it before the other actions.
   {% include shot.html file="features/exchange-server/01-connect-to-exchange-server.webp" alt="Settings dialog of the Connect to Exchange server action, in Japanese" w="582" h="465" %}
-- **Retrieve Exchange email messages**: Retrieves messages from a personal or shared mailbox.
+- **Retrieve Exchange email messages**: Retrieves messages from a personal or shared mailbox. By default, it retrieves only unread messages.
   {% include shot.html file="features/exchange-server/02-retrieve-exchange-email-messages.webp" alt="Settings dialog of the Retrieve Exchange email messages action, in Japanese" w="582" h="760" %}
 - **Send Exchange email message**: Sends a message.
   {% include shot.html file="features/exchange-server/03-send-exchange-email-message.webp" alt="Settings dialog of the Send Exchange email message action, in Japanese" w="582" h="675" %}

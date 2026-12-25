@@ -16,6 +16,12 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/powerautomatesecretvariables"
   - title: "Power Automate 環境のアクション リファレンス（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/powerautomateenvironment"
+  - title: "ユーザーマッピング（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-user-mapping"
+  - title: "Azure Key Vault の資格情報（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-azurekeyvault-credential"
+  - title: "Power Automate for desktop 2610 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2610"
 ---
 
 パスワードや秘密のデータを、フローの中に直接書かずに扱うためのグループです。
@@ -24,7 +30,7 @@ sources:
 
 ## 暗号化（Cryptography）
 
-暗号化は AES、ハッシュは SHA256、SHA384、SHA512 に対応しています。元に戻すときは、暗号化したときと同じキー、文字コード、キーの長さなどが必要です。
+暗号化は AES、ハッシュは SHA256、SHA384、SHA512 に対応しています。元に戻すときは、暗号化したときと同じキー、文字コード、キーの長さなどが必要です。ソルトや初期化ベクトルを使ったときは、出力された値も元に戻すのに使うので、保存しておきます。キーを設定画面に直接入力したときは、その PC でしか使えません。別の PC でフローを開いたら、入れ直してください。
 
 - **AES でテキストを暗号化**（Encrypt text with AES）：文字を暗号化します。
   {% include shot.html file="features/cryptography/01-encrypt-text-with-aes.webp" alt="「AES でテキストを暗号化」の設定画面" w="582" h="417" %}
@@ -54,13 +60,15 @@ sources:
 
 ## 資格情報
 
-- **認証情報の取得**（Get credential）：Power Automate ポータルで作った資格情報から、ユーザー名とパスワードを取り出します。中身は CyberArk か Azure Key Vault に置きます。実行のときにだけ取り出され、ログには残りません。
+- **認証情報の取得**（Get credential）：Power Automate ポータルで作った資格情報から、ユーザー名とパスワードを取り出します。フローを実行するユーザーごとに使う資格情報を切り替える「ユーザーマッピング」も選べます（2.71 以降）。中身は CyberArk か Azure Key Vault に置きます。実行のときにだけ取り出され、ログには残りません。選べるのは、デスクトップフローで使う資格情報として作ったものだけです。フローを動かす PC は、コンソールやデザイナーから動かすときも、マシンとして登録しておく必要があります。
   {% include shot.html file="features/power-automate-secret-variables/01-get-credential.webp" alt="「認証情報の取得」の設定画面" w="582" h="393" %}
 
-- **CyberArk からパスワードを取得**（Get password from CyberArk）：CyberArk のサーバーに直接問い合わせて、パスワードを取り出します。
+- **CyberArk からパスワードを取得**（Get password from CyberArk）：CyberArk のサーバーに直接問い合わせて、パスワードを取り出します。CyberArk の Central Credential Provider の Web サービスを使います。NTLM 認証には対応していません。
   {% include shot.html file="features/cyberark/01-get-password-from-cyberark.webp" alt="「CyberArk からパスワードを取得」の設定画面" w="582" h="700" %}
 
 ## Power Automate 環境（Power Automate environment）
+
+新しいグループなので、使えるバージョンに注意してください。1つ読み取るアクションは 2602、環境とフローの情報を取るアクションは 2609、まとめて読み取るアクションは 2610 で加わりました。
 
 - **環境変数を取得する**（Retrieve environment variable）：Power Platform の環境変数を1つ読み取ります。
   {% include shot.html file="features/power-automate-environment/04-get-environment-variable.webp" alt="「環境変数を取得する(1件)」の設定画面" w="582" h="393" %}

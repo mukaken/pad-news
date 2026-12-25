@@ -72,7 +72,7 @@ You can configure the following through the registry, which you can deploy with 
 - Stop flows that contain cloud connectors from running
 - Hide the list of examples and Developer tools
 - Prevent actions from using network paths (UNC paths)
-- Allow operations that need admin rights in runs started from the cloud too
+- Allow operations that need admin rights in runs started from the cloud too (when this is on, the entire agent process runs with admin rights, not just the actions that need them)
 - Allow flows to automate apps that run with admin rights (UI access)
 
 **Machine registration**
@@ -89,27 +89,28 @@ As a company policy, you set which actions people may use.
 - You can block specific actions.
 - For browser, desktop app, and HTTP actions, you can limit the targets that a flow may work with.
 
-A flow that violates a policy is suspended and doesn't run until you fix it.
+A flow that violates a policy is suspended and doesn't run until you fix it, for example by deleting or disabling the actions that violate it. Cloud flows that use it are suspended too. After you fix it, select the desktop flow again in the cloud flow, and check that the cloud flow is turned on again. Violations in child flows called with "Run desktop flow" aren't checked.
 
 ## Roles (security roles)
 
 - **Environment Maker**: Can create flows and connections.
 - **Desktop Flows Machine Owner**: Manages machines and machine groups.
 - **Desktop Flows Machine User**: Only uses the flows and machines shared with them.
-- **Desktop Flows Machine User Can Share**: Can share them as well as use them.
+- **Desktop Flows Machine User Can Share**: Uses flows and machines shared with them, and can also share those machines with other people.
 - **Desktop Flows Machine Configuration Admin**: Manages the virtual machine images (VM images) and virtual networks used for hosted RPA.
 
 ## Storage format (v2 schema)
 
-This is the current standard format for storing desktop flows in Dataverse. It has been the default since October 1, 2024, and the older v1 is deprecated. It requires version 2.29 or later. It saves capacity, and features such as tags, version control, and UI elements collections need it. You can't move a flow back to v1 if it uses features that only v2 has.
+This is the current standard format for storing desktop flows in Dataverse. It has been the default since October 1, 2024, and the older v1 is deprecated. It requires version 2.29 or later. It saves capacity, and features such as tags, version control, and UI elements collections need it. You can't move a flow back to v1 if it uses features that only v2 has. A flow definition can have up to 16 million characters, and you can't save a flow that exceeds this. Don't put large data directly in places such as a variable's default value. Pass it as an input variable, or split the flow into child flows.
 
 ## From development to production (ALM)
 
 You package flows in a solution and move them through the development, test, and production environments.
 
 - Put cloud flows, desktop flows, and connection references in the same solution.
+- Managed solutions are recommended for moving flows to production. Before you export, open the flow's menu in the solution and select "Advanced" > "Add required objects" so that no components are left out.
 - Azure DevOps pipelines can automate exporting, recording changes, and deploying to production.
 - A flow definition is a text file, so you can compare it with the previous version.
-- You can also create connections with a service principal instead of a person's account.
+- You can also create connections with a service principal instead of a person's account. You can't do this in the portal, so you use the Web API.
 
 For more about sharing desktop flows and permissions, see also [the console article]({{ '/en/features/pad-features-console/' | relative_url }}).

@@ -30,6 +30,10 @@ sources:
     url: "https://medium.com/ibm-watson/saying-farewell-to-watson-retrieve-and-rank-and-document-conversion-bff702058f35"
   - title: "List of discontinued features (end date of Tone Analyzer) (BMC)"
     url: "https://docs.helixops.ai/bin/Service-Management/Employee-Digital-Workplace/BMC-Helix-Virtual-Agent/hva253/Release-notes-and-notices/Deprecated-and-discontinued-features"
+  - title: "End of AI Builder credits (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/ai-builder/endofaibcredits"
+  - title: "Power Automate for desktop 2609 release notes (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2609"
 ---
 
 If you're building something new, AI Builder and a local LLM are the options to consider. The three cognitive groups have been around for a long time, and many of the services they connect to have ended. Assume that the IBM group, and Spell check and the three text actions in the Microsoft group, no longer work. We found no notice that the Google services are ending.
@@ -38,7 +42,7 @@ The screenshots show each action's settings dialog just after you open the actio
 
 ## AI Builder (preview)
 
-You need an organization premium account, and an administrator has to enable Copilot. The actions consume AI Builder credits or Copilot credits according to how much you use them. All of these actions are in preview.
+You need an organization premium account, and an administrator has to enable Copilot. The actions consume credits according to how much you use them. On November 1, 2026, AI Builder credit add-ons reached end of life, and new premium licenses no longer include AI Builder credits. Credits you already have can be used until your contract ends. If you have none, you need Copilot credits. Without either, the actions don't work. All of these actions are in preview and aren't meant for production use. Their functionality might be restricted.
 
 - **Create text with GPT (preview)**: Generates text from the instructions you write. You get an error unless you place a message or an input dialog after it so that a person can review the result. You have to apply before you can use this action.
   {% include shot.html file="features/ai-builder/01-create-text-with-gpt.webp" alt="Settings dialog of the Create text with GPT (preview) action, in Japanese" w="582" h="411" %}
@@ -57,7 +61,7 @@ You need an organization premium account, and an administrator has to enable Cop
 
 ## Local LLM (an action not yet in the official reference)
 
-- **Invoke Local LLM**: Sends instructions and files to a server that's compatible with the OpenAI chat completions API. Models you run with Ollama are one example of what you can use. Added in 2606.
+- **Invoke Local LLM**: Sends instructions and files to a server that's compatible with the OpenAI chat completions API. Models you run with Ollama are one example of what you can use. If you connect to a server outside your company, the instructions and files leave the company too, so check the endpoint. Added in 2606.
   {% include shot.html file="features/llm/01-invoke-llm.webp" alt="Settings dialog of the Invoke Local LLM action, in Japanese" w="582" h="659" %}
 
 ## Microsoft Cognitive

@@ -12,6 +12,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/mouseandkeyboard"
   - title: "クリップボードのアクション リファレンス（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/clipboard"
+  - title: "Power Automate for desktop 2609 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2609"
 ---
 
 人とのやり取りと、手の動きの再現をするグループです。画面を出せない実行（非対話モード）では、ダイアログやマウス、キーのアクションの多くがエラーになります。
@@ -22,7 +24,7 @@ sources:
 
 押されたボタンは変数に入ります。日本語版のアプリでも、入る値は `OK` や `Yes` のような英語です。
 
-- **メッセージを表示**（Display message）：メッセージを出し、ボタンが押されるのを待ちます。アイコンやボタンの組み合わせ、自動で閉じるまでの秒数を選べます。
+- **メッセージを表示**（Display message）：メッセージを出し、ボタンが押されるのを待ちます。アイコンやボタンの組み合わせ、自動で閉じるまでの秒数を選べます。自動で閉じたときは、「既定のボタン」（初期設定では1つ目のボタン）が押された扱いになります。
   {% include shot.html file="features/message-boxes/01-display-message.webp" alt="「メッセージを表示」の設定画面" w="582" h="633" %}
 - **入力ダイアログを表示**（Display input dialog）：文字を入力してもらいます。1行、複数行、パスワード用から選べます。
   {% include shot.html file="features/message-boxes/02-display-input-dialog.webp" alt="「入力ダイアログを表示」の設定画面" w="582" h="476" %}
@@ -34,16 +36,18 @@ sources:
   {% include shot.html file="features/message-boxes/05-display-select-file-dialog.webp" alt="「ファイルの選択ダイアログを表示」の設定画面" w="582" h="525" %}
 - **フォルダーの選択ダイアログを表示**（Display select folder dialog）：フォルダーを選んでもらいます。
   {% include shot.html file="features/message-boxes/06-display-select-folder-dialog.webp" alt="「フォルダーの選択ダイアログを表示」の設定画面" w="582" h="393" %}
-- **カスタム フォームを表示**（Display custom form）：入力欄や選択肢を自由に並べた画面を出します。専用のデザイナーで作ります。
+- **カスタム フォームを表示**（Display custom form）：入力欄や選択肢を自由に並べた画面を出します。専用のデザイナーで作ります。変数には、押されたボタンの文字ではなく、デザイナーで決めたボタンの ID が入ります。
   {% include shot.html file="features/message-boxes/07-display-custom-form.webp" alt="「カスタム フォームを表示」の設定画面" w="582" h="393" %}
 
 ## マウスとキーボード（Mouse and keyboard）
+
+「マウス クリックの送信」と「キーの送信」を管理者として動いているアプリに使うときは、Power Automate も管理者として起動します。
 
 - **マウスの移動**（Move mouse）：指定した位置にマウスを動かします。
   {% include shot.html file="features/mouse-and-keyboard/03-move-mouse.webp" alt="「マウスの移動」の設定画面" w="582" h="437" %}
 - **マウスを画像に移動**（Move mouse to image）：画面から画像を探し、その上にマウスを動かします。続けてクリックもできます。
   {% include shot.html file="features/mouse-and-keyboard/04-move-mouse-to-image.webp" alt="「マウスを画像に移動」の設定画面" w="582" h="572" %}
-- **画面上のテキストにマウスを移動する (OCR)**（Move mouse to text on screen (OCR)）：画面の文字を OCR で探し、その上にマウスを動かします。
+- **画面上のテキストにマウスを移動する (OCR)**（Move mouse to text on screen (OCR)）：画面の文字を OCR で探し、その上にマウスを動かします。続けてクリックもできます。
   {% include shot.html file="features/mouse-and-keyboard/05-move-mouse-to-text-on-screen-ocr.webp" alt="「画面上のテキストにマウスを移動する (OCR)」の設定画面" w="582" h="661" %}
 - **マウス クリックの送信**（Send mouse click）：左、右、ダブル、中央のクリックや、ボタンの押し下げと離す操作を送ります。
   {% include shot.html file="features/mouse-and-keyboard/06-send-mouse-click.webp" alt="「マウス クリックの送信」の設定画面" w="582" h="393" %}
@@ -63,7 +67,7 @@ sources:
   {% include shot.html file="features/mouse-and-keyboard/01-block-input.webp" alt="「入力のブロック」の設定画面" w="582" h="393" %}
 - **キーボード識別子を取得する**（Get keyboard identifier）：今のキーボード配列の番号を取得します。
   {% include shot.html file="features/mouse-and-keyboard/11-get-keyboard-identifier.webp" alt="「キーボード識別子を取得する」の設定画面" w="582" h="393" %}
-- **キーボード識別子の設定**（Set keyboard identifier）：キーボード配列を切り替えます。
+- **キーボード識別子の設定**（Set keyboard identifier）：キーボード配列を切り替えます。2609 で追加されました。
   {% include shot.html file="features/mouse-and-keyboard/13-set-keyboard-layout.webp" alt="「キーボード識別子の設定」の設定画面" w="582" h="393" %}
 
 ## クリップボード（Clipboard）

@@ -30,6 +30,10 @@ sources:
     url: "https://medium.com/ibm-watson/saying-farewell-to-watson-retrieve-and-rank-and-document-conversion-bff702058f35"
   - title: "廃止された機能の一覧（Tone Analyzer の終了日）（BMC・英語）"
     url: "https://docs.helixops.ai/bin/Service-Management/Employee-Digital-Workplace/BMC-Helix-Virtual-Agent/hva253/Release-notes-and-notices/Deprecated-and-discontinued-features"
+  - title: "AI Builder クレジットの終了（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/ai-builder/endofaibcredits"
+  - title: "Power Automate for desktop 2609 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2609"
 ---
 
 新しく作るなら AI Builder かローカル LLM が候補です。コグニティブの3グループは以前からあるもので、つなぐ先のサービスの多くが終わっています。IBM のグループと、Microsoft の Spell Check と文章の3つは、もう使えないと考えてください。Google のサービスには、終了の案内は見つかりませんでした。
@@ -38,7 +42,7 @@ sources:
 
 ## AI Builder（プレビュー）
 
-組織のプレミアムアカウントと、管理者による Copilot の有効化が必要です。使った分だけ、AI Builder クレジットか Copilot クレジットを消費します。どのアクションもプレビューです。
+組織のプレミアムアカウントと、管理者による Copilot の有効化が必要です。使った分だけクレジットを消費します。AI Builder クレジットは、追加パックの提供が2026年11月1日で終わり、それより後のプレミアムのライセンスにも付かなくなりました。契約中の分は契約が終わるまで使えます。手持ちがなければ Copilot クレジットが必要で、どちらもないと動きません。どのアクションもプレビューで、本番の業務での利用は想定されていません。機能が制限されることもあります。
 
 - **GPT でテキストを作成する (プレビュー)**（Create text with GPT (preview)）：指示を書いて文章を作らせます。後ろに、結果を人が確認するメッセージか入力ダイアログを置かないとエラーになります。利用には申し込みが必要です。
   {% include shot.html file="features/ai-builder/01-create-text-with-gpt.webp" alt="「GPT でテキストを作成する (プレビュー)」の設定画面" w="582" h="411" %}
@@ -57,7 +61,7 @@ sources:
 
 ## ローカル LLM（公式リファレンスにまだ載っていないアクション）
 
-- **Invoke Local LLM**：OpenAI のチャット補完 API と互換性のあるサーバーに、指示とファイルを送ります。Ollama で動かしているモデルなどが対象です。2606 で追加されました。
+- **Invoke Local LLM**：OpenAI のチャット補完 API と互換性のあるサーバーに、指示とファイルを送ります。Ollama で動かしているモデルなどが対象です。社外のサーバーを接続先にすると、指示とファイルも社外に出るので、接続先を確かめてください。2606 で追加されました。
   {% include shot.html file="features/llm/01-invoke-llm.webp" alt="「Invoke LLM」の設定画面" w="582" h="659" %}
 
 ## Microsoft コグニティブ（Microsoft Cognitive）

@@ -12,6 +12,8 @@ sources:
     url: "https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478"
   - title: "Exchange Online の基本認証の廃止（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online"
+  - title: "Outlook.com の基本認証の終了（Microsoft サポート・英語）"
+    url: "https://support.microsoft.com/en-us/topic/c5d65390-9676-4763-b41f-d7986499a90d"
 ---
 
 機能やアクションの説明とは別に、Microsoft Learn には「こうしたいときはどうするか」という記事があります。目的別に全部並べました。リンク先は英語です。
@@ -28,7 +30,7 @@ sources:
 
 - [メールの本文に画像を入れる](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/add-images-email-messages)
 - [共有メールボックスを使う](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/outlook-shared-mailbox)
-- [2段階認証のアカウントでメールを使う](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/automate-emails-accounts-two-step-verification)（アプリ パスワードを使う方法です。Microsoft 365 と Outlook.com のメールの受信には、もう使えません）
+- [2段階認証のアカウントでメールを使う](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/automate-emails-accounts-two-step-verification)（アプリ パスワードを使う方法です。Outlook.com のメールの送受信と、Microsoft 365 のメールの受信には、もう使えません。Microsoft 365 からの送信も、使えなくなる予定です）
 
 ## Excel・Word
 
@@ -106,7 +108,7 @@ VBScript は Windows で廃止が決まっています。2027年以降に出る 
 - [無人実行の画面の解像度を決める](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/set-screen-resolution-unattended-mode)
 - [無人実行でトラブルシューティング ツールを使う](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/run-troubleshooter-unattended)
 - [無人実行の失敗を調べる](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/troubleshoot-unattended-execution-failures)
-- [Power Automate を管理者として動かす](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/run-power-automate-elevated-rights)
+- [Power Automate を管理者として動かす](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/run-power-automate-elevated-rights)（PC の前で動かすときの方法です。クラウドフローから動かすときは効きません）
 - [管理者権限で動くアプリを操作できるようにする（UI アクセス、2.68 以降）](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/enable-ui-access)
 - [Power Automate を更新する（前のバージョンに戻すのはサポート外）](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/update_power_automate)
 - [プロキシを設定する](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/proxy-settings)

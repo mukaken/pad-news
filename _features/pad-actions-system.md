@@ -59,11 +59,11 @@ Windows そのものを操作するアクションです。サービスの操作
   {% include shot.html file="features/workstation/09-control-screen-saver.webp" alt="「スクリーンセーバーの制御」の設定画面" w="658" h="314" %}
 - **画面の解像度を取得**（Get screen resolution）：モニターの幅、高さ、色数、周波数を取得します。
   {% include shot.html file="features/workstation/10-get-screen-resolution.webp" alt="「画面の解像度を取得」の設定画面" w="618" h="418" %}
-- **画面の解像度を設定**（Set screen resolution）：モニターの解像度を変えます。リモートデスクトップで動く無人実行では効きません。
+- **画面の解像度を設定**（Set screen resolution）：モニターの解像度を変えます。リモートデスクトップで動く無人実行など、リモートのセッションでは効きません。クラウドフローから動かすときは、その PC の画面に直接つないだ状態（コンソール セッション）にしておく必要があります。
   {% include shot.html file="features/workstation/11-set-screen-resolution.webp" alt="「画面の解像度を設定」の設定画面" w="618" h="472" %}
 - **ユーザーをログオフ**（Log off user）：今のユーザーをサインアウトさせます。フローもそこで終わります。
   {% include shot.html file="features/workstation/13-log-off-user.webp" alt="「ユーザーをログオフ」の設定画面" w="618" h="418" %}
-- **コンピューターのシャットダウン**（Shutdown computer）：シャットダウン、再起動、スリープ、休止のどれかを行います。フローもそこで終わります。
+- **コンピューターのシャットダウン**（Shutdown computer）：シャットダウン、再起動、スリープ、休止のどれかを行います。フローもそこで終わります。確認の画面が出るのはフローデザイナーから動かしたときだけで、コンソールやクラウドフローからの実行では確認なしで進みます。「ユーザーをログオフ」も同じです。
   {% include shot.html file="features/workstation/12-shutdown-computer.webp" alt="「コンピューターのシャットダウン」の設定画面" w="618" h="418" %}
 
 ## Windows サービス（Windows services）

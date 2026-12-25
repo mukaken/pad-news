@@ -56,7 +56,7 @@ The screenshots show each action's settings dialog just after you open the actio
 
 - **Convert text to number**: Converts text made up of digits to a number you can calculate with.
   {% include shot.html file="features/text/08-convert-text-to-number.webp" alt="Settings dialog of the Convert text to number action, in Japanese" w="582" h="393" %}
-- **Convert number to text**: Converts a number to text. You choose the number of decimal places and whether to use a thousands separator.
+- **Convert number to text**: Converts a number to text. You choose the number of decimal places and whether to use a thousands separator. The defaults are 2 decimal places and a thousands separator, so change them when you want to convert something like an ID number as is.
   {% include shot.html file="features/text/09-convert-number-to-text.webp" alt="Settings dialog of the Convert number to text action, in Japanese" w="620" h="382" %}
 - **Convert text to datetime**: Converts text to a date and time. You can specify the original format, such as `yyyyMMdd`.
   {% include shot.html file="features/text/10-convert-text-to-datetime.webp" alt="Settings dialog of the Convert text to datetime action, in Japanese" w="582" h="393" %}
@@ -69,5 +69,5 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/date-time/03-get-current-date-and-time.webp" alt="Settings dialog of the Get current date and time action, in Japanese" w="582" h="393" %}
 - **Add to datetime**: Adds seconds, minutes, hours, days, months, or years to a date and time. Use a negative number to subtract.
   {% include shot.html file="features/date-time/01-add-to-datetime.webp" alt="Settings dialog of the Add to datetime action, in Japanese" w="582" h="393" %}
-- **Subtract dates**: Finds the difference between two dates and times in days, hours, minutes, or seconds.
+- **Subtract dates**: Finds the difference between two dates and times in days, hours, minutes, or seconds. It subtracts "Subtract date" from "From date", so you generally put the later date and time in "From date".
   {% include shot.html file="features/date-time/02-subtract-dates.webp" alt="Settings dialog of the Subtract dates action, in Japanese" w="620" h="382" %}

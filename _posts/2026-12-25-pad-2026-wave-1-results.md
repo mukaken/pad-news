@@ -13,6 +13,8 @@ sources:
     url: "https://mc.merill.net/message/MC1472191"
   - title: "2026 release wave 1 plans for Microsoft Dynamics 365, Microsoft Power Platform, and Copilot Studio offerings（公式ブログ・英語、2026年3月18日）"
     url: "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/03/18/2026-release-wave-1-plans-for-microsoft-dynamics-365-microsoft-power-platform-and-copilot-studio-offerings/"
+  - title: "UI アクセスの有効化（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/enable-ui-access"
 ---
 
 Microsoft は、半年ごとに新機能の計画を公開してきました。その最後が、2026年4月から9月までの「2026 release wave 1」です。デスクトップフローの19件が、計画のとおりに出たかを調べました。
@@ -42,7 +44,7 @@ Microsoft は、半年ごとに新機能の計画を公開してきました。�
 
 日付は計画のページの記録で、PAD の新しい版が出た日とは少しずれるものがあります。たとえばバージョン管理は、4月の 2604 のリリースノートで一般提供とされていました。
 
-**管理者権限のアプリの操作**は、無人実行のときに UI オートメーションの部品だけを「UI アクセス」という権限で動かす仕組みです。PAD そのものを管理者として動かさなくても、管理者権限で開いたアプリを操作できます。
+**管理者権限のアプリの操作**は、UI オートメーションの部品だけを「UI アクセス」という権限で動かす仕組みです。PAD そのものを管理者として動かさなくても、管理者権限で開いたアプリを操作できます。計画の名前は「無人実行」ですが、公式の説明ページでは有人実行でも使えるとされています。既定ではオフなので、PAD 2.68 以降を入れたマシンのレジストリで有効にします。
 
 ## 提供を確かめられなかった機能（3件）
 

@@ -13,6 +13,8 @@ sources:
     url: "https://mc.merill.net/message/MC1472191"
   - title: "2026 release wave 1 plans for Microsoft Dynamics 365, Microsoft Power Platform, and Copilot Studio offerings (official blog, March 18, 2026)"
     url: "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/03/18/2026-release-wave-1-plans-for-microsoft-dynamics-365-microsoft-power-platform-and-copilot-studio-offerings/"
+  - title: "Enable UI Access to automate elevated applications (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/enable-ui-access"
 ---
 
 Microsoft used to publish a plan for new features every half year. The last of these is "2026 release wave 1", which covers April to September 2026. We looked at whether the 19 desktop flow items came out as planned.
@@ -42,7 +44,7 @@ The plan's page was last updated on **September 1, 2026**, and since October it 
 
 The dates are the ones recorded on the plan's page, and some are slightly different from the day the new version of PAD came out. Version control, for example, was already described as generally available in the April release notes for 2604.
 
-**Automating administrator-level applications** works by giving only the UI automation component a permission called "UI access" during unattended runs. You can operate an app that was opened with administrator rights without running PAD itself as an administrator.
+**Automating administrator-level applications** works by giving only the UI automation component a permission called "UI access". You can operate an app that was opened with administrator rights without running PAD itself as an administrator. The name in the plan says "unattended runs", but the official documentation says it works in attended runs too. It's off by default, so you turn it on in the registry of a machine that has PAD 2.68 or later.
 
 ## Features we couldn't confirm as available (3)
 

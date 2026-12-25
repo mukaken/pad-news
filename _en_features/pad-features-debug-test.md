@@ -24,6 +24,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2606"
   - title: "Power Automate for desktop 2608 release notes (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2608"
+  - title: "Power Automate for desktop 2602 release notes (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2602"
 ---
 
 ## Error handling
@@ -35,13 +37,13 @@ There are two kinds of errors: "design-time errors", where a configuration mista
 You configure these under "On error" in the action.
 
 - **Retry**: Tries the action again, with the number of times and the interval you set.
-- **Continue flow run**: Choose from going to the next action, repeating the action, or going to a label.
+- **Continue flow run**: Choose from going to the next action, repeating the action until it succeeds, or going to a label.
 - **New rule**: Adds one of two steps: setting a variable or running a subflow.
 - **Advanced**: Sets a different response for each type of error.
 
 ### Settings for a group of actions
 
-Wrap actions in "On block error" to apply the same handling to all of them at once. You can also retry from the beginning of the block. If you configure it to, the block also catches errors that don't come from an action, such as going past the end of a list.
+Wrap actions in "On block error" to apply the same handling to all of them at once. You can also retry from the beginning of the block. If an action inside the block has its own error handling, that comes first. If you configure it to, the block also catches errors that don't come from an action, such as going past the end of a list.
 
 ## Debugging
 
@@ -76,14 +78,14 @@ For the actions to use, see [the list of testing actions]({{ '/en/features/pad-a
 
 ## Flow checker (static analysis)
 
-The flow checker finds potential problems in how a flow is built, without running it, and shows warnings. According to the official documentation, it's available only in Managed Environments. The 2606 release notes say that it's now also available in pay-as-you-go environments if premium features are enabled and you have the required permissions. The official page lists the following rules.
+The flow checker finds potential problems in how a flow is built, without running it, and shows warnings. Select the "Flow checker" button on the right side of the designer to see the problems it found and how to fix them. According to the official documentation, it's available only in Managed Environments. The 2606 release notes say that it's now also available in pay-as-you-go environments if premium features are enabled and you have the required permissions. The official page lists the following rules.
 
 - **Security**: Unsafe handling of passwords
 - **Design**: Subflows that call each other, an empty "On block error", an If with no content, loops that never end
-- **Maintainability**: Variable names longer than 40 characters, input/output variables without default values, more than 25 input/output variables, If actions nested more than 5 levels deep, actions that never run, unnecessary subflows
+- **Maintainability**: Variable names longer than 40 characters, input/output variables without default values, more than 25 input/output variables, If actions nested more than 5 levels deep, actions that never run, unnecessary subflows (empty ones, or ones that typically have fewer than 5 actions)
 - **Performance**: More than 10 waits, long waits of more than 600 seconds
 
-Updates sometimes extend what the checker can find. For example, starting with 2604, it also finds unreachable parts after a custom error. Admins can turn rules on or off and change their severity and thresholds.
+Updates sometimes extend what the checker can find. For example, starting with 2604, it also finds unreachable parts after a custom error. For each environment, admins and users with the required permissions can turn rules on or off and change their severity and thresholds. In the Power Automate portal, select "Flow checker" on the "Desktop flows" page.
 
 ## Safe stop
 
@@ -100,6 +102,7 @@ This tool helps you find the cause when PAD isn't working properly. Open it from
 - Picture-in-picture
 - Installation
 - Connectivity for runs from the cloud
+- Clearing the cache, which is temporarily stored data (from 2602; this also closes any running Power Automate processes)
 - Time taken to sign in to Windows (from 2608)
 
 It can also collect detailed logs (verbose logs). This slows PAD down, so turn it on only while you reproduce the problem. For problems with runs from the cloud, you can also use the diagnostics in the machine runtime app.

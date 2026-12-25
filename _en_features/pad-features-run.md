@@ -28,11 +28,13 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/set-screen-resolution-unattended-mode"
   - title: "Power Automate for desktop 2607 release notes (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2607"
+  - title: "Schedule desktop flows with Scheduled triggers (preview) (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/schedule-desktop-flows"
 ---
 
 ## Run flows on your own PC
 
-- **Console**: Run a flow with the run button in its row.
+- **Console**: Run a flow with the run button in its row. You can run only one flow directly on your own PC at a time.
 - **Keyboard shortcuts**: Assign keys in the flow's properties, and you can run it from anywhere. There are also keys to pause, resume, and stop.
 - **Desktop shortcut**: Right-click a flow to create one.
 - **URL**: Run a flow from a browser, the Windows "Run" dialog, the command prompt, Task Scheduler, and so on. The format is as follows.
@@ -41,7 +43,7 @@ sources:
 ms-powerautomate:/console/flow/run?workflowId=[workflowId]
 ```
 
-You can also add input variable values to the URL. When you run a flow from a URL or shortcut, a confirmation dialog appears. It's there to prevent flows from being run without your knowledge, so it's safer to leave it on.
+A ready-made URL that also includes the environment ID is under "Details" in the flow's properties, so you can copy it. You can add values to the URL for text, numeric, and Boolean input variables. When you run a flow from a URL or shortcut, a confirmation dialog appears. It's there to prevent flows from being run without your knowledge, so it's safer to leave it on.
 
 ### What you see during a run
 
@@ -54,11 +56,15 @@ This feature runs a flow on a separate screen while you carry on with your own w
 - **Child session**: Opens another Windows screen. Mouse and keyboard operations also work.
 - **Virtual desktop**: Runs each flow in its own isolated space. It became generally available in 2607. Physical mouse and key operations, actions that use images, and screenshots aren't supported.
 
-You can use it on the Pro or Enterprise edition of Windows 10 and 11, or on Windows Server. You need administrator rights to enable it the first time. You can't open the same browser profile on both screens at the same time.
+You can use it on the Pro or Enterprise edition of Windows 10 and 11, or on Windows Server. You need administrator rights to enable it the first time. You can't open the same browser profile, or Office apps, on both screens at the same time. For runs started from a cloud flow, only attended runs in child session mode are supported.
+
+## Run flows with scheduled triggers (preview)
+
+You can run a desktop flow repeatedly at set times without creating a cloud flow. You create the trigger in the automation center in the Power Automate portal. You need a published flow and a registered machine or machine group. The feature is rolling out region by region, so you might not see it yet. For details, see the [article on the October and November update]({{ '/en/2026/11/10/power-platform-october-november-2026-update/' | relative_url }}).
 
 ## Run flows from a cloud flow
 
-Add the "Run a flow built with Power Automate for desktop" action to a cloud flow, and you can run a desktop flow on a schedule, when an email arrives, and so on. You can pass input variables and receive output variables. You need a premium license.
+Add the "Run a flow built with Power Automate for desktop" action to a cloud flow, and you can run a desktop flow on a schedule, when an email arrives, and so on. You can pass input variables and receive output variables. You need a premium license. The license must be held by the person who created the desktop flow connection.
 
 - **Attended runs**: Run on a PC where someone is signed in.
 - **Unattended runs**: Power Automate signs in to a PC where nobody is signed in, and runs the flow. You need a separate Process license.
@@ -69,7 +75,7 @@ Before an unattended run, check the following points.
 - The account you use can connect through Remote Desktop
 - The screen resolution. If it's different from when you built the flow, elements might not be found. You can set a fixed resolution in the flow's details.
 
-There are also "video logs", which keep a video of what happened just before an unattended run failed.
+There are also "video logs", which keep a video of what happened just before an unattended run failed. They require 2.66 or later. Turn on "Video logs" in the advanced parameters of the cloud flow action. By default, the last 60 seconds before the failure are saved on the machine that ran the flow.
 
 ### Limits
 

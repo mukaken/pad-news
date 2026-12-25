@@ -43,7 +43,7 @@ In the UI elements pane, you can sort elements, rename them, find where they're 
 
 ## Inspect UI elements
 
-This tool lists the elements on the screen as a tree and lets you check their attribute values. You can add even hard-to-find elements to your flow from here. Open it from the "Tools" menu in the designer or from the UI elements pane.
+This tool lists the elements on the screen as a tree and lets you check their attribute values. You can add even hard-to-find elements to your flow from here. Select "Inspect UI elements" in the "Tools" menu of the designer or in the UI elements pane to open it.
 
 ## Selectors
 
@@ -55,14 +55,14 @@ Inside a UI element is a specification called a "selector". For example, a Notep
 
 - **Selector builder**: Edits a selector visually. You can also write it directly as text.
 - **Operators**: Besides "Equal to", there are "Contains", "Starts with", "Ends with", "Regular expression match", and others. They let you handle titles where a date or number changes.
-- **Variables**: You can also include variables, as in `[Name="%WindowName%"]`.
+- **Variables**: You can also include variables, as in `[Name="%WindowName%"]`. In the visual editor, variables work only with "Equal to". To combine them with another operator, use the text editor.
 - **Multiple selectors**: You can prepare several for one element. They're tried from top to bottom, and the one that finds the element is used.
-- **Test**: Tells you the result in one of three ways: success, failed, or multiple UI elements found.
+- **Test**: Tells you the result in one of three ways: success, failed, or multiple UI elements found. If multiple elements are found, the flow works with the first one from the top left corner of the screen when it runs.
 - **Repair**: Fixes a selector that no longer works by capturing the correct element again. Selectors that contain variables can't be repaired.
 
 ## Fallback image
 
-This setting searches with an image you registered in advance when the selector doesn't find the element. You can register up to 1 image per element. It can't be used for data extraction. If you save the flow in version 2.44 or earlier, the registered image is deleted.
+This setting searches with an image you registered in advance when the selector doesn't find the element. You can register up to 1 image per element. It can't be used for data extraction. It also can't be used in actions that check or wait for the content of a window or web page when the condition is "Contains text" or "Doesn't contain text". If you save the flow in version 2.44 or earlier, the registered image is permanently deleted.
 
 ## Image-based automation
 
@@ -76,7 +76,7 @@ You can organize images in folders, and there's also a timer that waits a little
 
 ## UI elements collections
 
-This feature groups the UI elements you captured and shares them with other flows and people. When an app's screen changes, you fix the collection once and can apply the change to every flow that uses it. You need a premium license, version 2.43 or later, and an environment that uses the new storage format (v2 schema).
+This feature groups the UI elements you captured and shares them with other flows and people. When an app's screen changes, an owner or co-owner fixes the collection once and publishes the update. The change then applies to every flow in the same environment that uses it, starting with the next run. You need a premium license, version 2.43 or later, and an environment that uses the new storage format (v2 schema).
 
 ## AI-powered repair
 

@@ -12,6 +12,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/mouseandkeyboard"
   - title: "Clipboard actions (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/clipboard"
+  - title: "Power Automate for desktop 2609 release notes (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2609"
 ---
 
 These groups interact with people and reproduce manual mouse and keyboard work. In runs that can't show a screen (non-interactive mode), many of the dialog, mouse, and key actions fail with an error.
@@ -22,7 +24,7 @@ The screenshots show each action's settings dialog just after you open the actio
 
 The button that was pressed is stored in a variable. Even in the Japanese version of the app, the stored value is in English, such as `OK` or `Yes`.
 
-- **Display message**: Shows a message and waits for a button to be pressed. You can choose the icon, the combination of buttons, and the number of seconds until the message closes automatically.
+- **Display message**: Shows a message and waits for a button to be pressed. You can choose the icon, the combination of buttons, and the number of seconds until the message closes automatically. If it closes automatically, the flow continues as if the default button (the first button, unless you change it) was pressed.
   {% include shot.html file="features/message-boxes/01-display-message.webp" alt="Settings dialog of the Display message action, in Japanese" w="582" h="633" %}
 - **Display input dialog**: Asks the user to enter text. You can choose from single line, multiline, and password.
   {% include shot.html file="features/message-boxes/02-display-input-dialog.webp" alt="Settings dialog of the Display input dialog action, in Japanese" w="582" h="476" %}
@@ -34,16 +36,18 @@ The button that was pressed is stored in a variable. Even in the Japanese versio
   {% include shot.html file="features/message-boxes/05-display-select-file-dialog.webp" alt="Settings dialog of the Display select file dialog action, in Japanese" w="582" h="525" %}
 - **Display select folder dialog**: Asks the user to select a folder.
   {% include shot.html file="features/message-boxes/06-display-select-folder-dialog.webp" alt="Settings dialog of the Display select folder dialog action, in Japanese" w="582" h="393" %}
-- **Display custom form**: Shows a form with input fields and choices arranged however you like. You build it in a dedicated designer.
+- **Display custom form**: Shows a form with input fields and choices arranged however you like. You build it in a dedicated designer. The variable stores the ID of the button that was pressed, not its text.
   {% include shot.html file="features/message-boxes/07-display-custom-form.webp" alt="Settings dialog of the Display custom form action, in Japanese" w="582" h="393" %}
 
 ## Mouse and keyboard
+
+To use "Send mouse click" or "Send keys" with an app that runs as an administrator, start Power Automate as an administrator too.
 
 - **Move mouse**: Moves the mouse to the position you specify.
   {% include shot.html file="features/mouse-and-keyboard/03-move-mouse.webp" alt="Settings dialog of the Move mouse action, in Japanese" w="582" h="437" %}
 - **Move mouse to image**: Finds an image on the screen and moves the mouse over it. It can also click right after that.
   {% include shot.html file="features/mouse-and-keyboard/04-move-mouse-to-image.webp" alt="Settings dialog of the Move mouse to image action, in Japanese" w="582" h="572" %}
-- **Move mouse to text on screen (OCR)**: Finds text on the screen with OCR and moves the mouse over it.
+- **Move mouse to text on screen (OCR)**: Finds text on the screen with OCR and moves the mouse over it. It can also click right after that.
   {% include shot.html file="features/mouse-and-keyboard/05-move-mouse-to-text-on-screen-ocr.webp" alt="Settings dialog of the Move mouse to text on screen (OCR) action, in Japanese" w="582" h="661" %}
 - **Send mouse click**: Sends a left, right, double, or middle click, or presses or releases a mouse button.
   {% include shot.html file="features/mouse-and-keyboard/06-send-mouse-click.webp" alt="Settings dialog of the Send mouse click action, in Japanese" w="582" h="393" %}
@@ -63,7 +67,7 @@ The button that was pressed is stored in a variable. Even in the Japanese versio
   {% include shot.html file="features/mouse-and-keyboard/01-block-input.webp" alt="Settings dialog of the Block Input action, in Japanese" w="582" h="393" %}
 - **Get keyboard identifier**: Gets the number of the current keyboard layout.
   {% include shot.html file="features/mouse-and-keyboard/11-get-keyboard-identifier.webp" alt="Settings dialog of the Get keyboard identifier action, in Japanese" w="582" h="393" %}
-- **Set keyboard identifier**: Switches the keyboard layout.
+- **Set keyboard identifier**: Switches the keyboard layout. Added in 2609.
   {% include shot.html file="features/mouse-and-keyboard/13-set-keyboard-layout.webp" alt="Settings dialog of the Set keyboard identifier action, in Japanese" w="582" h="393" %}
 
 ## Clipboard

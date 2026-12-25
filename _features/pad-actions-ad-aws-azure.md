@@ -63,7 +63,7 @@ EC2 の仮想マシンと EBS のディスクを操作します。AWS の契約�
   {% include shot.html file="features/aws-ec2/02-end-ec2-session.webp" alt="「EC2 セッションを終了します」の設定画面" w="620" h="295" %}
 - **EC2 インスタンスを開始します**（Start EC2 instance）：インスタンスを起動します。
   {% include shot.html file="features/aws-ec2-instances/01-start-ec2-instance.webp" alt="「EC2 インスタンスを開始します」の設定画面" w="582" h="393" %}
-- **EC2 インスタンスを停止します**（Stop EC2 instance）：インスタンスを止めます。強制停止と休止も選べます。
+- **EC2 インスタンスを停止します**（Stop EC2 instance）：インスタンスを止めます。強制停止と休止も選べます。強制停止では、まだ書き込まれていないデータを保存する間がありません。休止は、インスタンスを作るときに有効にしておいた場合だけ使え、うまくいかないと普通に止まります。
   {% include shot.html file="features/aws-ec2-instances/02-stop-ec2-instance.webp" alt="「EC2 インスタンスを停止します」の設定画面" w="582" h="429" %}
 - **EC2 インスタンスを再起動します**（Reboot EC2 instance）：インスタンスを再起動します。
   {% include shot.html file="features/aws-ec2-instances/03-reboot-ec2-instance.webp" alt="「EC2 インスタンスを再起動します」の設定画面" w="582" h="393" %}
@@ -90,7 +90,7 @@ EC2 の仮想マシンと EBS のディスクを操作します。AWS の契約�
 
 ## Azure
 
-Azure の契約と、Microsoft Entra ID に登録したアプリの ID とシークレットが必要です。
+Azure の契約と、Microsoft Entra ID に登録したアプリの ID とシークレット、テナント ID が必要です。サブスクリプション ID を入れないと、既定のサブスクリプションが使われます。
 
 - **セッションを作成します**（Create session）：Azure につなぎます。
   {% include shot.html file="features/azure/01-create-session.webp" alt="「セッションを作成します」の設定画面" w="582" h="429" %}

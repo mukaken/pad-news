@@ -37,7 +37,7 @@ Libraries have a different role from the templates added in [2610]({{ '/en/2026/
 
 ## Moving from preview to general availability
 
-- **[Self-healing](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579906)**: When an element can't be found, AI creates an alternative selector and the flow continues. At general availability, Microsoft plans to add a flow-level setting that only logs the selector that would work, without applying the fix.
+- **[Self-healing](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579906)**: When an element can't be found, AI creates an alternative selector and the flow continues. In the current preview, you turn it on for each action. At general availability, Microsoft plans to add a flow-level setting that only logs the selector that would work, without applying the fix.
 - **[AI-assisted UI automation repair](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577869)**: During debugging, this feature checks the selectors one by one. For any that no longer match, it proposes a replacement after you capture the element again. The preview began in [2607]({{ '/en/2026/07/16/pad-2607-release/' | relative_url }}).
 
 ## What you can prepare now

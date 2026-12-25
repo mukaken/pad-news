@@ -14,6 +14,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/flowcontrol"
   - title: "フローを実行するのアクション リファレンス（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/runflow"
+  - title: "安全な停止（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/safe-stop"
 ---
 
 フローの道筋を決めるアクションです。4つのグループをまとめて紹介します。
@@ -22,7 +24,7 @@ sources:
 
 ## 条件（Conditionals）
 
-比べ方は「と等しい」「より大きい」「を含む」「空である」「空白である」など16種類から選べます。
+If、Else if、Case の比べ方は、「と等しい」「より大きい」「次を含む」「空である」「空白である」など16種類から選べます。
 
 - **If**：2つの値を比べ、条件に合うときだけ中のアクションを実行します。
   {% include shot.html file="features/conditionals/05-if.webp" alt="「If」の設定画面" w="658" h="388" %}
@@ -57,7 +59,7 @@ sources:
   {% include shot.html file="features/flow-control/13-wait.webp" alt="「待機」の設定画面" w="658" h="314" %}
 - **ラベル**（Label）：「移動先」で飛ぶ先の目印を置きます。
   {% include shot.html file="features/flow-control/09-label.webp" alt="「ラベル」の設定画面" w="658" h="314" %}
-- **移動先**（Go to）：ラベルを置いた場所に飛びます。エラーブロック、ループ、サブフローをまたいで飛ぶことはできません。
+- **移動先**（Go to）：ラベルを置いた場所に飛びます。条件の中など、別のスコープにあるラベルにも飛べますが、エラーブロック、ループ、ほかのサブフローは除きます。
   {% include shot.html file="features/flow-control/14-go-to.webp" alt="「移動先」の設定画面" w="658" h="314" %}
 - **コメント**（Comment）：フローの中にメモを残します。動作には影響しません。
   {% include shot.html file="features/flow-control/04-comment.webp" alt="「コメント」の設定画面" w="658" h="314" %}
@@ -67,11 +69,11 @@ sources:
 - **End**：条件やループなど、ブロックの終わりを示します。
 - **ブロック エラー発生時**（On block error）：囲んだアクションでエラーが起きたときの対応をまとめて決めます。再試行の回数と間隔も設定できます。設定すれば、0 で割ったときのような計算の誤りも拾えます。
   {% include shot.html file="features/flow-control/08-on-block-error.webp" alt="「ブロック エラー発生時」の設定画面" w="668" h="539" %}
-- **最後のエラーを取得**（Get last error）：直前に起きたエラーの内容、起きた場所、アクション名を変数に入れます。
+- **最後のエラーを取得**（Get last error）：最後に起きたエラーの内容、起きた場所、アクション名を変数に入れます。「エラーを消去する」をオンにしないと、次に使ったときも同じエラーが入ることがあります。
   {% include shot.html file="features/flow-control/12-get-last-error.webp" alt="「最後のエラーを取得」の設定画面" w="658" h="314" %}
-- **カスタム エラーをスローする**（Throw custom error）：自分で決めた名前とメッセージのエラーを発生させます。「ブロック エラー発生時」の中で使います。
+- **カスタム エラーをスローする**（Throw custom error）：自分で決めた名前とメッセージのエラーを発生させます。必ず「ブロック エラー発生時」の中に置きます。そちらに同じ名前のカスタム エラーを追加すると、起きたときの動きを決められます。
   {% include shot.html file="features/flow-control/01-throw-custom-error.webp" alt="「カスタム エラーをスローする」の設定画面" w="658" h="314" %}
-- **安全停止が要求済みかどうか**（If safe stop requested）：安全な停止を頼まれているかを調べます。後片付けをしてから止めたいときに使います。
+- **安全停止が要求済みかどうか**（If safe stop requested）：安全な停止を頼まれているかを調べ、頼まれていれば中のアクションを実行します。後片付けをしてから止めたいときに使います。「このフローを停止する」は既定でオフなので、オンにするか、中に「フローを停止する」を置かないとフローは止まりません。
   {% include shot.html file="features/flow-control/02-if-safe-stop-is-requested.webp" alt="「安全停止が要求済みかどうか」の設定画面" w="658" h="314" %}
 
 ## フローを実行する（Run flow）
@@ -79,4 +81,4 @@ sources:
 - **Desktop フローを実行**（Run desktop flow）：別のデスクトップフローを子フローとして呼び出します。入力変数を渡し、出力変数を受け取れます。
   {% include shot.html file="features/run-flow/01-run-desktop-flow.webp" alt="「Desktop フローを実行」の設定画面" w="618" h="418" %}
 
-「フローの完了を待つ」設定を切ると、親フローと同時に動かせます。このとき、子フローの出力変数は受け取れません。同時に動かせるのは、子フローから呼んだものも合わせて6つまでで、親フローが終わると、動いている子フローも止まります。フローどうしが互いを呼び合う形は作れません。
+既定でオンの「フローが完了するまで待機する」を切ると、親フローと同時に動かせます。このとき、子フローの出力変数は受け取れません。同時に動かせるのは、子フローから呼んだものも合わせて6つまでで、親フローが終わると、動いている子フローも止まります。フローどうしが互いを呼び合う形は作れません。組織のテナントでは、呼び出すフローも同じ環境にある必要があります。

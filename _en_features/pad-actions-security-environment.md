@@ -16,6 +16,12 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/powerautomatesecretvariables"
   - title: "Power Automate environment actions (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/powerautomateenvironment"
+  - title: "Create a user mapping credential (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-user-mapping"
+  - title: "Create an Azure Key Vault credential (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-azurekeyvault-credential"
+  - title: "Power Automate for desktop 2610 release notes (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2610"
 ---
 
 These groups let you work with passwords and secret data without writing them directly in the flow.
@@ -24,7 +30,7 @@ The screenshots show each action's settings dialog just after you open the actio
 
 ## Cryptography
 
-Encryption supports AES, and hashing supports SHA256, SHA384, and SHA512. To decrypt, you need the same key, encoding, key size, and other settings that you used to encrypt.
+Encryption supports AES, and hashing supports SHA256, SHA384, and SHA512. To decrypt, you need the same key, encoding, key size, and other settings that you used to encrypt. If you use a salt or an initialization vector, save the values that the action outputs, because you need them to decrypt. A key that you enter directly in the settings dialog works only on that PC. If you open the flow on another PC, enter the key again.
 
 - **Encrypt text with AES**: Encrypts text.
   {% include shot.html file="features/cryptography/01-encrypt-text-with-aes.webp" alt="Settings dialog of the Encrypt text with AES action, in Japanese" w="582" h="417" %}
@@ -54,13 +60,15 @@ This group was added in 2607.
 
 ## Credentials
 
-- **Get credential**: Retrieves the user name and password from a credential created in the Power Automate portal. The actual values are stored in CyberArk or Azure Key Vault. They're retrieved only at run time and aren't kept in the logs.
+- **Get credential**: Retrieves the user name and password from a credential created in the Power Automate portal. You can also select a user mapping, which switches the credential depending on the user who runs the flow (2.71 and later). The actual values are stored in CyberArk or Azure Key Vault. They're retrieved only at run time and aren't kept in the logs. You can select only credentials that were created for use in desktop flows. The PC that runs the flow must be registered as a machine, even when you run the flow from the console or the designer.
   {% include shot.html file="features/power-automate-secret-variables/01-get-credential.webp" alt="Settings dialog of the Get credential action, in Japanese" w="582" h="393" %}
 
-- **Get password from CyberArk**: Queries the CyberArk server directly and retrieves a password.
+- **Get password from CyberArk**: Queries the CyberArk server directly and retrieves a password. It uses the web service of CyberArk's Central Credential Provider. NTLM authentication isn't supported.
   {% include shot.html file="features/cyberark/01-get-password-from-cyberark.webp" alt="Settings dialog of the Get password from CyberArk action, in Japanese" w="582" h="700" %}
 
 ## Power Automate environment
+
+This is a new group, so check which version you need. The action that reads a single variable was added in 2602, the actions that get environment and flow information in 2609, and the action that reads several variables in 2610.
 
 - **Retrieve environment variable**: Reads one Power Platform environment variable.
   {% include shot.html file="features/power-automate-environment/04-get-environment-variable.webp" alt="Settings dialog of the Retrieve environment variable action, in Japanese" w="582" h="393" %}

@@ -12,6 +12,10 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/cmd"
   - title: "ターミナル エミュレーションのアクション リファレンス（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/terminalemulation"
+  - title: "Power Automate for desktop 2607 リリースノート（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2607"
+  - title: "ターミナル セッションを開くアクションの設定方法（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/terminal-emulation-open-new-session"
 ---
 
 標準のアクションで足りない処理は、コードやコマンドで補えます。
@@ -30,9 +34,9 @@ sources:
   {% include shot.html file="features/scripting/03-run-javascript.webp" alt="「JavaScript の実行」の設定画面" w="618" h="518" %}
 - **PowerShell スクリプトの実行**（Run PowerShell script）：PowerShell を実行し、`Write-Output` の出力を受け取ります。
   {% include shot.html file="features/scripting/04-run-powershell-script.webp" alt="「PowerShell スクリプトの実行」の設定画面" w="618" h="518" %}
-- **Python スクリプトの実行**（Run Python script）：Python を実行し、`print` の出力を受け取ります。内蔵の 2.7 と 3.4 のほか、2607 からは自分で入れた CPython 3.7 以降も使えます。
+- **Python スクリプトの実行**（Run Python script）：Python を実行し、`print` の出力を受け取ります。内蔵の IronPython 2.7（既定）と 3.4 のほか、2607 からは自分で入れた CPython 3.7 以降も使えます。使うには、「Python エンジン」で CPython を選び、「Python インストール パス」にインストール先を指定します。
   {% include shot.html file="features/scripting/05-run-python-script.webp" alt="「Python スクリプトの実行」の設定画面" w="618" h="518" %}
-- **.NET スクリプト実行**（Run .NET script）：C# か VB.NET のコードを実行します。入出力のパラメーターを自分で決められ、DLL も読み込めます。
+- **.NET スクリプト実行**（Run .NET script）：C# か VB.NET のコードを実行します。対応している版は C# 5.0 と VB.NET 11.0 です。入出力のパラメーターを自分で決められ、DLL も読み込めます。出力用のパラメーターには、コードの中で必ず値を入れます。空（null）のままだとエラーになります。
   {% include shot.html file="features/scripting/06-run-net-script.webp" alt="「.NET スクリプト実行」の設定画面" w="618" h="529" %}
 
 PowerShell、VBScript、DOS、Python、JavaScript のアクションでは、やりたいことを文章で書いて Copilot にコードを作らせる機能もあります。使えるのは日本を含む18の国と地域の環境で、職場または学校アカウントが必要です。
@@ -56,7 +60,7 @@ PowerShell、VBScript、DOS、Python、JavaScript のアクションでは、や
 
 メインフレームや AS/400（IBM i）の端末ソフトを操作します。接続方法は Micro Focus Reflection と HLLAPI の2つです。閉じ忘れると次につながらない端末ソフトもあるので、最後に必ずセッションを閉じます。
 
-- **ターミナル セッションを開きます**（Open terminal session）：端末ソフトにつなぎます。HLLAPI の場合は、先に端末ソフトを起動しておきます。開いているセッションに接続することもできます。
+- **ターミナル セッションを開きます**（Open terminal session）：端末ソフトにつなぎます。Micro Focus Reflection 以外では HLLAPI を選び、端末ソフトのインストール先にある HLLAPI 用の DLL を指定します。HLLAPI では端末ソフトが自動で起動しないので、先に起動しておきます。開いているセッションに接続することもできます。
   {% include shot.html file="features/terminal-emulation/01-open-terminal-session.webp" alt="「ターミナル セッションを開きます」の設定画面" w="582" h="476" %}
 - **ターミナル セッションを閉じます**（Close terminal session）：つないだセッションを閉じます。
   {% include shot.html file="features/terminal-emulation/02-close-terminal-session.webp" alt="「ターミナル セッションを閉じます」の設定画面" w="582" h="393" %}
@@ -64,7 +68,7 @@ PowerShell、VBScript、DOS、Python、JavaScript のアクションでは、や
   {% include shot.html file="features/terminal-emulation/03-move-cursor-on-terminal-session.webp" alt="「ターミナル セッションでカーソルを移動」の設定画面" w="582" h="393" %}
 - **ターミナル セッションからテキストを取得**（Get text from terminal session）：項目、画面全体、カーソル位置、指定した位置のどれかから文字を読み取ります。
   {% include shot.html file="features/terminal-emulation/04-get-text-from-terminal-session.webp" alt="「ターミナル セッションからテキストを取得」の設定画面" w="582" h="429" %}
-- **ターミナル セッションにテキストを設定**（Set text on terminal session）：項目かカーソル位置に文字を入れます。
+- **ターミナル セッションにテキストを設定**（Set text on terminal session）：項目かカーソル位置に文字を入れます。「@」は特別な文字として送られるので、そのまま入れたいときは「'@' 文字をリテラルとして扱います」をオンにします。
   {% include shot.html file="features/terminal-emulation/05-set-text-on-terminal-session.webp" alt="「ターミナル セッションにテキストを設定」の設定画面" w="582" h="573" %}
 - **ターミナル セッションにキーを送信**（Send key to terminal session）：Enter やファンクションキーなど、端末の操作キーを送ります。
   {% include shot.html file="features/terminal-emulation/06-send-key-to-terminal-session.webp" alt="「ターミナル セッションにキーを送信」の設定画面" w="582" h="393" %}

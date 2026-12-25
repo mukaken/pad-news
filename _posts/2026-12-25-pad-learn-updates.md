@@ -56,8 +56,8 @@ Microsoft Learn にある PAD（デスクトップフロー）のドキュメン
 | 項目 | 内容 |
 |---|---|
 | <span style="white-space:nowrap">変更前</span> | 10月29日の版では、GPT-4.1 mini と Claude Sonnet 4.5 の2つの AI モデルを使い、管理者が Anthropic のモデルを有効にする手順が必要でした。AI に渡す情報には、デスクトップ全体の画像が含まれていました。 |
-| <span style="white-space:nowrap">変更後</span> | モデルが GPT-6 Luna に変わり、Anthropic を有効にする手順がなくなりました。渡す画像は、対象の部品がある親ウィンドウの画像と書かれています。ポータルのアクションごとのログで、修復に使われたセレクターも見られるようになりました。 |
-| <span style="white-space:nowrap">実務や検証<br>への影響</span> | 導入の手順書や、AI に渡る情報を社内で説明した資料があれば、直す箇所です。モデルが変わったので、大事なフローでは、選ばれる部品が正しいかをもう一度試すと安心です。2.66 以降と組織のプレミアムアカウントが必要な点、プレビューである点は同じです。 |
+| <span style="white-space:nowrap">変更後</span> | モデルが GPT-6 Luna に変わり、Anthropic を有効にする手順がなくなりました。デスクトップ全体の画像の代わりに、対象の部品がある親ウィンドウの画像を渡すと書かれています。部品そのものの画像と、親ウィンドウの題名を渡す点は変わりません。ポータルのアクションごとのログで、修復に使われたセレクターも見られるようになりました。 |
+| <span style="white-space:nowrap">実務や検証<br>への影響</span> | 導入の手順書や、AI に渡る情報を社内で説明した資料があれば、直す箇所です。モデルが変わったので、大事なフローでは、選ばれる部品が正しいかをもう一度試すと安心です。2.66 以降と組織のプレミアムアカウントが必要な点、プレビューである点は同じです。管理者の設定がすべてなくなったわけではありません。日本など米国以外の環境では「地域間でデータを移動する」（Move data across regions）をオンにし、Power Automate の Copilot もオンにしておく必要があります。 |
 
 ### [Flow Automation エラーの修復 (非推奨)](https://learn.microsoft.com/ja-jp/power-automate/desktop-flows/repair-at-runtime)
 
@@ -87,7 +87,7 @@ Microsoft Learn にある PAD（デスクトップフロー）のドキュメン
 |---|---|
 | <span style="white-space:nowrap">変更前</span> | 8月の日本語版には、Azure の「閲覧者」の役割と、ネットワーク接続を作る権限の違いについての注意書きがありませんでした。 |
 | <span style="white-space:nowrap">変更後</span> | 閲覧者の役割で決まるのは、仮想ネットワークを探して選べるかどうかだけだと書かれました。ネットワーク接続を作れるかどうかは、Dataverse の Flow Machine Network テーブルの**作成（Create）**権限で決まります。 |
-| <span style="white-space:nowrap">実務や検証<br>への影響</span> | 作れる人を絞りたいときは、閲覧者の役割を外すだけでは足りません。Dataverse のセキュリティロールも確認してください。 |
+| <span style="white-space:nowrap">実務や検証<br>への影響</span> | 作れる人を絞りたいときは、閲覧者の役割を外すだけでは足りません。既定では、環境作成者（Environment Maker）のロールにこの作成権限が付いています。Dataverse のセキュリティロールも確認してください。 |
 
 ## そのほかに変わった9ページ
 
@@ -109,7 +109,7 @@ Microsoft Learn にある PAD（デスクトップフロー）のドキュメン
 |---|---|
 | <span style="white-space:nowrap">変更前</span> | 10月29日の版では、マシンの登録がどんなときに必要かがはっきり書かれていませんでした。 |
 | <span style="white-space:nowrap">変更後</span> | PAD を入れて試すだけなら登録は不要で、クラウドから実行するときに必要だと書かれました。Store 版にはマシンランタイムが入っていないことも書かれています。 |
-| <span style="white-space:nowrap">実務や検証<br>への影響</span> | 「マシンが一覧に出てこない」という相談では、まず Store 版かどうかを確かめると早そうです。説明が詳しくなったもので、機能の変更ではありません。 |
+| <span style="white-space:nowrap">実務や検証<br>への影響</span> | 「マシンが一覧に出てこない」という相談では、まず Store 版かどうかを確かめると早そうです。Store 版のままでも、管理者権限があれば、MSI のインストーラーからマシンランタイムだけを足せます。説明が詳しくなったもので、機能の変更ではありません。 |
 
 ### [Power Automate コンソール](https://learn.microsoft.com/ja-jp/power-automate/desktop-flows/console)
 
@@ -119,7 +119,7 @@ Microsoft Learn にある PAD（デスクトップフロー）のドキュメン
 |---|---|
 | <span style="white-space:nowrap">変更前</span> | 8月の版では、タグに「プレビュー」が付いていました。 |
 | <span style="white-space:nowrap">変更後</span> | タグの「プレビュー」表記がなくなり、設定の「更新」タブで新しい版を確かめられることが加わりました。 |
-| <span style="white-space:nowrap">実務や検証<br>への影響</span> | プレビューであることを理由にタグを使っていなかった場合は、見直すきっかけになります。 |
+| <span style="white-space:nowrap">実務や検証<br>への影響</span> | タグは2025年9月の [2509]({{ '/2025/09/22/pad-2509-release/' | relative_url }}) で一般提供になっていて、説明があとから追いついた形です。プレビューであることを理由に使っていなかったなら、もう待つ必要はありません。職場か学校のアカウントと、v2 スキーマのフローで使えます。 |
 
 ### [デスクトップ フローの管理](https://learn.microsoft.com/ja-jp/power-automate/desktop-flows/manage)
 
@@ -139,7 +139,7 @@ Microsoft Learn にある PAD（デスクトップフロー）のドキュメン
 |---|---|
 | <span style="white-space:nowrap">変更前</span> | 2025年7月の版には、接続先の種類を選ぶ項目がありませんでした。 |
 | <span style="white-space:nowrap">変更後</span> | 「SQL 接続を開く」と「SQL ステートメントの実行」に「接続の種類」が加わり、OLE DB/ODBC（既定）、Microsoft SQL Server、Oracle から選べます。「ネイティブ データベース プロバイダーを使用できない」という例外も増えました。 |
-| <span style="white-space:nowrap">実務や検証<br>への影響</span> | 既定は OLE DB/ODBC です。SQL Server や Oracle に直接つなぐときは、エラー処理に新しい例外も入れておくと安心です。 |
+| <span style="white-space:nowrap">実務や検証<br>への影響</span> | 既定は OLE DB/ODBC です。Oracle は [2609]({{ '/2026/09/17/pad-2609-release/' | relative_url }})、SQL Server は [2611]({{ '/2026/11/10/pad-2611-release/' | relative_url }}) から選べます。Oracle には、Oracle のクライアント ライブラリを自分で用意する必要があります。直接つなぐときは、エラー処理に新しい例外も入れておくと安心です。 |
 
 ### [マウスとキーボードのアクションのリファレンス](https://learn.microsoft.com/ja-jp/power-automate/desktop-flows/actions-reference/mouseandkeyboard)
 
@@ -169,7 +169,7 @@ Microsoft Learn にある PAD（デスクトップフロー）のドキュメン
 |---|---|
 | <span style="white-space:nowrap">変更前</span> | 2026年2月の版にあったのは、環境変数を1つ取得するアクションだけでした。 |
 | <span style="white-space:nowrap">変更後</span> | 環境の情報を取る「環境メタデータを取得する」、フロー名や実行 ID を取る「フロー メタデータを取得する」、環境変数をまとめて取るアクションが加わり、4つになりました。 |
-| <span style="white-space:nowrap">実務や検証<br>への影響</span> | 実行 ID をログやメールに入れると、失敗した実行を探しやすくなります。日本語版では、1つ取るアクションとまとめて取るアクションの見出しが同じなので、英語名（Retrieve environment variable と variables）で見分けてください。 |
+| <span style="white-space:nowrap">実務や検証<br>への影響</span> | 実行 ID をログやメールに入れると、失敗した実行を探しやすくなります。実行 ID が取れるのは [2611]({{ '/2026/11/10/pad-2611-release/' | relative_url }}) からです。日本語版では、1つ取るアクションとまとめて取るアクションの見出しが同じなので、英語名（Retrieve environment variable と variables）で見分けてください。 |
 
 ### [Power Automate ブラウザー拡張機能のインストール](https://learn.microsoft.com/ja-jp/power-automate/desktop-flows/install-browser-extensions)
 
@@ -179,7 +179,7 @@ Microsoft Learn にある PAD（デスクトップフロー）のドキュメン
 |---|---|
 | <span style="white-space:nowrap">変更前</span> | 2025年8月の版には、拡張機能のファイルを直接ダウンロードするリンクがありませんでした。 |
 | <span style="white-space:nowrap">変更後</span> | Edge、Chrome、Firefox の最新の拡張機能ファイルへの直接リンクが加わりました。 |
-| <span style="white-space:nowrap">実務や検証<br>への影響</span> | ストアを開けない社内のパソコンに入れるとき、ファイルを用意しやすくなります。 |
+| <span style="white-space:nowrap">実務や検証<br>への影響</span> | ストアを開けない社内のパソコンに入れるとき、ファイルを用意しやすくなります。2.27 以降の PAD なら、インストール先の `BrowserExtensions` フォルダーにも拡張機能のファイルが入っています。 |
 
 ## 手直しだけだった10ページ
 

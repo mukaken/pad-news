@@ -59,11 +59,11 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/workstation/09-control-screen-saver.webp" alt="Settings dialog of the Control screen saver action, in Japanese" w="658" h="314" %}
 - **Get screen resolution**: Gets the width, height, color depth, and frequency of a monitor.
   {% include shot.html file="features/workstation/10-get-screen-resolution.webp" alt="Settings dialog of the Get screen resolution action, in Japanese" w="618" h="418" %}
-- **Set screen resolution**: Changes the resolution of a monitor. It has no effect in unattended runs that use Remote Desktop.
+- **Set screen resolution**: Changes the resolution of a monitor. It has no effect in remote sessions, such as unattended runs that use Remote Desktop. When you run the flow from a cloud flow, you must be connected to the machine's console session, for example through its physical screen.
   {% include shot.html file="features/workstation/11-set-screen-resolution.webp" alt="Settings dialog of the Set screen resolution action, in Japanese" w="618" h="472" %}
 - **Log off user**: Signs out the current user. The flow ends there too.
   {% include shot.html file="features/workstation/13-log-off-user.webp" alt="Settings dialog of the Log off user action, in Japanese" w="618" h="418" %}
-- **Shutdown computer**: Shuts down, restarts, suspends, or hibernates the computer. The flow ends there too.
+- **Shutdown computer**: Shuts down, restarts, suspends, or hibernates the computer. The flow ends there too. You're asked to confirm only when you run the flow from the flow designer. When it runs from the console or a cloud flow, there's no confirmation. The same applies to "Log off user".
   {% include shot.html file="features/workstation/12-shutdown-computer.webp" alt="Settings dialog of the Shutdown computer action, in Japanese" w="618" h="418" %}
 
 ## Windows services

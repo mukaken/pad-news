@@ -14,13 +14,17 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/exchange"
   - title: "Exchange Online の基本認証の廃止（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online"
+  - title: "SMTP AUTH の基本認証がまもなく既定で無効になる（Exchange チーム ブログ・英語）"
+    url: "https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078"
 ---
 
 メールを扱うグループは3つあります。どのメールを使うかで選びます。
 
-- **メール**：ユーザー名とパスワードで IMAP・SMTP サーバーにつなげるメール。Microsoft 365（Exchange Online）は、パスワードだけでの IMAP の利用を廃止しています。
+- **メール**：ユーザー名とパスワードで IMAP・SMTP サーバーにつなげるメール。Microsoft 365（Exchange Online）は、パスワードだけでの IMAP の利用を廃止しています。送信（SMTP）のパスワード認証も、2027年1月末ごろから順に、既定で使えなくなります。管理者が診断ツールで申し込んだメールボックス（最大50個）は、2027年3月31日まで続けて使えます。
 - **Outlook**：PC に入っている従来の Outlook アプリ
 - **Exchange Server**：社内に置いた Exchange サーバー
+
+メールを取得するアクションは、どのグループでも、既定では取得したメールを既読にします。未読のまま残すときは、「開封済みにする」や「既読としてマークします」をオフにします。
 
 クラウドの Microsoft 365 のメールを直接使うなら、[クラウドコネクタ]({{ '/features/pad-actions-cloud-custom/' | relative_url }})の Office 365 Outlook もあります。
 
@@ -41,7 +45,7 @@ sources:
 
 - **Outlook を起動します**（Launch Outlook）：Outlook を起動してつかみます。
   {% include shot.html file="features/outlook/01-launch-outlook.webp" alt="「Outlook を起動します」の設定画面" w="582" h="393" %}
-- **Outlook からメール メッセージを取得**（Retrieve email messages from Outlook）：アカウントとフォルダーを指定してメールを取り出します。サブフォルダーは `Inbox\Work` のように書きます。
+- **Outlook からメール メッセージを取得**（Retrieve email messages from Outlook）：アカウントとフォルダーを指定してメールを取り出します。サブフォルダーは `Inbox\Work` のように書きます。差出人や宛先で絞り込むとき、アドレスが x.500 形式で保存されているメールは、普通のメールアドレスを入れても見つかりません。
   {% include shot.html file="features/outlook/02-retrieve-email-messages-from-outlook.webp" alt="「Outlook からメール メッセージを取得」の設定画面" w="582" h="758" %}
 - **Outlook からのメール メッセージの送信**（Send email through Outlook）：メールを送ります。共有メールボックスからも送れます。
   {% include shot.html file="features/outlook/03-send-email-message-through-outlook.webp" alt="「Outlook からのメール メッセージの送信」の設定画面" w="582" h="785" %}
@@ -60,7 +64,7 @@ sources:
 
 - **Exchange Server に接続**（Connect to Exchange server）：サーバーにつなぎます。ほかのアクションより先に実行します。
   {% include shot.html file="features/exchange-server/01-connect-to-exchange-server.webp" alt="「Exchange Server に接続」の設定画面" w="582" h="465" %}
-- **Exchange メール メッセージを取得**（Retrieve Exchange email messages）：個人か共有のメールボックスからメールを取り出します。
+- **Exchange メール メッセージを取得**（Retrieve Exchange email messages）：個人か共有のメールボックスからメールを取り出します。既定では未読のメールだけを取り出します。
   {% include shot.html file="features/exchange-server/02-retrieve-exchange-email-messages.webp" alt="「Exchange メール メッセージを取得」の設定画面" w="582" h="760" %}
 - **Exchange メール メッセージを送信**（Send Exchange email message）：メールを送ります。
   {% include shot.html file="features/exchange-server/03-send-exchange-email-message.webp" alt="「Exchange メール メッセージを送信」の設定画面" w="582" h="675" %}

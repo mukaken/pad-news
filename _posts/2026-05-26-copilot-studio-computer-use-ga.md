@@ -11,6 +11,8 @@ sources:
     url: "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/computer-using-agents-now-deliver-more-secure-ui-automation-at-scale/"
   - title: "Automate web and desktop apps with computer use（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use"
+  - title: "Configure where computer use runs（Microsoft Learn・英語）"
+    url: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-where-computer-use-runs"
 ---
 
 *日付は元の記事の公開日です。この記事は2026年12月25日にまとめました。*
@@ -31,10 +33,10 @@ Copilot Studio の**コンピューター使用エージェント**（computer-u
 
 ## 一般提供までに加わったもの
 
-- **モデルの選択**：OpenAI と Anthropic のモデルから選べます。
+- **モデルの選択**：OpenAI と Anthropic のモデルから選べます。Anthropic のモデルを使うには、管理者が環境で外部モデルの利用を許可しておく必要があります。Claude Opus 4.6 など、試験的な提供（Experimental）のモデルもあります。
 - **資格情報**：サイトやアプリの資格情報を、Power Platform の中か Azure Key Vault に保管できます。AI のモデルには渡らないとされています。
 - **記録**：操作の手順と画面の画像を、あとから見返せます。Microsoft Purview に監査ログを送れます。
-- **動かす場所**：自分のマシンのほかに、管理された Cloud PC のまとまりも使えます。
+- **動かす場所**：自分のマシンのほかに、管理された Cloud PC のまとまり（Cloud PC プール）も使えます。ただし、Cloud PC プールは12月25日の時点でもプレビューです。自分のマシンを使うには、PAD 2.61.132.25266 以降を入れ、Web を操作するならブラウザー拡張機能も入れます。そのうえで、マシンを Power Automate に登録し、マシンの設定でコンピューターの使用をオンにします。
 - **ワークフローへの組み込み**：複数の手順のワークフローの中に入れる機能は、プレビューです。
 
 2月の記事では、米国の Copilot Studio 環境が対象とされていました。今の公式ドキュメントには、使える地域の記載が見つかりませんでした。日本の環境で使うときは、自分の環境で選べるかを先に確かめてください。

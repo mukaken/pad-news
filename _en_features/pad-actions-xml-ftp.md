@@ -38,7 +38,7 @@ You use XPath to specify locations.
   {% include shot.html file="features/xml/06-remove-xml-element-attribute.webp" alt="Settings dialog of the Remove XML element attribute action, in Japanese" w="582" h="393" %}
 - **Insert XML element**: Adds a new element inside a parent element.
   {% include shot.html file="features/xml/09-insert-xml-element.webp" alt="Settings dialog of the Insert XML element action, in Japanese" w="582" h="409" %}
-- **Remove XML element**: Removes an element.
+- **Remove XML element**: Removes one or more elements.
   {% include shot.html file="features/xml/10-remove-xml-element.webp" alt="Settings dialog of the Remove XML element action, in Japanese" w="582" h="393" %}
 
 ## FTP
@@ -51,17 +51,17 @@ Unencrypted FTP, SFTP, and FTPS are supported. Old encryption methods were remov
   {% include shot.html file="features/ftp/03-open-secure-ftp-connection.webp" alt="Settings dialog of the Open secure FTP connection action, in Japanese" w="582" h="570" %}
 - **Close connection**: Closes a connection.
   {% include shot.html file="features/ftp/04-close-connection.webp" alt="Settings dialog of the Close connection action, in Japanese" w="582" h="393" %}
-- **List FTP directory**: Gets a list of the folders and files in the current location.
+- **List FTP directory**: Gets a list of the folders and files in the current location or in the location you specify in "Path".
   {% include shot.html file="features/ftp/02-list-ftp-directory.webp" alt="Settings dialog of the List FTP directory action, in Japanese" w="582" h="393" %}
 - **Change working directory**: Moves to a different working location.
   {% include shot.html file="features/ftp/05-change-working-directory.webp" alt="Settings dialog of the Change working directory action, in Japanese" w="582" h="393" %}
-- **Download file(s) from FTP**: Downloads files.
+- **Download file(s) from FTP**: Downloads files. If a file with the same name already exists, it's overwritten by default and can't be recovered. You can also choose not to download the file or to save it under a different name.
   {% include shot.html file="features/ftp/06-download-files-from-ftp.webp" alt="Settings dialog of the Download file(s) from FTP action, in Japanese" w="582" h="440" %}
 - **Download folder(s) from FTP**: Downloads entire folders.
   {% include shot.html file="features/ftp/07-download-folders-from-ftp.webp" alt="Settings dialog of the Download folder(s) from FTP action, in Japanese" w="582" h="393" %}
-- **Upload File(s) to FTP**: Uploads files.
+- **Upload File(s) to FTP**: Uploads files. Here too, files with the same name are overwritten by default.
   {% include shot.html file="features/ftp/08-upload-files-to-ftp.webp" alt="Settings dialog of the Upload File(s) to FTP action, in Japanese" w="582" h="440" %}
-- **Upload folder(s) to FTP**: Uploads entire folders.
+- **Upload folder(s) to FTP**: Uploads entire folders. The folders you upload shouldn't already exist in the current directory on the server.
   {% include shot.html file="features/ftp/09-upload-folders-to-ftp.webp" alt="Settings dialog of the Upload folder(s) to FTP action, in Japanese" w="582" h="393" %}
 - **Delete FTP file**: Deletes a file on the server.
   {% include shot.html file="features/ftp/10-delete-ftp-file.webp" alt="Settings dialog of the Delete FTP file action, in Japanese" w="582" h="393" %}
@@ -73,5 +73,5 @@ Unencrypted FTP, SFTP, and FTPS are supported. Old encryption methods were remov
   {% include shot.html file="features/ftp/13-delete-ftp-directory.webp" alt="Settings dialog of the Delete FTP directory action, in Japanese" w="582" h="393" %}
 - **Invoke FTP command**: Sends an FTP command as is.
   {% include shot.html file="features/ftp/14-invoke-ftp-command.webp" alt="Settings dialog of the Invoke FTP command action, in Japanese" w="582" h="393" %}
-- **Synchronize directories**: Makes a folder on the PC and a folder on the server match. You can also choose whether to delete files that exist on only one side.
+- **Synchronize directories**: Makes a folder on the PC and a folder on the server match. You choose the direction, and the default is from the server to the PC. If you turn on "Delete if source is absent", files and folders that the source doesn't have are deleted from the target. It's off by default.
   {% include shot.html file="features/ftp/15-synchronize-directories.webp" alt="Settings dialog of the Synchronize directories action, in Japanese" w="582" h="711" %}

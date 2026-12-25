@@ -12,6 +12,10 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/cmd"
   - title: "Terminal emulation actions (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/terminalemulation"
+  - title: "Power Automate for desktop 2607 release notes (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-platform/released-versions/power-automate-desktop/2607"
+  - title: "How to configure the open terminal session action (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/terminal-emulation-open-new-session"
 ---
 
 When the standard actions aren't enough, you can fill the gap with code and commands.
@@ -30,9 +34,9 @@ If you write `%VariableName%` in a script, it's replaced with the value of the f
   {% include shot.html file="features/scripting/03-run-javascript.webp" alt="Settings dialog of the Run JavaScript action, in Japanese" w="618" h="518" %}
 - **Run PowerShell script**: Runs PowerShell and returns the output of `Write-Output`.
   {% include shot.html file="features/scripting/04-run-powershell-script.webp" alt="Settings dialog of the Run PowerShell script action, in Japanese" w="618" h="518" %}
-- **Run Python script**: Runs Python and returns the output of `print`. In addition to the built-in 2.7 and 3.4, starting with 2607 you can also use CPython 3.7 or later that you installed yourself.
+- **Run Python script**: Runs Python and returns the output of `print`. In addition to the built-in IronPython 2.7 (the default) and 3.4, starting with 2607 you can also use CPython 3.7 or later that you installed yourself. To use it, select CPython as the Python version in the action, and then specify the path to your Python installation.
   {% include shot.html file="features/scripting/05-run-python-script.webp" alt="Settings dialog of the Run Python script action, in Japanese" w="618" h="518" %}
-- **Run .NET script**: Runs C# or VB.NET code. You can define your own input and output parameters, and you can also load DLLs.
+- **Run .NET script**: Runs C# or VB.NET code. The supported versions are C# 5.0 and VB.NET 11.0. You can define your own input and output parameters, and you can also load DLLs. Always assign a value to output parameters in the code, because the script fails if one is left as null.
   {% include shot.html file="features/scripting/06-run-net-script.webp" alt="Settings dialog of the Run .NET script action, in Japanese" w="618" h="529" %}
 
 In the PowerShell, VBScript, DOS, Python, and JavaScript actions, you can also describe what you want to do in plain language and have Copilot create the code. This feature is available for environments in 18 countries and regions, including Japan, and requires a work or school account.
@@ -56,7 +60,7 @@ Use these actions when you want to keep a command prompt open and interact with 
 
 These actions operate terminal software for mainframes and AS/400 (IBM i). There are two ways to connect: Micro Focus Reflection and HLLAPI. With some terminal software, you can't connect the next time if you forget to close the session, so always close it at the end.
 
-- **Open terminal session**: Connects to the terminal software. With HLLAPI, start the terminal software first. You can also attach to a session that is already open.
+- **Open terminal session**: Connects to the terminal software. For software other than Micro Focus Reflection, select HLLAPI and specify the HLLAPI DLL in the software's installation folder. With HLLAPI, the terminal software doesn't start automatically, so start it first. You can also attach to a session that is already open.
   {% include shot.html file="features/terminal-emulation/01-open-terminal-session.webp" alt="Settings dialog of the Open terminal session action, in Japanese" w="582" h="476" %}
 - **Close terminal session**: Closes the connected session.
   {% include shot.html file="features/terminal-emulation/02-close-terminal-session.webp" alt="Settings dialog of the Close terminal session action, in Japanese" w="582" h="393" %}
@@ -64,7 +68,7 @@ These actions operate terminal software for mainframes and AS/400 (IBM i). There
   {% include shot.html file="features/terminal-emulation/03-move-cursor-on-terminal-session.webp" alt="Settings dialog of the Move cursor on terminal session action, in Japanese" w="582" h="393" %}
 - **Get text from terminal session**: Reads text from a field, the entire screen, the cursor position, or a specific position.
   {% include shot.html file="features/terminal-emulation/04-get-text-from-terminal-session.webp" alt="Settings dialog of the Get text from terminal session action, in Japanese" w="582" h="429" %}
-- **Set text on terminal session**: Enters text in a field or at the cursor position.
+- **Set text on terminal session**: Enters text in a field or at the cursor position. An "@" is sent as a special character, so turn on "Treat @ character as literal" to enter it as is.
   {% include shot.html file="features/terminal-emulation/05-set-text-on-terminal-session.webp" alt="Settings dialog of the Set text on terminal session action, in Japanese" w="582" h="573" %}
 - **Send key to terminal session**: Sends terminal control keys, such as Enter and the function keys.
   {% include shot.html file="features/terminal-emulation/06-send-key-to-terminal-session.webp" alt="Settings dialog of the Send key to terminal session action, in Japanese" w="582" h="393" %}

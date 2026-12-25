@@ -56,8 +56,8 @@ Updated: November 23 ([Japanese version](https://learn.microsoft.com/ja-jp/power
 | Item | Details |
 |---|---|
 | <span style="white-space:nowrap">Before</span> | In the October 29 version, the feature used two AI models, GPT-4.1 mini and Claude Sonnet 4.5, and an administrator had to turn on Anthropic models. The information passed to the AI included an image of the entire desktop. |
-| <span style="white-space:nowrap">After</span> | The model changed to GPT-6 Luna, and the step to turn on Anthropic is gone. The page says that the image passed to the AI is of the parent window that contains the target element. You can also now see the selector used for the repair in the action logs in the portal. |
-| <span style="white-space:nowrap">Impact on<br>your work</span> | If you have setup instructions, or internal documents that explain what information is passed to the AI, these are the places to correct. Because the model has changed, it's safer to test your important flows again to see whether the right element is selected. Two things are the same as before: you need version 2.66 or later and an organization premium account, and the feature is in preview. |
+| <span style="white-space:nowrap">After</span> | The model changed to GPT-6 Luna, and the step to turn on Anthropic is gone. The page says that an image of the parent window that contains the target element is passed to the AI instead of an image of the entire desktop. As before, an image of the element itself and the title of the parent window are passed too. You can also now see the selector used for the repair in the action logs in the portal. |
+| <span style="white-space:nowrap">Impact on<br>your work</span> | If you have setup instructions, or internal documents that explain what information is passed to the AI, these are the places to correct. Because the model has changed, it's safer to test your important flows again to see whether the right element is selected. Two things are the same as before: you need version 2.66 or later and an organization premium account, and the feature is in preview. Administrators still have some settings to turn on. In environments outside the United States, such as Japan, "Move data across regions" must be on, and Copilot in Power Automate must be on too. |
 
 ### [Repair flow automation errors (to be deprecated)](https://learn.microsoft.com/en-us/power-automate/desktop-flows/repair-at-runtime)
 
@@ -87,7 +87,7 @@ Updated: December 4 ([Japanese version](https://learn.microsoft.com/ja-jp/power-
 |---|---|
 | <span style="white-space:nowrap">Before</span> | The August Japanese version had no note on the difference between the Azure "Reader" role and the permission to create a network connection. |
 | <span style="white-space:nowrap">After</span> | The page now says that the Reader role determines only whether you can find and select a virtual network. Whether you can create a network connection is determined by the **Create** permission on the Flow Machine Network table in Dataverse. |
-| <span style="white-space:nowrap">Impact on<br>your work</span> | If you want to limit who can create network connections, removing the Reader role isn't enough. Check the Dataverse security roles as well. |
+| <span style="white-space:nowrap">Impact on<br>your work</span> | If you want to limit who can create network connections, removing the Reader role isn't enough. By default, the Environment Maker role includes this Create permission. Check the Dataverse security roles as well. |
 
 ## Nine other pages that changed
 
@@ -109,7 +109,7 @@ Updated: November 25 ([Japanese version](https://learn.microsoft.com/ja-jp/power
 |---|---|
 | <span style="white-space:nowrap">Before</span> | The October 29 version didn't clearly say when you need to register a machine. |
 | <span style="white-space:nowrap">After</span> | The page now says that you don't need to register a machine just to install PAD and try it out, but you do need to when you run flows from the cloud. It also says that the Store version doesn't include the machine runtime. |
-| <span style="white-space:nowrap">Impact on<br>your work</span> | When someone tells you "my machine doesn't appear in the list", it's probably quickest to check first whether they have the Store version. This is a more detailed explanation, not a change in the feature. |
+| <span style="white-space:nowrap">Impact on<br>your work</span> | When someone tells you "my machine doesn't appear in the list", it's probably quickest to check first whether they have the Store version. Even with the Store version, someone with administrator rights can add just the machine runtime from the MSI installer. This is a more detailed explanation, not a change in the feature. |
 
 ### [Power Automate console](https://learn.microsoft.com/en-us/power-automate/desktop-flows/console)
 
@@ -119,7 +119,7 @@ Updated: November 23 ([Japanese version](https://learn.microsoft.com/ja-jp/power
 |---|---|
 | <span style="white-space:nowrap">Before</span> | In the August version, tags were marked "preview". |
 | <span style="white-space:nowrap">After</span> | The "preview" label on tags is gone, and the page now says that you can check for a new version on the "Updates" tab in the settings. |
-| <span style="white-space:nowrap">Impact on<br>your work</span> | If you haven't been using tags because they were in preview, this is a good time to reconsider. |
+| <span style="white-space:nowrap">Impact on<br>your work</span> | Tags became generally available in [2509]({{ '/en/2025/09/22/pad-2509-release/' | relative_url }}) in September 2025, and the documentation has now caught up. If you haven't been using them because they were in preview, there's no need to wait any longer. They work with a work or school account and with flows that use the v2 schema. |
 
 ### [Manage desktop flows](https://learn.microsoft.com/en-us/power-automate/desktop-flows/manage)
 
@@ -139,7 +139,7 @@ Updated: November 23 ([Japanese version](https://learn.microsoft.com/ja-jp/power
 |---|---|
 | <span style="white-space:nowrap">Before</span> | The July 2025 version had no option for choosing the type of connection. |
 | <span style="white-space:nowrap">After</span> | "Connection type" was added to "Open SQL connection" and "Execute SQL statement". You can choose from OLE DB/ODBC (the default), Microsoft SQL Server, and Oracle. An exception named "Native database provider unavailable" was also added. |
-| <span style="white-space:nowrap">Impact on<br>your work</span> | The default is OLE DB/ODBC. If you connect directly to SQL Server or Oracle, it's safer to include the new exception in your error handling too. |
+| <span style="white-space:nowrap">Impact on<br>your work</span> | The default is OLE DB/ODBC. Oracle is available from [2609]({{ '/en/2026/09/17/pad-2609-release/' | relative_url }}), and SQL Server from [2611]({{ '/en/2026/11/10/pad-2611-release/' | relative_url }}). For Oracle, you have to provide the Oracle client library yourself. If you connect directly, it's safer to include the new exception in your error handling too. |
 
 ### [Mouse and keyboard actions](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/mouseandkeyboard)
 
@@ -169,7 +169,7 @@ Updated: November 23 ([Japanese version](https://learn.microsoft.com/ja-jp/power
 |---|---|
 | <span style="white-space:nowrap">Before</span> | The February 2026 version had only one action, which retrieves a single environment variable. |
 | <span style="white-space:nowrap">After</span> | The page now has four actions, with the addition of "Get environment metadata", which gets information about the environment; "Get flow metadata", which gets the flow name, the run ID, and so on; and an action that retrieves environment variables in bulk. |
-| <span style="white-space:nowrap">Impact on<br>your work</span> | If you include the run ID in logs or emails, it's easier to find a run that failed. In the Japanese version, the action that retrieves one variable and the action that retrieves several have the same heading, so tell them apart by their English names (Retrieve environment variable and Retrieve environment variables). |
+| <span style="white-space:nowrap">Impact on<br>your work</span> | If you include the run ID in logs or emails, it's easier to find a run that failed. The run ID is available from [2611]({{ '/en/2026/11/10/pad-2611-release/' | relative_url }}) on. In the Japanese version, the action that retrieves one variable and the action that retrieves several have the same heading, so tell them apart by their English names (Retrieve environment variable and Retrieve environment variables). |
 
 ### [Install Power Automate browser extensions](https://learn.microsoft.com/en-us/power-automate/desktop-flows/install-browser-extensions)
 
@@ -179,7 +179,7 @@ Updated: October 29 ([Japanese version](https://learn.microsoft.com/ja-jp/power-
 |---|---|
 | <span style="white-space:nowrap">Before</span> | The August 2025 version had no links for downloading the extension files directly. |
 | <span style="white-space:nowrap">After</span> | Direct links to the latest extension files for Edge, Chrome, and Firefox were added. |
-| <span style="white-space:nowrap">Impact on<br>your work</span> | This makes it easier to prepare the files when you install the extension on company PCs that can't open the store. |
+| <span style="white-space:nowrap">Impact on<br>your work</span> | This makes it easier to prepare the files when you install the extension on company PCs that can't open the store. With PAD 2.27 or later, the extension files are also in the `BrowserExtensions` folder where PAD is installed. |
 
 ## Ten pages with only touch-ups
 
