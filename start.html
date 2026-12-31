@@ -1,0 +1,24 @@
+---
+layout: default
+title: PADの入門
+description: Power Automate for desktop（PAD）を初めて使う人が、インストールから最初のフロー作り、くり返し、エラーの調べ方まで、順番に読める全8回の入門です。
+permalink: /start/
+---
+{% assign lessons = site.start | sort: "date" %}<section class="hero">
+  <h1>PADの入門</h1>
+  <p>Power Automate for desktop（PAD）を初めて使う人のための、全{{ lessons.size }}回の入門です。1から順に読むと、PC に入れるところから、フォルダーの中身を Excel の一覧にするフローまで作れます。プログラムの経験はいりません。</p>
+</section>
+
+<ol class="lessons">
+{% for l in lessons %}<li><a href="{{ l.url | relative_url }}">{{ l.short }}</a><p>{{ l.summary }}</p></li>
+{% endfor %}</ol>
+
+<h2 class="group-title">途中から読むなら</h2>
+<ul class="recipe-list">
+<li><a href="{{ '/start/first-flow/' | relative_url }}">もう入っていて、早く作ってみたい</a><p>4回目から始めます。</p></li>
+<li><a href="{{ '/recipes/' | relative_url }}">作りたいものが決まっている</a><p>逆引きレシピ{{ site.recipes.size }}本から探します。</p></li>
+<li><a href="{{ '/errors/' | relative_url }}">エラーで止まっている</a><p>エラーの文から、原因と直し方を探します。</p></li>
+<li><a href="{{ '/features/' | relative_url }}">機能を調べたい</a><p>機能とアクションの記事が{{ site.features.size }}本あります。</p></li>
+</ul>
+
+<p class="muted">2612 版（2.75）の日本語の画面と、公式の説明をもとに作りました。フローの手順は、通しで動かした確認をまだしていません。出典の公式ページは英語です。アドレスの en-us を ja-jp に変えると、多くは機械翻訳の日本語で読めます。</p>

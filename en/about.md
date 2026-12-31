@@ -12,6 +12,7 @@ PAD News is a site with short articles, in English, about new versions of Power 
 - PAD release notes (new features, improvements, and fixes)
 - Articles on the official Microsoft Power Platform blog that relate to PAD and desktop flows
 - Documentation updates on Microsoft Learn, and roadmap developments
+- A beginner's guide to PAD that you can read in order
 
 ## About the information
 

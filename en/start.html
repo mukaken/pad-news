@@ -1,0 +1,24 @@
+---
+layout: default
+title: PAD beginner's guide
+description: An 8-part guide for people new to Power Automate for desktop (PAD). Read it in order, from installing the app to your first flow, loops, and fixing errors.
+permalink: /en/start/
+---
+{% assign lessons = site.en_start | sort: "date" %}<section class="hero">
+  <h1>PAD beginner's guide</h1>
+  <p>This {{ lessons.size }}-part guide is for people who are new to Power Automate for desktop (PAD). Read it in order, and you'll go from installing the app to building a flow that lists a folder's files in Excel. You don't need any programming experience.</p>
+</section>
+
+<ol class="lessons">
+{% for l in lessons %}<li><a href="{{ l.url | relative_url }}">{{ l.short }}</a><p>{{ l.summary }}</p></li>
+{% endfor %}</ol>
+
+<h2 class="group-title">Not starting from the beginning?</h2>
+<ul class="recipe-list">
+<li><a href="{{ '/en/start/first-flow/' | relative_url }}">You have PAD and want to build something now</a><p>Start with part 4.</p></li>
+<li>{% include en-link.html to="/recipes/" text="You know what you want to build" %}<p>Look for it in the recipes.</p></li>
+<li>{% include en-link.html to="/errors/" text="You're stuck on an error" %}<p>Find the cause and the fix from the error text.</p></li>
+<li><a href="{{ '/en/features/' | relative_url }}">You want to look up a feature</a><p>There are {{ site.en_features.size }} articles on features and actions.</p></li>
+</ul>
+
+<p class="muted">This guide is based on Microsoft's documentation and on version 2612 (2.75). The steps haven't been run from start to finish yet.</p>

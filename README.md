@@ -15,6 +15,8 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `archive.html` | 過去の記事（11本目より前）。記事を足すと自動で移ります |
 | `_features/` | PAD の機能一覧の記事。ニュースとは別で、トップや過去の記事には出ません |
 | `features.html` | 機能一覧の記事を並べるページ（`/features/`） |
+| `_start/` `_en_start/` | 入門の記事（日本語と英語、同じファイル名）。ニュースとは別で、トップや過去の記事には出ません |
+| `start.html` `en/start.html` `_layouts/start.html` | 入門の目次（`/start/` `/en/start/`）と、各回のページの枠 |
 | `_errors/` | エラー逆引き集の記事。ニュースとは別で、トップや過去の記事には出ません |
 | `errors.html` `assets/js/error-search.js` | エラー逆引き集の一覧と、エラーの文で探す欄（`/errors/`） |
 | `_recipes/` | 逆引きレシピの記事。ニュースとは別で、トップや過去の記事には出ません |
@@ -55,6 +57,12 @@ GitHub のサイト上で「Add file → Create new file」を使えば、ブラ
 4. アドレスがそろうと、右上の「English」「日本語」で互いに行き来できます。英語版がない記事の「English」は、英語版のトップに移ります。
 
 `_config.yml` の `category_labels` に分類を足したら、`category_labels_en` にも同じキーで足します。
+
+## 入門の回を足す、順番を変える
+
+1. `_start/` と `_en_start/` に、同じファイル名で置きます。`layout: start`、`categories: [start]` にします。
+2. 並ぶ順番は `date` の順です。`step` には何回目かの数字、`short` には目次に出す短い題名を書きます。間に足したときは、後ろの回の `step`、`title` の番号、本文の「4回目」のような書き方も直します。
+3. 英語の記事から、日本語にしかないかもしれない記事へつなぐときは、`{% include en-link.html to="/recipes/excel-loop-rows/" text="..." %}` を使います。英語版があれば英語版へ、なければ「(in Japanese)」を付けて日本語版へつなぎます。
 
 ## サイト内検索と、検索サイト向けの情報
 

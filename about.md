@@ -13,6 +13,7 @@ PAD News は、Power Automate for desktop（PAD）の新しいバージョンや
 - Microsoft Power Platform 公式ブログのうち、PAD やデスクトップフローに関係する記事
 - Microsoft Learn のドキュメント更新やロードマップの動き
 - PAD のエラーの文から、原因と直し方を探せるエラー逆引き集
+- PAD を初めて使う人が、順番に読める入門
 - PAD の機能一覧と、やりたいことから探せる逆引きレシピ
 - 解説と出典が付いた PAD の練習問題
 

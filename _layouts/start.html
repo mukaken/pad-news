@@ -1,0 +1,11 @@
+---
+layout: post
+---
+{% if page.lang == 'en' %}{% assign lessons = site.en_start | sort: "date" %}{% assign start_home = "/en/start/" %}{% else %}{% assign lessons = site.start | sort: "date" %}{% assign start_home = "/start/" %}{% endif %}<p class="step-no">{% if page.lang == 'en' %}Beginner's guide, part {{ page.step }} of {{ lessons.size }}. <a href="{{ start_home | relative_url }}">See all parts</a>{% else %}入門 全{{ lessons.size }}回の{{ page.step }}回目　<a href="{{ start_home | relative_url }}">入門の目次</a>{% endif %}</p>
+{{ content }}
+<nav class="step-list" aria-label="{% if page.lang == 'en' %}All parts of the beginner's guide{% else %}入門の全部の回{% endif %}">
+<h2>{% if page.lang == 'en' %}All parts of the beginner's guide{% else %}入門の全部の回{% endif %}</h2>
+<ol>
+{% for l in lessons %}<li>{% if l.url == page.url %}<strong aria-current="page">{{ l.short }}</strong>{% else %}<a href="{{ l.url | relative_url }}">{{ l.short }}</a>{% endif %}</li>
+{% endfor %}</ol>
+</nav>

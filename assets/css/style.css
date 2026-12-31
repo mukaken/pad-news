@@ -14,6 +14,7 @@
   --features: #a3266b;
   --errors: #b3261e;
   --recipes: #9a4a00;
+  --start: #1e7a3c;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -153,3 +154,31 @@ html[lang="en"] body { line-height: 1.65; }
   .site-search { flex: 1 1 140px; margin-left: 0; }
   .site-search input, .site-search button { padding: 0 10px; }
 }
+
+/* 入門 */
+.step-no { color: var(--muted); font-size: .93rem; margin: 16px 0 0; }
+.step-list { margin-top: 36px; padding: 14px 20px; background: var(--accent-soft); border-radius: 10px; }
+.step-list h2 { font-size: 1rem; margin: 0 0 4px; padding: 0; border: 0; }
+.step-list ol { margin: 0; padding-left: 1.6em; }
+.lessons { list-style: none; counter-reset: n; margin: 0 0 8px; padding: 0; display: grid; gap: 12px; }
+.lessons li { counter-increment: n; display: grid; grid-template-columns: auto 1fr; gap: 0 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; }
+.lessons li::before { content: counter(n); grid-row: span 2; align-self: start; width: 2.1em; height: 2.1em; line-height: 2.1em; text-align: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+.lessons a { font-weight: 700; font-size: 1.08rem; line-height: 1.6; text-decoration: none; }
+.lessons a:hover { text-decoration: underline; }
+.lessons p { margin: 0; color: var(--muted); font-size: .95rem; }
+.badge-start { background: var(--start); }
+.post-body .flow { list-style: none; counter-reset: f; margin: 12px 0 20px; padding: 0; border: 1px solid var(--line); border-radius: 10px; }
+.post-body .flow li { counter-increment: f; margin: 0; padding: 9px 14px 9px 3em; position: relative; line-height: 1.6; }
+.post-body .flow li + li { border-top: 1px solid var(--line); }
+.post-body .flow li::before { content: counter(f); position: absolute; left: 14px; color: var(--muted); font-size: .88rem; }
+.post-body .flow .in { padding-left: 5em; }
+.post-body .flow small { display: block; color: var(--muted); font-size: .88rem; }
+.post-body .scr { margin: 12px 0 24px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: .88rem; line-height: 1.55; }
+.post-body .scr p { margin: 0; padding: 10px 12px; }
+.post-body .scr b { display: block; color: var(--accent); }
+.post-body .scr .bar { background: var(--accent-soft); }
+.post-body .scr .panes { display: grid; border-top: 1px solid var(--line); }
+.post-body .scr .panes p { min-height: 8.5em; }
+.post-body .scr .panes p + p { border-left: 1px solid var(--line); }
+.post-body .scr .p2 { grid-template-columns: 1fr 2.6fr; }
+.post-body .scr .p3 { grid-template-columns: 1fr 1.7fr 1fr; }

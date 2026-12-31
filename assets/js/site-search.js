@@ -7,12 +7,12 @@
     loading: 'Loading the search data…', failed: "The search data couldn't be loaded. Reload the page and try again.",
     none: 'No pages found. Try fewer or shorter words.', some: function (n) { return n ? 'Below them are pages with some of the words.' : 'No page has all of the words. These pages have some of them.'; },
     count: function (n) { return n === 1 ? '1 page found.' : n + ' pages found.'; },
-    all: 'All', kinds: { news: 'News', features: 'Feature guide', recipes: 'Recipes', errors: 'Errors', page: 'Lists and other pages' }
+    all: 'All', kinds: { news: 'News', start: 'Beginner\'s guide', features: 'Feature guide', recipes: 'Recipes', errors: 'Errors', page: 'Lists and other pages' }
   } : {
     loading: '検索の準備をしています…', failed: '検索のデータを読み込めませんでした。ページを開き直してください。',
     none: '見つかりませんでした。言葉を減らすか、短くしてみてください。', some: function (n) { return n ? 'その下に、一部の言葉が入ったページも並べています。' : '全部の言葉が入ったページはありません。一部の言葉が入ったページです。'; },
     count: function (n) { return n + '件見つかりました。'; },
-    all: 'すべて', kinds: { news: 'ニュース', features: '機能一覧', recipes: '逆引きレシピ', errors: 'エラー逆引き', page: '一覧とそのほか' }
+    all: 'すべて', kinds: { news: 'ニュース', start: '入門', features: '機能一覧', recipes: '逆引きレシピ', errors: 'エラー逆引き', page: '一覧とそのほか' }
   };
   var NEWS = ['release', 'blog', 'docs', 'roadmap', 'tips', 'posts', 'en_news', 'news'];
   // カタカナで入れても英語の表記で見つかるようにする言葉
