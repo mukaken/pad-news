@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for d in site.html_pages %}{% unless d.noindex %}<url><loc>{{ d.url | absolute_url | xml_escape }}</loc></url>
+{% endunless %}{% endfor %}{% for d in site.documents %}{% unless d.noindex %}<url><loc>{{ d.url | absolute_url | xml_escape }}</loc>{% if d.last_modified_at %}<lastmod>{{ d.last_modified_at | date_to_xmlschema }}</lastmod>{% endif %}</url>
+{% endunless %}{% endfor %}</urlset>

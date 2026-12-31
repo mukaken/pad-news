@@ -1,0 +1,12 @@
+{% if page.lang == 'en' %}{% assign s_label = "Words to look for" %}{% assign s_hint = "Example: Launch Excel" %}{% assign s_go = "Search" %}{% assign s_more = "Show more" %}{% assign s_other = "Search the Japanese pages for the same words" %}{% assign s_js = "Search needs JavaScript. Turn it on in your browser settings." %}{% else %}{% assign s_label = "探す言葉" %}{% assign s_hint = "例：Excel 最終行" %}{% assign s_go = "検索" %}{% assign s_more = "もっと見る" %}{% assign s_other = "同じ言葉で英語のページを探す" %}{% assign s_js = "検索には JavaScript を使います。ブラウザーの設定でオンにしてください。" %}{% endif %}<div id="search" data-src="{{ include.src | relative_url }}">
+  <form class="search-box" role="search" action="{{ page.url | relative_url }}">
+    <label for="search-q">{{ s_label }}</label>
+    <div><input id="search-q" type="search" autocomplete="off" enterkeyhint="search" placeholder="{{ s_hint }}"><button type="submit">{{ s_go }}</button></div>
+  </form>
+  <p id="search-status" class="muted" role="status"></p>
+  <div id="search-kinds" class="filters"></div>
+  <ul id="search-results" class="post-list"></ul>
+  <p class="more"><button type="button" id="search-more" class="chip" hidden>{{ s_more }}</button></p>
+  <p><a id="search-other" href="{{ include.other | relative_url }}" data-base="{{ include.other | relative_url }}">{{ s_other }}</a></p>
+  <noscript><p>{{ s_js }}</p></noscript>
+</div>

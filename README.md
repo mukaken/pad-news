@@ -20,6 +20,10 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `_recipes/` | 逆引きレシピの記事。ニュースとは別で、トップや過去の記事には出ません |
 | `recipes.html` | 逆引きレシピを分野ごとに並べるページ（`/recipes/`） |
 | `quiz.html` `assets/quiz/` | 練習問題のページ（`/quiz/`）。問題は `assets/quiz/questions.json` にあり、直すときは `id` と選択肢の順番を変えません |
+| `search.html` `en/search.html` `assets/js/site-search.js` | サイト内検索のページ（`/search/` `/en/search/`）と、その動き |
+| `search.json` `en/search.json` `_includes/search-index.html` | 検索の索引。全部の記事から自動で作られます |
+| `sitemap.xml` | 検索サイトに渡すページの一覧。自動で作られます |
+| `_includes/seo.html` | 検索サイト向けの題名、説明、正規のアドレス、構造化データ |
 | `categories.html` `about.md` `404.html` | 分類ページ、このサイトについて、404 |
 | `_en_news/` `_en_features/` | 英語版の記事。日本語の記事と同じファイル名です |
 | `en/` | 英語版の固定ページと RSS（`/en/`） |
@@ -51,6 +55,31 @@ GitHub のサイト上で「Add file → Create new file」を使えば、ブラ
 4. アドレスがそろうと、右上の「English」「日本語」で互いに行き来できます。英語版がない記事の「English」は、英語版のトップに移ります。
 
 `_config.yml` の `category_labels` に分類を足したら、`category_labels_en` にも同じキーで足します。
+
+## サイト内検索と、検索サイト向けの情報
+
+**ふだんの作業はありません。** 記事やページを足したり直したりすると、検索の索引（`search.json`）もサイトマップ（`sitemap.xml`）も、次のビルドで自動で新しくなります。新しいコレクション（`_config.yml` の `collections`）を足しても同じです。
+
+記事を書くときに気を付けること：
+
+- `title` と `summary`（固定ページは `description`）は、検索サイトの結果にそのまま出ることがあります。ほかのページと同じ文にしないでください。
+- 公開した記事の中身を大きく直したときは、先頭の部分に `last_modified_at: 2027-01-15 10:00:00 +0900` のように直した日時を足します。サイトマップと記事の情報に、直した日として出ます。誤字だけの修正では足しません。
+- 検索サイトにもサイト内検索にも出したくないページには、`noindex: true` を足します。
+- 新しい `categories` の種類を足したら、`assets/js/site-search.js` の `kinds`（日本語と英語）に名前を足します。ニュースの分類なら `NEWS` にも足します。足し忘れても検索はできますが、種類の名前が英数字のまま出ます。
+
+検索はブラウザーの中だけで動き、入れた言葉をどこにも送りません。外部のサービスも使っていません。検索ページのアドレスの `#q=` のうしろに言葉が入るので、そのアドレスを人に送ると同じ結果を見せられます。
+
+## 検索サイトに登録する（公開したあとに1回だけ）
+
+登録しなくても、ほかのサイトからリンクされれば見つかることがありますが、登録すると早く確実に伝わります。
+
+1. [Google Search Console](https://search.google.com/search-console) に Google アカウントでサインインし、「URL プレフィックス」に `https://mukaken.github.io/pad-news/` を入れます。
+2. 所有権の確認で「HTML タグ」を選び、出てきたタグの `content="..."` の中身だけを、`_config.yml` の `webmaster_verifications` の `google` に入れてコミットします。
+3. 1〜2分待ってサイトに反映されたら、Search Console で「確認」を押します。この文字は、あとからも消さないでください。
+4. 「サイトマップ」に `sitemap.xml` を入れて送信します。
+5. Bing にも載せるなら、[Bing Webmaster Tools](https://www.bing.com/webmasters) で、Search Console から取り込むか、同じように `bing` に文字を入れて確認します。
+
+`robots.txt` は置いていません。検索サイトが見るのは `https://mukaken.github.io/robots.txt` だけで、このリポジトリからは置けないためです。ない場合は「全部見てよい」という扱いになります。
 
 ## 初めて公開するとき
 

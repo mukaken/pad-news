@@ -23,9 +23,15 @@ kramdown:
   hard_wrap: false
 
 # GitHub Pages で標準で使えるプラグインだけを使っています。
+# 検索サイト向けの情報（題名、説明など）は、プラグインではなく _includes/seo.html で作ります。
 plugins:
   - jekyll-feed
-  - jekyll-seo-tag
+
+# 検索サイトの管理ツールで、サイトの持ち主だと確かめるための文字です（README の「検索サイトに登録する」）。
+# 渡されたタグの content="..." の中身だけを "" の中に入れます。空のままなら何も出ません。
+webmaster_verifications:
+  google: ""
+  bing: ""
 
 feed:
   path: feed.xml

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About this site
+description: What PAD News covers, how it uses its sources, and how to get in touch. PAD News is an unofficial site about Power Automate for desktop.
 permalink: /en/about/
 ---
 

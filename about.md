@@ -1,6 +1,7 @@
 ---
 layout: page
 title: このサイトについて
+description: Power Automate for desktop（PAD）の情報を日本語でまとめる非公式サイト、PADニュースの扱う内容、情報の扱い、お問い合わせ先です。
 permalink: /about/
 ---
 

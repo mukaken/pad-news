@@ -4,6 +4,9 @@
       <span class="brand-mark" aria-hidden="true">PAD</span>
       <span class="brand-text">PAD News</span>
     </a>
+    {% unless page.url == '/en/search/' %}<form class="site-search" role="search" action="{{ '/en/search/' | relative_url }}">
+      <input type="search" name="q" aria-label="Search this site" placeholder="Search this site" autocomplete="off" enterkeyhint="search"><button type="submit">Search</button>
+    </form>{% endunless %}
     <nav class="nav" aria-label="Site">
       <a href="{{ '/en/' | relative_url }}">Latest</a>
       <a href="{{ '/en/features/' | relative_url }}">Feature guide</a>
@@ -19,6 +22,9 @@
       <span class="brand-mark" aria-hidden="true">PAD</span>
       <span class="brand-text">{{ site.title }}</span>
     </a>
+    {% unless page.url == '/search/' %}<form class="site-search" role="search" action="{{ '/search/' | relative_url }}">
+      <input type="search" name="q" aria-label="サイト内を検索" placeholder="サイト内を検索" autocomplete="off" enterkeyhint="search"><button type="submit">検索</button>
+    </form>{% endunless %}
     <nav class="nav" aria-label="サイト内">
       <a href="{{ '/' | relative_url }}">新着</a>
       <a href="{{ '/features/' | relative_url }}">機能一覧</a>
