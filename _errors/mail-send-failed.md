@@ -31,7 +31,7 @@ sources:
 
 ## 考えられる原因と直し方
 
-1. **サーバーの名前やポートが違う。** メールの提供元の案内を見ます。Microsoft 365 なら `smtp.office365.com` とポート `587`、「SSL を有効にする」をオン、が基本です。〔補足〕
+1. **サーバーの名前やポートが違う。** メールの提供元の案内を見ます。Microsoft 365 なら `smtp.office365.com` とポート `587`、「SSL を有効にする」をオン、が基本です。「SMTP サーバーには認証が必要」も、最初はオフなのでオンにし、ユーザー名とパスワードを入れます。〔補足〕
 2. **パスワードが違う、ふつうのパスワードでは入れない。** 2段階認証を使うメールでは、アプリ用のパスワードが必要なことがあります。〔補足〕
 3. **Microsoft 365 で、SMTP の基本認証が止められている。** Microsoft は、SMTP の基本認証（ユーザー名とパスワードで送る方法）を、2027 年 1 月末から少しずつ止めると発表しています。管理者が例外を申し込んだメールボックス（50 個まで）も、使えるのは 2027 年 3 月 31 日までです。〔[公式](https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078)〕 これから作るなら、Outlook のアクションか、Office 365 Outlook のコネクタを使います。コネクタには、試用版かプレミアムのライセンスが要ります。〔アプリの案内・補足〕
 4. **通信が止められている。** 接続の途中で時間切れになるなら、会社のファイアウォールやウイルス対策ソフトが SMTP を止めていることがあります。質問した人は、Outlook のコネクタに変えて解決しています。〔[投稿](https://learn.microsoft.com/en-us/answers/questions/5786855/error-sending-email-using-power-automate)〕

@@ -40,11 +40,12 @@ sources:
 ## 考えられる原因と直し方
 
 1. **「十分なアクセス許可がありません」。** 環境の管理者に、コンピューターを登録できる役割を付けてもらいます。〔アプリの案内〕
-2. **「インターネット接続を確認し」「接続中にエラー」。** 会社のネットワークが、`*.dynamics.com`、`*.servicebus.windows.net`、`*.gateway.prod.island.powerapps.com` への通信を許しているかを、管理者に確かめます。プロキシを使う会社では、ランタイム アプリの側にも設定が要ります。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/desktop-flow-machine-registration-troubleshooting)〕
-   - ブラウザーではつながるのに登録できないことがあります。登録は、自分のユーザーではなく「Power Automate サービス」のアカウントで通信するためです。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/desktop-flow-machine-registration-troubleshooting)〕
+2. **「インターネット接続を確認し」「接続中にエラー」。** 会社のネットワークが、`*.dynamics.com`、`*.servicebus.windows.net`、`*.gateway.prod.island.powerapps.com` への通信を許しているかを、管理者に確かめます。2.52 以降は `*.api.powerplatform.com` も必要です。ほかの通信先は[通信先のまとめ]({{ '/2027/01/01/pad-network-endpoints/' | relative_url }})にあります。プロキシを使う会社では、ランタイム アプリの側にも設定が要ります。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/desktop-flow-machine-registration-troubleshooting)〕
+   - ブラウザーではつながるのに登録できないことがあります。登録は、自分のユーザーではなく「Power Automate サービス」のアカウントで通信するためです。このアカウントが外に通信できないときは、ランタイム アプリの「トラブルシューティング」にある「サービス アカウント」で、通信できるアカウントに変えます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/desktop-flow-machine-registration-troubleshooting)〕
 3. **「日時が正しく設定されていない」。** Windows の［設定］→［時刻と言語］で、時刻を自動で合わせます。〔アプリの案内〕
 4. **「サービスが停止しました」。** Windows の「サービス」を開き、Power Automate service（正式な名前は UIFlowService）を開始します。Windows の更新のあとは、自動で始まらないことがあります。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/windows-services-not-start-after-restart)・アプリの案内〕
 5. **「正しくインストールされていない」。** 前の入れ方の残りが原因です。公式ページに、消してから入れ直す手順があります。レジストリを変えるので、管理者と行います。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/temporary-profile-error-machine-registration)〕
+6. **「クラウド プロセスが Dataverse で非アクティブ化されています」。** 登録に使う `RegisterFlowMachine` という処理が、環境の側で止まっています。環境の管理者に、Dataverse でこの処理を有効に戻してもらいます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/verify-dataverse-process-registerflowmachine)〕
 
 ## 関連するエラー
 

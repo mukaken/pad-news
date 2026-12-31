@@ -17,7 +17,7 @@ sources:
 
 ## どこで止まったかを見る
 
-- **編集中に出るエラー。** フロー デザイナーの下に、サブフローの名前、行の番号、内容が並びます。行を選ぶと、そのアクションに移れます。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/errors)〕
+- **編集中に出るエラー。** フロー デザイナーの下に、サブフローの名前、行の番号、内容が並びます。行をダブルクリックすると、場所（サブフロー、行、アクション）と内容が開きます。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/errors)〕
 - **動かしたときに出るエラー。** 下に出たエラーの行をダブルクリックすると、エラーの詳細の画面が開きます。場所や長い説明のほかに、直すための案内が出ることもあります。この記事集で〔アプリの案内〕と書いているのは、その文です。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/errors)〕
 
 「エラーの詳細をコピー」を押すと、全文をコピーできます。かっこの中や、`HRESULT: 0x…` のような番号が、調べるときの手がかりになります。〔アプリの案内〕

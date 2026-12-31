@@ -44,6 +44,7 @@ sources:
 ## リモート デスクトップが見つからないとき
 
 1. **接続のウィンドウの名前が変わった。** 接続先の名前や、接続ファイルの名前が変わると見つからなくなります。UI 要素の一覧でデスクトップの要素を開き、セレクターを修復します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/ui-rdp-automation/error-remote-desktop-not-found)〕
+   - Citrix の仮想アプリでは、セレクターに順番の番号（`eq`）が入っていて見つからないこともあります。そのチェックを外して保存します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/ui-rdp-automation/error-remote-desktop-not-found)〕
 2. **接続していない、閉じている。** フローの最初で接続し、画面が出るまで待ちます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/ui-rdp-automation/error-remote-desktop-not-found)・補足〕
 3. **エージェントが動いていない。** 接続先のパソコンには、仮想デスクトップ用のエージェントが必要です。「トラブルシューティング」の診断で確かめられます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/ui-rdp-automation/rdp-no-highlight)〕
 

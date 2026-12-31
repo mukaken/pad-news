@@ -14,7 +14,7 @@ sources:
     url: "https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/office-automation/excel/troubleshoot-excel-errors"
 ---
 
-OneDrive や SharePoint と同期しているフォルダーのブックを「Excel の起動」で開くと、`0x800` で始まる番号のエラーになることがあります。`xxxxx` の部分には、そのときの番号が入ります。
+OneDrive や SharePoint と同期しているフォルダーのブックを「Excel の起動」で開くと、`0x800` で始まる番号のエラーになることがあります。`xxxxx` の部分には、そのときの番号が入ります。ファイルはあるのに「見つからない」という意味のエラー（file not found）が出ることもあります。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/excel)〕
 
 文は、PAD 2612 版のアプリに入っている日本語と、公式ページから写しました。実機で再現して確かめたものではありません。直し方の〔公式〕は Microsoft のページ、〔アプリの案内〕は PAD がエラーの詳細に出す文、〔投稿〕は利用者の投稿、〔補足〕はこのサイトの考えです。
 {: .muted}

@@ -30,7 +30,7 @@ sources:
 1. **Windows に VBScript が入っていない。** VBScript は廃止が決まっていて、新しい Windows では追加の機能（オンデマンド機能）の扱いです。Windows の［設定］→［システム］→［オプション機能］で VBSCRIPT を追加します。会社のパソコンでは管理者に頼みます。〔[公式](https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478)・アプリの案内〕
 2. **置き換える。** 追加しても、いずれ使えなくなります。Excel や Word の操作なら PAD のアクションに、そのほかは PowerShell に置き換えます。新しく作るフローでは使わないようにします。〔[公式](https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478)・補足〕
 3. **時間切れになった。** メッセージ ボックス（`MsgBox`）を出していると、閉じるまで終わりません。「タイムアウト後に失敗します」がオフなら、エラーも出ずに待ち続けます。`WScript.Echo` で文字を返す形に変えます。〔補足〕
-4. **結果が空になる。** スクリプトの中のエラーは `%ScriptError%` に入ります。〔補足〕
+4. **結果が空になる。** スクリプトの中のエラーは `%ScriptError%` に入ります。この変数は最初はオフなので、アクションの「生成された変数」でオンにしてから使います。〔アプリの案内・補足〕
 
 ## 関連するエラー
 

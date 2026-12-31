@@ -21,7 +21,7 @@ Java のアプリは、そのままでは中のボタンや入力欄が PAD か�
 
 1. **トラブルシューティング機能を使う。** 「ヘルプ」の「トラブルシューティング」で、UI と Web の自動化の診断を動かします。Java の項目に問題が出たら、Java のアプリを全部閉じてから、直すボタンを押します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/cannot-access-java-application-elements)〕
 2. **アプリの中に Java が入っているか調べる。** 診断が Java を見つけられないときは、タスク マネージャーで `java.exe` を右クリックし、ファイルの場所を開きます。アプリ専用の Java を使っていることがあります。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/cannot-access-java-application-elements)〕
-3. **手で設定する。** Java 7 と 8 はファイルを置く方法、Java 9 以降は環境変数 `JDK_JAVA_OPTIONS` を使う方法です。2.70 以降は、一部の専用 Java にも対応しています。管理者の権限が要るので、公式ページの手順に沿って行い、最後にパソコンを再起動します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/cannot-access-java-application-elements)〕
+3. **手で設定する。** Java 7 と 8 はファイルを置く方法、Java 9 以降は環境変数 `JDK_JAVA_OPTIONS` を使う方法です。2.70 以降は、一部の専用 Java にも対応しています。Java 7 と 8 で手で置いたファイルは、PAD を更新しても新しくならないので、PAD の更新のたびに置き直します。管理者の権限が要るので、公式ページの手順に沿って行い、最後にパソコンを再起動します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/cannot-access-java-application-elements)〕
 
 ## 直らないとき
 

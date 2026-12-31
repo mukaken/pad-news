@@ -75,7 +75,7 @@ Before an unattended run, check the following points.
 - The account you use can connect through Remote Desktop
 - The screen resolution. If it's different from when you built the flow, elements might not be found. You can set a fixed resolution in the flow's details.
 
-There are also "video logs", which keep a video of what happened just before an unattended run failed. They require 2.66 or later. Turn on "Video logs" in the advanced parameters of the cloud flow action. By default, the last 60 seconds before the failure are saved on the machine that ran the flow.
+There are also "video logs", which keep a video of what happened just before an unattended run failed. They require 2.66 or later. Turn on "Video logs" in the advanced parameters of the cloud flow action. By default, the last 60 seconds before the failure are saved on the machine that ran the flow. For log settings and the replay feature planned for January 2027, see [the article on run replay and logs]({{ '/en/2027/01/01/pad-run-replay-external-logs/' | relative_url }}).
 
 ### Limits
 

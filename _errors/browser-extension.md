@@ -50,8 +50,9 @@ sources:
 2. **「再読み込み」と出る。** ブラウザーの拡張機能の画面で、Power Automate の拡張機能をオフにしてからオンに戻すか、ブラウザーを起動し直します。だめなら削除して入れ直します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/browser-automation/failed-to-assume-control-of-edge-chrome-firefox-error)・補足〕
 3. **「旧バージョン」と出る。** 拡張機能を最新の版に更新します。ブラウザーの拡張機能の画面に、更新のボタンがあります。〔アプリの案内〕
 4. **「一致しません」や `Negotiation failed` と出る。** Microsoft Store 版と MSI 版の PAD が両方入っていて、版が違うと起きます。公式ページは、両方を入れることを勧めていません。片方をアンインストールするか、版をそろえます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/browser-automation/machine-runtime-msix-errors)〕
-5. **無人実行のときだけ出る。** 実行に使うユーザーでサインインし、そのユーザーのブラウザーにも拡張機能を入れます。パソコンの CPU が 100% になっていて、拡張機能が起動できないこともあります。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/browser-automation/web-automation-unattended-failures)〕
-6. **ほかの拡張機能がじゃまをしている。** Power Automate 以外の拡張機能を、いったんオフにして試します。〔[投稿](https://qiita.com/maekawawawa/items/4eaaec0d542fdd383c60)〕
+5. **「Power Automate の Web 機能拡張との通信が失敗しました」と出る。** 拡張機能が入っていて、オンになっているかを見ます。起動のアクションの「詳細」にある「タイムアウト」を延ばし、途中でブラウザーが閉じられていないかも確かめます。「ヘルプ」の「トラブルシューティング」で UI/Web オートメーションの診断を動かす方法と、「ブラウザーの操作方法」を「WebDriver」に変える方法もあります。〔アプリの案内〕
+6. **無人実行のときだけ出る。** 実行に使うユーザーでサインインし、そのユーザーのブラウザーにも拡張機能を入れます。パソコンの CPU が 100% になっていて、拡張機能が起動できないこともあります。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/browser-automation/web-automation-unattended-failures)〕
+7. **ほかの拡張機能がじゃまをしている。** Power Automate 以外の拡張機能を、いったんオフにして試します。〔[投稿](https://qiita.com/maekawawawa/items/4eaaec0d542fdd383c60)〕
 
 ## 関連するエラー
 

@@ -13,7 +13,7 @@ messages:
 sources:
   - title: "Access データベース エンジンに接続できない（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/cannot-connect-access-database-engine-ole-db"
-  - title: "Access のドライバーがないエラー（Qiita・MiyakeMito さん）"
+  - title: "SharePoint のリストを SQL で操作する方法。プロバイダーがないときの入れ方もあり（Qiita・MiyakeMito さん）"
     url: "https://qiita.com/MiyakeMito/items/4c9408744d7ed3486770"
   - title: "SQL のアクションのヒント（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshooting-tips-sql-queries"
@@ -40,7 +40,7 @@ sources:
 
 1. **64ビットのドライバーがない。** Access や Excel のファイルにつなぐときの、いちばん多い原因です。PAD は64ビットのドライバーだけを使えます。「ODBC データ ソース アドミニストレーター (64 ビット)」の［ドライバー］タブに、Microsoft Access Driver があるかを見ます。なければ、Microsoft の Access データベース エンジンの64ビット版を入れます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/cannot-connect-access-database-engine-ole-db)・[投稿](https://qiita.com/MiyakeMito/items/4c9408744d7ed3486770)〕
 2. **32ビットの Office が入っていて、64ビット版を入れられない。** 両方を入れる手順が公式ページにあります。レジストリを変えるので、管理者と行います。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/cannot-connect-access-database-engine-ole-db)〕
-3. **接続文字列が違う。** 設定画面の「接続文字列の作成」から作り、開いた画面で接続を試します。手で書いたなら、サーバー名、データベース名、`;` の区切りを見ます。〔補足〕
+3. **接続文字列が違う。** まず「接続の種類」が、つなぐデータベースと合っているかを見ます。「OLE DB/ODBC」（既定）、「Microsoft SQL Server」、「Oracle」の3つがあり、接続文字列の書き方もそれに合わせます。Access や Excel なら「OLE DB/ODBC」です。そのうえで、設定画面の「接続文字列の作成」から作り、開いた画面で接続を試します。手で書いたなら、サーバー名、データベース名、`;` の区切りを見ます。〔補足〕
 4. **サーバーに届いていない。** 自分のパソコンの IP アドレスが許可されているか、VPN につながっているかを見ます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshooting-tips-sql-queries)・補足〕
 5. **ファイルが見つからない。** Access や Excel なら、`Data Source=` のパスを確かめます。〔補足〕
 

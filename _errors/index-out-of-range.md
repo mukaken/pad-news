@@ -40,7 +40,8 @@ sources:
 ## 起きにくくする工夫
 
 - 番号で回す必要がなければ、「For each」を使います。番号の間違いが起きません。〔補足〕
-- この誤りは、アクションの「エラー発生時」では拾えません。「ブロック エラー発生時」で囲み、「フロー終了エラーを処理する」をオンにします。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/errors)〕
+- `%List[5]%` のような式で番号を間違えたときの誤りは、アクションの「エラー発生時」では拾えません。「ブロック エラー発生時」で囲み、「フロー終了エラーを処理する」をオンにします。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/errors)〕
+- 「リストから項目を削除」のように、アクションの設定に入れた番号が範囲外だったときは、そのアクションの「エラー発生時」で拾えます。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/variables#removeitemfromlist)〕
 
 ## 関連するエラー
 

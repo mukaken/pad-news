@@ -47,6 +47,8 @@ The 2612 files also contained components for creating and editing desktop flows 
 
 ### What happened next
 
+On December 29, 2026, [an MCP server for PAD]({{ '/en/2027/01/01/pad-mcp-server/' | relative_url }}) that can also build what's inside a desktop flow was added to the roadmap. Its preview is planned for February 2027.
+
 Copilot in the cloud flow designer and "Describe it to design it", which creates a flow from text, were **retired on November 30, 2026**. For people who want to keep building cloud flows from text, Microsoft's notice names this plugin as the option to move to. Flows you've already built aren't affected.
 
 We found nothing in this notice that says the Copilot that creates flows from text inside PAD is ending. Separately, the Copilot that recorded your steps as you talked through them has already been retired ([the article on the recorder]({{ '/en/features/pad-features-recorder/' | relative_url }})).

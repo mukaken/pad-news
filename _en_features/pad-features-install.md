@@ -66,4 +66,5 @@ Instead of the extension, you can also use WebDriver to automate a browser. Put 
 ## Other setup
 
 - **Proxy**: By default, the Windows proxy settings are used. To use a different proxy or bypass the proxy, edit the four configuration files or set registry values. If even one proxy setting exists in the registry, the configuration files are ignored.
+- **Firewall**: For the domains you need to allow, see [the list of PAD endpoints]({{ '/en/2027/01/01/pad-network-endpoints/' | relative_url }}).
 - **Run as administrator**: To work with apps that run with admin rights or with protected folders, start Power Automate as an administrator too. However, this has no effect when a flow is run from a cloud flow. Starting with 2.68, a registry setting (UI access) lets you automate apps that run with admin rights without starting Power Automate as an administrator. With this setting, capturing elements in those apps with Ctrl and left-click doesn't work as expected, so capture them from "Inspect UI elements" in the "Tools" menu instead. Starting with 2.72, there's also a setting that runs flows with administrator privileges. Both are off by default.

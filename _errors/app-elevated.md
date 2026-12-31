@@ -38,7 +38,7 @@ Windows には、権限の低いアプリから高いアプリを操作させな
    - アプリのショートカットのプロパティにある「互換性」で、「管理者としてこのプログラムを実行する」のチェックを外します。
    - アプリの側を変えられなければ、PAD を管理者として動かします。ただし、効くのはコンソールやデザイナーから動かしたときだけです。クラウドから動かすフローでは効きません。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/run-power-automate-elevated-rights)〕
 2. **画面がロックされている、スクリーン セーバーが動いている。** 実行中はロックを外しておきます。スクリーン セーバーは「なし」にします。会社の決まりでロックを切れないときは、無人実行を考えます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/uipi-issues)・補足〕
-3. **確認の画面（UAC）が出ている。** 「このアプリがデバイスに変更を加えることを許可しますか」の画面は、PAD から押せません。実行中に出ないようにします。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/uipi-issues)〕
+3. **確認の画面（UAC）が出ている。** 「このアプリがデバイスに変更を加えることを許可しますか」の画面は、PAD から押せません。実行中に出ないようにします。Windows Server では、サインインしたときにサーバー マネージャーが自動で開き、この画面が出ることがあります。サーバー マネージャーの設定で、自動で開かないようにします。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/uipi-issues)〕
 4. **リモート デスクトップの画面を最小化した。** 接続元のパソコンで最小化すると、中の画面が描かれなくなります。レジストリの値で変えられますが、設定を間違えると危ないので、公式ページの手順どおりに、管理者と行います。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/uipi-issues)〕
 
 ## 直らないとき

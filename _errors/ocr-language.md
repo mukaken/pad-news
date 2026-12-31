@@ -34,7 +34,7 @@ sources:
 1. **読みたい言語が、Windows に入っていない。** Windows の［設定］→［時刻と言語］→［言語と地域］で、日本語などの言語を追加します。オプションの機能に、光学式文字認識（OCR）が入っているかも見ます。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/ocr)・アプリの案内・補足〕
 2. **サーバーや無人実行のパソコンだけで出る。** 作ったパソコンと、入っている言語が違います。動かすパソコンにも同じ言語を入れます。〔補足〕
 3. **画像が大きすぎる。** 画像を縮めるか、読みたい範囲だけを切り取ります。〔アプリの案内〕
-4. **Tesseract のデータがない。** 「他の言語を使う」をオンにしたときは、「言語データ パス」のフォルダーに、その言語のデータが要ります。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/ocr)・補足〕
+4. **Tesseract のデータがない。** 「他の言語を使う」をオンにしたときは、「言語データ パス」のフォルダーに、その言語のデータ（日本語なら `jpn.traineddata`）が要ります。「言語の省略形」には `jpn` のように入れます。Tesseract を使うには、AVX2 に対応した CPU も必要です。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/ocr)・補足〕
 
 ## 関連するエラー
 

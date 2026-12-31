@@ -19,6 +19,8 @@ We checked the PAD (desktop flow) items on Microsoft's official roadmap on **Dec
 - **Rollout start**: The month when the feature is planned to start reaching standard environments. It isn't the month when the rollout finishes.
 - Some item names are shortened from the roadmap titles.
 
+**Three more items were added on December 29.** We checked them on January 1, 2027, and listed them below in "[Three items added on December 29](#added-1229)". The counts and tables elsewhere in this article are as of December 25.
+
 ## In development: features that use AI (7)
 
 | Item | Preview | Rollout start |
@@ -80,6 +82,17 @@ These five were added in December. The dates are the ones recorded on the roadma
 - **December 23**: Auto-recovery of desktop flows
 
 The roadmap has changed from announcements twice a year to continuous publishing. For the background and how to follow it, see [the article on the roadmap change]({{ '/en/2026/08/25/release-waves-to-always-on-roadmap/' | relative_url }}).
+
+## Three items added on December 29
+{: #added-1229}
+
+| Item | Preview | Rollout start |
+|---|---|---|
+| [PAD MCP server](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582581) | February 2027 | March 2027 |
+| [Replay desktop flow runs in the designer](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582582) | Not listed | January 2027 |
+| [Access logs in external logging systems](https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582583) | Not listed | January 2027 |
+
+For details, see the articles on [the MCP server]({{ '/en/2027/01/01/pad-mcp-server/' | relative_url }}) and [run replay and external logs]({{ '/en/2027/01/01/pad-run-replay-external-logs/' | relative_url }}). The timing and status of the other 21 items hadn't changed as of January 1.
 
 ## How we counted
 

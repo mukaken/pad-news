@@ -30,7 +30,7 @@ sources:
 1. **秒数が短い。** 値を大きくします。短すぎると、本当の原因を書いたエラーが出る前に、このエラーで止まります。〔アプリの案内〕
 2. **そもそも見つからない。** 長くしても同じ所で止まるなら、時間の問題ではありません。タイムアウトをいったんオフにして動かし、[UI 要素を取得できません]({{ '/errors/ui-element-not-found/' | relative_url }})などの元のエラーを確かめます。〔アプリの案内・補足〕
 3. **予備のセレクターが多すぎる。** 1つの UI 要素にセレクターをいくつも入れていると、見つからないときに全部を順番に試します。よく当たるものを先頭に置き、使わないものは消します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/ui-automation-action-fails-errors)〕
-4. **リモートの画面を操作している。** リモート デスクトップや Citrix の中は、返事が遅くなります。PAD の待ち時間を決める設定ファイルに、リモート用の項目があります。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/ui-rdp-automation/interactions-with-rdp-citrix-takes-long-and-fails)〕
+4. **リモートの画面を操作している。** リモート デスクトップや Citrix の中は、返事が遅くなります。PAD の待ち時間を決める設定ファイルに、リモート用の項目があります。Java のアプリ用と、Web ページ用の項目もあります。リモートの中で動く Java のアプリや Web ページなら、接続先のパソコンの設定を変えます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/ui-automation/ui-rdp-automation/interactions-with-rdp-citrix-takes-long-and-fails)〕
 
 ## 関連するエラー
 

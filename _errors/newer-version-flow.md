@@ -29,7 +29,7 @@ sources:
 
 1. **自分の PAD が古い。** 最新の版に更新します。Microsoft Store 版は Store から、MSI 版はインストーラーをダウンロードして更新します。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/install)・アプリの案内〕
 2. **会社の決まりで更新できない。** 版をそろえてもらうよう、管理者に相談します。作る人と動かすパソコンの版を、月に1回そろえる日を決めておくと、起きにくくなります。〔補足〕
-3. **1台に2種類の PAD が入っている。** Store 版と MSI 版の版が違うと、開くほうによって動きが変わります。片方だけにします。クラウドから Web の操作を動かしたときの `Negotiation failed` も、この形で起きます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/browser-automation/machine-runtime-msix-errors)〕
+3. **1台に2種類の PAD が入っている。** Store 版と MSI 版の版が違うと、開くほうによって動きが変わります。片方だけにします。Store 版と、クラウドから動かすためのマシンランタイム（MSI 版のインストーラーで入れるもの）を一緒に使うのは問題ありません。そのときは、2つの版をそろえます。クラウドから Web の操作を動かしたときの `Negotiation failed` も、この形で起きます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/browser-automation/machine-runtime-msix-errors)〕
 
 ## 関連するエラー
 

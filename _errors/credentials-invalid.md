@@ -45,7 +45,8 @@ sources:
    - 社内のドメインだけに参加：`DOMAIN\user` の形
    - パソコンだけのローカル アカウント：`user` か `.\user` の形〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshoot-errors-running-attended-or-unattended-desktop-flows)〕
 3. **パスワードが変わった、期限が切れた。** 接続を編集して、新しいパスワードを入れます。前は動いていたなら、まずこれを疑います。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/invalid-credentials-errors-running-desktop-flows)〕
-4. **そのユーザーが、入ることを許されていない。** `-1073741477` のときです。管理者に、ローカル セキュリティ ポリシーの「ローカル ログオンを許可」と「リモート デスクトップ サービスを使ったログオンを許可」などを見てもらいます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/logon-type-has-not-been-granted)〕
+4. **そのユーザーが、入ることを許されていない。** `-1073741477` のときです。管理者に、ローカル セキュリティ ポリシーの「ローカル ログオンを許可」と「リモート デスクトップ サービスを使ったログオンを許可」などの一覧に、そのユーザーかグループが入っているかを見てもらいます。拒否する側の一覧に入っていないかも見ます。両方に入っていると、ふつうは拒否が優先されます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/logon-type-has-not-been-granted)〕
+5. **パソコンが、ドメインや Microsoft Entra ID に届いていない。** 正しく参加できていない、またはネットワークの問題で認証の相手につながらない、という場合です。ネットワークを確かめ、`dsregcmd /status` で参加の状態を見ます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/invalid-credentials-errors-running-desktop-flows)〕
 
 ## 確かめ方
 

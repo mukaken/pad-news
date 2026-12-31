@@ -40,6 +40,7 @@ PAD からブラウザーにつなげなかったときのエラーです。「�
 4. **PAD とブラウザーで、Windows のユーザーが違う。** 2.38 以降では、同じユーザーで動かす必要があります。「管理者として実行」で片方だけ起動していないかも見ます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/browser-automation/failed-to-assume-control-of-edge-chrome-firefox-error)・補足〕
 5. **キャッシュや Cookie が悪さをしている。** ブラウザーの設定から消し、起動し直します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/browser-automation/failed-to-assume-control-of-edge-chrome-firefox-error)〕
 6. **閉じたはずのブラウザーが裏で動いている。** ブラウザーの設定で、閉じたあとも裏で動き続ける機能をオフにすると避けられた、という報告が投稿で紹介されています。ほかの拡張機能に影響することがあるので、まず試しに変えてみます。〔[投稿](https://qiita.com/maekawawawa/items/4eaaec0d542fdd383c60)〕
+7. **コマンド プロンプトが使えない。** PAD の Web の操作には、コマンド プロンプト（`cmd.exe`）が必要です。環境変数 `ComSpec` があり、値が `C:\WINDOWS\system32\cmd.exe` になっているかを見ます。会社の設定で禁止されているなら、管理者に相談します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/browser-automation/failed-to-assume-control-of-edge-chrome-firefox-error)・アプリの案内〕
 
 ## 直らないとき
 

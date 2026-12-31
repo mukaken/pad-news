@@ -35,10 +35,12 @@ Power Automate のサイトで、その実行の詳細を開きます。待ち�
 
 1. **パソコンの電源が切れている、つながっていない。** コンピューターの一覧で、状態を見ます。スリープの設定も切っておきます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshoot-desktop-flow-run-queue-errors)・補足〕
 2. **人のいる実行なのに、誰もサインインしていない。** 接続と同じユーザーでサインインし、ロックを外しておきます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshoot-desktop-flow-run-queue-errors)〕
+   - サインインしていても失敗するなら、管理者に、Windows の Remote Desktop Users グループに `NT SERVICE\UIFlowService` が入っているかを見てもらいます。入っていなければ追加し、パソコンを再起動します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshoot-desktop-flow-run-queue-errors)〕
 3. **無人実行なのに、同じユーザーがサインインしている。** サインアウトします。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshoot-desktop-flow-run-queue-errors)〕
 4. **前のフローが終わらない。** メッセージ ボックスで止まっている、終わらないループになっている、などです。止まっている実行を取り消します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshoot-desktop-flow-run-queue-errors)・補足〕
 5. **頼みすぎている。** 同じ時刻に集まっているなら、時間をずらすか、パソコンを増やします。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshoot-desktop-flow-run-queue-errors)〕
 6. **グループにパソコンが入っていない。** コンピューター グループの中身を見ます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshoot-desktop-flow-run-queue-errors)〕
+7. **会社のネットワークで止められている。** プロキシやファイアウォールのせいで、パソコンに届かないことがあります。管理者に確かめてもらいます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/troubleshoot-desktop-flow-run-queue-errors)〕
 
 ## 関連するエラー
 
