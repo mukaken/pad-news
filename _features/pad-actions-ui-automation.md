@@ -131,6 +131,8 @@ sources:
 
 ## 公式リファレンスにまだ載っていないアクション
 
+{% include plan-line.html plan="unclear" text="公式の一覧にまだ載っていないため、料金の条件を確かめられていません。" %}
+
 - **UI コントロールを取得**（Get UI control）：実行時の値で対象が変わる UI 要素を変数に入れます。1つのアクションで、値に応じて別の部品を操作できます。2606 で追加されました。
   {% include shot.html file="features/ui-automation-data-extraction/08-get-ui-control.webp" alt="「UI コントロールを取得」の設定画面" w="620" h="295" %}
 - **仮想デスクトップが使用可能な場合**（If virtual desktop available）：リモートデスクトップが使える状態かどうかで処理を分けます。どのデスクトップかは、その中の UI 要素で指定します。2502 で追加されました。

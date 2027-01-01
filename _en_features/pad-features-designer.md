@@ -73,6 +73,8 @@ Switch between them with the icons on the right edge or in the "View" menu.
 
 ## Assets library
 
+{% include plan-line.html plan="mixed" text="Standard connectors also work with a free work or school account. Custom actions, UI elements collections, and premium connectors are paid." %}
+
 Open it from the upper right of the designer. This is where you add components that aren't included by default to a flow.
 
 {% include shot.html file="features/screens/designer-toolbar.webp" alt="The buttons at the top of the designer: recorder, assets library, and search inside the flow" w="574" h="73" max="574" %}
@@ -90,6 +92,8 @@ You can use a dedicated designer to create the form that the "Display custom for
 - **Buttons**: Submit, open URL
 
 ## See who else has the flow open
+
+{% include plan-line.html plan="paid" text="Sharing flows needs a paid plan." %}
 
 Starting with 2605, icons on the screen show other people who have the same flow open. Changes aren't merged automatically. The version from the last person to save overwrites the others.
 

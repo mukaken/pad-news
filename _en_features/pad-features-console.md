@@ -90,6 +90,8 @@ Open them from "Settings" at the upper right. They're divided into three tabs: g
 
 ## Sharing
 
+{% include plan-line.html plan="paid" %}
+
 You need an organization premium account to share flows.
 
 - **User**: Can run the flow locally and use it in a cloud flow. They can't edit, delete, or share the original flow, but they can use "Save as" to make a copy and work on that copy.
@@ -98,6 +100,8 @@ You need an organization premium account to share flows.
 Starting with 2611, you can grant, change, and revoke access to a flow inside the console. There's also a role called "Desktop Flows Machine User" that only allows running flows, so you can separate the people who build flows from the people who use them. However, users who also have another role, such as Environment Maker, might still be able to build flows.
 
 ## Version control
+
+{% include plan-line.html plan="unclear" text="The official page doesn't state whether it needs a paid plan." %}
 
 You can keep drafts and published versions separately. The published version is the one that runs from the console or the cloud, so select "Publish" in the designer to put your changes into effect. You can view an earlier version, restore it, or compare two versions side by side.
 

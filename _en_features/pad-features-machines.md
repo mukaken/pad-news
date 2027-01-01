@@ -38,7 +38,7 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/allowlist-tenant-for-connect-with-sign-in-and-registration"
 ---
 
-This article covers what you set up to run flows from the cloud. These features are for full-scale use in a company, and many of them are paid.
+This article covers what you set up to run flows from the cloud. These features are for full-scale use in a company, and they need a paid plan.
 
 ## Machines
 

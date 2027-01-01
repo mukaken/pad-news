@@ -34,6 +34,8 @@ sources:
 
 ## カスタムアクション
 
+{% include plan-line.html plan="paid" %}
+
 標準にないアクションを C# で作り、組織の中で配れます。社内システムの操作や、何度も使う処理を1つのアクションにまとめるときに向いています。
 
 ### 作る
@@ -58,11 +60,15 @@ Power Automate ポータルの「データ」→「カスタム アクション�
 
 ## コネクタを足す
 
+{% include plan-line.html plan="mixed" text="標準のコネクタは、無料の職場または学校アカウントでも使えます。プレミアムのコネクタと、フローの共有は有料です。" %}
+
 資産ライブラリの「コネクタ」から、クラウドのサービスのアクションを足せます。一覧から選んで「追加」を押します。コネクタを使うフローを共有しても、接続までは共有されません。実行だけのユーザーは、その人自身の接続で、コンソールから動かします。クラウドフローからは動かせません。共同所有者には、自分の接続をフローに埋め込んで使ってもらうこともできます。くわしくは[クラウドコネクタの記事]({{ '/features/pad-actions-cloud-custom/' | relative_url }})へ。
 
 {% include shot.html file="features/screens/assets-connectors.webp" alt="資産ライブラリの「コネクタ」のタブ。左にコネクタの一覧と「追加」のボタン、右に説明" w="783" h="500" max="783" %}
 
 ## Dynamics 365 向けのひな形
+
+{% include plan-line.html plan="unclear" text="公式ページには、試用版のライセンスで試す案内だけがあります。Dynamics 365 の契約は別に必要です。" %}
 
 Microsoft が、Dynamics 365 の仕事を自動化するソリューションを用意しています。
 
@@ -71,5 +77,7 @@ Microsoft が、Dynamics 365 の仕事を自動化するソリューションを
 - **Customer Service**：問い合わせてきた顧客の本人確認
 
 ## Softomotive 製品からの移行
+
+{% include plan-line.html plan="unclear" text="料金の条件を確かめられていません。" %}
 
 以前の WinAutomation や ProcessRobot のフローを、デスクトップフローに変える道具です。2023年11月に非推奨になりました。プレビューのままで、古い保存形式（v1 スキーマ）の環境でないと正しく動きません。

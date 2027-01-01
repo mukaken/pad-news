@@ -32,7 +32,7 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/delete-desktop-flow-run-history"
 ---
 
-どちらも Power Automate ポータルで使う機能です。作業キューには、プレミアムのライセンスと、環境作成者（Environment Maker）などのロールが必要です。
+どちらも Power Automate ポータルで使う機能です。どちらにもプレミアムのライセンスが必要です。作業キューには、環境作成者（Environment Maker）などのロールも必要です。
 
 ## 作業キュー
 

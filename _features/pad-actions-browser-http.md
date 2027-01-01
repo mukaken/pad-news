@@ -110,6 +110,8 @@ sources:
 
 ## 公式リファレンスにまだ載っていないアクション
 
+{% include plan-line.html plan="unclear" text="公式の一覧にまだ載っていないため、料金の条件を確かめられていません。" %}
+
 - **Web コントロールを取得**（Get web control）：実行時の値で対象が変わる Web 要素を変数に入れます。2606 で追加されました。
   {% include shot.html file="features/browser-automation-web-data-extraction/05-get-web-control.webp" alt="「Web コントロールを取得」の設定画面" w="620" h="295" %}
 

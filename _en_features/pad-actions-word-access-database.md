@@ -73,6 +73,8 @@ If you specify a connection string, you can also run SQL against Excel and Acces
 
 ## PowerPoint (a group not yet in the official reference)
 
+{% include plan-line.html plan="unclear" text="Not in the official list yet, so we couldn't confirm the terms." %}
+
 This group was added in 2607. The list of actions on Learn doesn't have a page for it yet, so we describe the actions by what they can do. The app includes 10 PowerPoint actions.
 
 - **Launch PowerPoint**: Starts PowerPoint and opens a new file or an existing one.

@@ -34,6 +34,8 @@ sources:
 
 ## Run flows on your own PC
 
+{% include plan-line.html plan="free" %}
+
 - **Console**: Run a flow with the run button in its row. You can run only one flow directly on your own PC at a time.
 - **Designer**: Select "Run" at the top. Use it to try a flow while you build it. The arrow next to it also lets you [run with AI-assisted repair]({{ '/en/features/pad-features-copilot/' | relative_url }}).
 - **Keyboard shortcuts**: Assign keys in the flow's properties, and you can run it from anywhere. There are also keys to pause, resume, and stop.
@@ -65,9 +67,13 @@ You can use it on the Pro or Enterprise edition of Windows 10 and 11, or on Wind
 
 ## Run flows with scheduled triggers (preview)
 
+{% include plan-line.html plan="paid" text="You need the license that matches the run mode, attended or unattended." %}
+
 You can run a desktop flow repeatedly at set times without creating a cloud flow. You create the trigger in the automation center in the Power Automate portal. You need a published flow and a registered machine or machine group. The feature is rolling out region by region, so you might not see it yet. For details, see the [article on the October and November update]({{ '/en/2026/11/10/power-platform-october-november-2026-update/' | relative_url }}).
 
 ## Run flows from a cloud flow
+
+{% include plan-line.html plan="paid" %}
 
 Add the "Run a flow built with Power Automate for desktop" action to a cloud flow, and you can run a desktop flow on a schedule, when an email arrives, and so on. You can pass input variables and receive output variables. You need a premium license. The license must be held by the person who created the desktop flow connection.
 
@@ -88,6 +94,8 @@ There are also "video logs", which keep a video of what happened just before an 
 - The input you pass can be up to 2 MB.
 
 ## Run many flows
+
+{% include plan-line.html plan="paid" %}
 
 - **Run in sequence**: Flows that overlap on the same PC wait in order of priority and time. They can wait up to 12 hours (up to 1 hour for connections that use "Connect with sign-in").
 - **Run at the same time**: On Windows Server, you can run flows at the same time under different users. To run three or more at the same time, you need Remote Desktop Services (RDS).

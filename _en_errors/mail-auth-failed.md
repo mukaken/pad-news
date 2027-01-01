@@ -29,7 +29,7 @@ Short names from Microsoft's action reference. The message in the app can be lon
 
 ## Possible causes and fixes
 
-1. **It's a Microsoft 365 mailbox.** Exchange Online no longer accepts basic authentication (just a user name and password) for IMAP. Switch to the Outlook actions or the Office 365 Outlook connector. The connector requires a trial or premium license. (in-app help, our note)
+1. **It's a Microsoft 365 mailbox.** Exchange Online no longer accepts basic authentication (just a user name and password) for IMAP. Switch to the Outlook actions or the Office 365 Outlook connector. It's a standard connector, so it also works with a free work or school account (version 2.64 or later). ([Microsoft](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/cloudconnectors), our note)
 2. **You use two-step verification.** Gmail and some other services need an app password instead of your regular password. Your company's admin may also have turned app passwords off. (our note)
 3. **IMAP is turned off.** Turn on IMAP in your mail settings. (our note)
 4. **The server name or port is wrong.** Most services use port `993` with "Enable SSL" turned on. (our note)

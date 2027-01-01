@@ -1,0 +1,1 @@
+<span class="plan plan-{{ include.plan }}">{% if page.lang == 'en' %}{% case include.plan %}{% when 'free' %}Free{% when 'mixed' %}Partly paid{% when 'paid' %}Paid{% else %}Not stated{% endcase %}{% else %}{% case include.plan %}{% when 'free' %}無料{% when 'mixed' %}一部有料{% when 'paid' %}有料{% else %}記載なし{% endcase %}{% endif %}</span>

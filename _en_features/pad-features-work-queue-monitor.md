@@ -32,7 +32,7 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/delete-desktop-flow-run-history"
 ---
 
-You use both of these features in the Power Automate portal. Work queues require a premium license and a role such as Environment Maker.
+You use both of these features in the Power Automate portal. Both require a premium license. Work queues also require a role such as Environment Maker.
 
 ## Work queues
 

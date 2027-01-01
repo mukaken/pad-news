@@ -42,6 +42,8 @@ sources:
 
 ## AI Builder（プレビュー）
 
+{% include plan-line.html plan="paid" %}
+
 組織のプレミアムアカウントと、管理者による Copilot の有効化が必要です。使った分だけクレジットを消費します。AI Builder クレジットは、追加パックの提供が2026年11月1日で終わり、それより後のプレミアムのライセンスにも付かなくなりました。契約中の分は契約が終わるまで使えます。手持ちがなければ Copilot クレジットが必要で、どちらもないと動きません。どのアクションもプレビューで、本番の業務での利用は想定されていません。機能が制限されることもあります。
 
 - **GPT でテキストを作成する (プレビュー)**（Create text with GPT (preview)）：指示を書いて文章を作らせます。後ろに、結果を人が確認するメッセージか入力ダイアログを置かないとエラーになります。利用には申し込みが必要です。
@@ -61,10 +63,14 @@ sources:
 
 ## ローカル LLM（公式リファレンスにまだ載っていないアクション）
 
+{% include plan-line.html plan="unclear" text="公式の一覧にまだ載っていないため、料金の条件を確かめられていません。" %}
+
 - **Invoke Local LLM**：OpenAI のチャット補完 API と互換性のあるサーバーに、指示とファイルを送ります。Ollama で動かしているモデルなどが対象です。社外のサーバーを接続先にすると、指示とファイルも社外に出るので、接続先を確かめてください。2606 で追加されました。
   {% include shot.html file="features/llm/01-invoke-llm.webp" alt="「Invoke LLM」の設定画面" w="582" h="659" %}
 
 ## Microsoft コグニティブ（Microsoft Cognitive）
+
+{% include plan-line.html plan="free" text="Azure のキーは別に必要です。" %}
 
 Azure のサブスクリプションキーが必要です。公式の注意書きでは、「言語を検出します」「キー語句」「センチメント」の3つが使う Text Analytics v2 は、2024年2月29日で提供を終え、このアクションも動かなくなるとされています。画像の4つが使う Computer Vision も、1.0 から 3.1 までの版は2026年9月13日で終わりました。PAD がどの版を使っているかは公式に書かれていないので、動くかを試してから使ってください。
 
@@ -83,6 +89,8 @@ Azure のサブスクリプションキーが必要です。公式の注意書�
 - **センチメント**（Sentiment）：文章の感情を点数で返します。
 
 ## Google コグニティブ（Google Cognitive）
+
+{% include plan-line.html plan="free" text="Google Cloud のキーは別に必要です。" %}
 
 Google Cloud の API キーが必要です。結果は JSON で返ります。
 

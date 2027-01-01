@@ -8,6 +8,7 @@ permalink: /en/features/
   <h1>PAD feature guide</h1>
   <p>Articles that cover the features and actions of Power Automate for desktop in English, following the official lists. There are {{ site.en_features.size }} articles in total.</p>
 </section>
+{% include plan-legend.html %}
 
 {% assign docs = site.en_features | sort: "date" %}
 {% assign groups = "index:Summary,functions:Features,howto:Links to official how-to articles,actions:Actions" | split: "," %}

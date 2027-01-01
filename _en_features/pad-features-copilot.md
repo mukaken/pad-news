@@ -32,6 +32,8 @@ The accounts and regions you need for the AI features differ from feature to fea
 
 ## Copilot in PAD
 
+{% include plan-line.html plan="unclear" text="It works with a work or school account. The official page doesn't state whether it needs a paid plan." %}
+
 Open it from "Copilot" at the upper right of the console, or from the Copilot icon on the right edge of the designer.
 
 {% include shot.html file="features/screens/copilot-console.webp" alt="Copilot in the console, with examples for creating a flow and asking a question, and the text box" w="299" h="700" max="299" %}
@@ -59,6 +61,8 @@ The screenshots come from version 2612 in the Japanese version of the app. Selec
 
 ## Self-healing (preview)
 
+{% include plan-line.html plan="paid" text="There's no extra cost if you have an organization premium account." %}
+
 When a UI element or window can't be found during a run, AI looks for a replacement element so that the run can continue.
 
 - It requires 2.66 or later, an organization premium account, and activation by an admin. For environments outside the United States, such as Japan, an admin must also allow data to move across regions.
@@ -69,11 +73,15 @@ When a UI element or window can't be found during a run, AI looks for a replacem
 
 ## AI-assisted UI automation repair (preview)
 
+{% include plan-line.html plan="paid" text="There's no extra cost if you have an organization premium account." %}
+
 When an element can't be found while you're debugging a flow you're building, AI uses the element you recapture to propose a selector that is less likely to break. You can test it and then decide whether to use it. To start, select the arrow next to "Run" in the designer, and then "Run with AI-assisted UI Automation Repair". The changes aren't permanent until you save the flow. It requires 2.70 or later, an organization premium account, and setup by an admin.
 
 {% include shot.html file="features/screens/run-menu.webp" alt="The menu next to Run, with Run and the AI-assisted UI automation repair (preview)" w="420" h="115" max="420" %}
 
 ## Run activity analysis (preview)
+
+{% include plan-line.html plan="unclear" text="The official page doesn't state whether it needs a paid plan. The run monitoring it's based on is a paid feature." %}
 
 On the "Desktop flow activity" page in the portal, ask Copilot something like "Which flows failed yesterday?" and it answers with tables and charts about runs, errors, and machines. It can return wrong or incomplete answers, so check the results. You need an environment in the United States.
 

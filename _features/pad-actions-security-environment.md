@@ -32,6 +32,8 @@ sources:
 
 ## 暗号化（Cryptography）
 
+{% include plan-line.html plan="free" %}
+
 暗号化は AES、ハッシュは SHA256、SHA384、SHA512 に対応しています。元に戻すときは、暗号化したときと同じキー、文字コード、キーの長さなどが必要です。ソルトや初期化ベクトルを使ったときは、出力された値も元に戻すのに使うので、保存しておきます。キーを設定画面に直接入力したときは、その PC でしか使えません。別の PC でフローを開いたら、入れ直してください。
 
 - **AES でテキストを暗号化**（Encrypt text with AES）：文字を暗号化します。
@@ -69,6 +71,8 @@ sources:
 
 ## PGP 暗号化（PGP Cryptography）
 
+{% include plan-line.html plan="free" %}
+
 2607 で加わったグループです。
 
 - **Encrypt file with PGP**：相手の公開キーでファイルを暗号化します。暗号の方式は AES-256 が既定です。
@@ -78,6 +82,8 @@ sources:
 
 ## 資格情報
 
+{% include plan-line.html plan="paid" text="「認証情報の取得」は有料です。「CyberArk からパスワードを取得」には CyberArk の契約が必要で、PAD の側の条件は公式ページに書かれていません。" %}
+
 - **認証情報の取得**（Get credential）：Power Automate ポータルで作った資格情報から、ユーザー名とパスワードを取り出します。フローを実行するユーザーごとに使う資格情報を切り替える「ユーザーマッピング」も選べます（2.71 以降）。中身は CyberArk か Azure Key Vault に置きます。実行のときにだけ取り出され、ログには残りません。選べるのは、デスクトップフローで使う資格情報として作ったものだけです。フローを動かす PC は、コンソールやデザイナーから動かすときも、マシンとして登録しておく必要があります。
   {% include shot.html file="features/power-automate-secret-variables/01-get-credential.webp" alt="「認証情報の取得」の設定画面" w="582" h="393" %}
 
@@ -85,6 +91,8 @@ sources:
   {% include shot.html file="features/cyberark/01-get-password-from-cyberark.webp" alt="「CyberArk からパスワードを取得」の設定画面" w="582" h="700" %}
 
 ## Power Automate 環境（Power Automate environment）
+
+{% include plan-line.html plan="unclear" text="公式ページに、料金の条件が書かれていません。" %}
 
 新しいグループなので、使えるバージョンに注意してください。1つ読み取るアクションは 2602、環境とフローの情報を取るアクションは 2609、まとめて読み取るアクションは 2610 で加わりました。
 

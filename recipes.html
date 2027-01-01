@@ -8,6 +8,7 @@ permalink: /recipes/
   <h1>PADの逆引きレシピ</h1>
   <p>やりたいことから、Power Automate for desktop の作り方を探せます。使うアクションを順番に並べ、変える設定とつまずきやすいところを添えました。全部で{{ site.recipes.size }}本です。</p>
 </section>
+{% include plan-legend.html %}
 
 {% assign docs = site.recipes | sort: "date" %}
 {% assign groups = "excel:Excel,file:ファイルとフォルダー,text:文字と日付,web:Web,mail:メール,doc:PDF と Word,app:アプリと画面,flow:フローの流れとエラー" | split: "," %}
@@ -18,6 +19,6 @@ permalink: /recipes/
 {% for g in groups %}{% assign p = g | split: ":" %}{% assign items = docs | where: "group", p[0] %}
 <h2 class="group-title" id="{{ p[0] }}">{{ p[1] }} <small>{{ items | size }}本</small></h2>
 <ul class="recipe-list">
-{% for post in items %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.summary }}</p></li>
+{% for post in items %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% include plan-row.html post=post %}<p>{{ post.summary }}</p></li>
 {% endfor %}</ul>
 {% endfor %}

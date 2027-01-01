@@ -42,6 +42,8 @@ The screenshots show each action's settings dialog just after you open the actio
 
 ## AI Builder (preview)
 
+{% include plan-line.html plan="paid" %}
+
 You need an organization premium account, and an administrator has to enable Copilot. The actions consume credits according to how much you use them. On November 1, 2026, AI Builder credit add-ons reached end of life, and new premium licenses no longer include AI Builder credits. Credits you already have can be used until your contract ends. If you have none, you need Copilot credits. Without either, the actions don't work. All of these actions are in preview and aren't meant for production use. Their functionality might be restricted.
 
 - **Create text with GPT (preview)**: Generates text from the instructions you write. You get an error unless you place a message or an input dialog after it so that a person can review the result. You have to apply before you can use this action.
@@ -61,10 +63,14 @@ You need an organization premium account, and an administrator has to enable Cop
 
 ## Local LLM (an action not yet in the official reference)
 
+{% include plan-line.html plan="unclear" text="Not in the official list yet, so we couldn't confirm the terms." %}
+
 - **Invoke Local LLM**: Sends instructions and files to a server that's compatible with the OpenAI chat completions API. Models you run with Ollama are one example of what you can use. If you connect to a server outside your company, the instructions and files leave the company too, so check the endpoint. Added in 2606.
   {% include shot.html file="features/llm/01-invoke-llm.webp" alt="Settings dialog of the Invoke Local LLM action, in Japanese" w="582" h="659" %}
 
 ## Microsoft Cognitive
+
+{% include plan-line.html plan="free" text="You need an Azure key separately." %}
 
 You need an Azure subscription key. According to the official notice, Text Analytics v2, which the three actions "Detect language", "Key phrases", and "Sentiment" use, was discontinued on February 29, 2024, and these actions stop working too. Versions 1.0 to 3.1 of Computer Vision, which the four image actions use, were also retired on September 13, 2026. The official documentation doesn't say which version PAD uses, so test whether the actions work before you rely on them.
 
@@ -83,6 +89,8 @@ You need an Azure subscription key. According to the official notice, Text Analy
 - **Sentiment**: Returns the sentiment of text as a score.
 
 ## Google Cognitive
+
+{% include plan-line.html plan="free" text="You need a Google Cloud key separately." %}
 
 You need a Google Cloud API key. Results are returned as JSON.
 

@@ -83,6 +83,8 @@ Outside the registry, you can use AppLocker to restrict whether PAD can start at
 
 ## Data loss prevention (DLP)
 
+{% include plan-line.html plan="unclear" text="An official page lists it as a feature of managed environments, which need a paid plan. It doesn't say whether it works in a free environment." %}
+
 As a company policy, you set which actions people may use.
 
 - If you classify action groups as "Business" and "Non-business", a single flow can no longer mix the two.
@@ -104,6 +106,8 @@ A flow that violates a policy is suspended and doesn't run until you fix it, for
 This is the current standard format for storing desktop flows in Dataverse. It has been the default since October 1, 2024, and the older v1 is deprecated. It requires version 2.29 or later. It saves capacity, and features such as tags, version control, and UI elements collections need it. You can't move a flow back to v1 if it uses features that only v2 has. A flow definition can have up to 16 million characters, and you can't save a flow that exceeds this. Don't put large data directly in places such as a variable's default value. Pass it as an input variable, or split the flow into child flows.
 
 ## From development to production (ALM)
+
+{% include plan-line.html plan="paid" text="Using multiple environments is a paid feature." %}
 
 You package flows in a solution and move them through the development, test, and production environments.
 

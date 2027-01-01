@@ -91,6 +91,18 @@ Power Automate for desktop（PAD）は、Windows の操作を自動化するア�
 
 金額は変わることがあるので、Microsoft の料金ページで確かめてください。
 
+## 記事に付けた印の見方
+{: #plan-marks}
+
+機能の記事とレシピには、PAD を使うのに有料の契約が要るかどうかの印を付けています。
+
+- {% include plan-chip.html plan="free" %}：PAD の追加料金はかかりません。個人の Microsoft アカウントか、無料の職場または学校アカウントで、作って自分の PC で動かせます。どちらか一方だけで使えるときは、そう書いています。
+- {% include plan-chip.html plan="mixed" %}：無料で使える部分と、有料の部分があります。どこが有料かは、記事の最初と見出しの下に書いています。
+- {% include plan-chip.html plan="paid" %}：Power Automate Premium などの有料の契約か、試用版が必要です。
+- {% include plan-chip.html plan="unclear" %}：公式ページを調べても、料金の条件が書かれていなかった部分です。見出しの下にだけ付けています。
+
+「別に必要」は、PAD のほかに用意するものです。印が「無料」でも、Excel や Outlook などは含まれません。印は、{{ site.data.plans.checked | date: "%Y年%-m月%-d日" }}に Microsoft の公式ページで確かめました。条件は変わることがあるので、仕事で使う前に、各記事の出典も確かめてください。
+
 ## 動作環境
 
 - **OS**：Windows 10 と 11（Home、Pro、Enterprise）、Windows Server 2016、2019、2022、2025。ARM のプロセッサーには対応していません。

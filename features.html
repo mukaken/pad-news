@@ -8,6 +8,7 @@ permalink: /features/
   <h1>PADの機能一覧</h1>
   <p>Power Automate for desktop の機能とアクションを、公式の一覧に沿って日本語でまとめました。全部で{{ site.features.size }}本です。</p>
 </section>
+{% include plan-legend.html %}
 
 {% assign docs = site.features | sort: "date" %}
 {% assign groups = "index:まとめ,functions:機能,howto:公式ハウツー記事のリンク集,actions:アクション" | split: "," %}

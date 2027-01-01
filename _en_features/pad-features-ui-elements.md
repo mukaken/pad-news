@@ -84,9 +84,13 @@ You can organize images in folders, and there's also a timer that waits a little
 
 ## UI elements collections
 
+{% include plan-line.html plan="paid" %}
+
 This feature groups the UI elements you captured and shares them with other flows and people. When an app's screen changes, an owner or co-owner fixes the collection once and publishes the update. The change then applies to every flow in the same environment that uses it, starting with the next run. You need a premium license, version 2.43 or later, and an environment that uses the new storage format (v2 schema).
 
 ## AI-powered repair
+
+{% include plan-line.html plan="paid" %}
 
 There's also a feature where AI helps when the screen has changed and an element can't be found. It's covered in the [article on Copilot and AI]({{ '/en/features/pad-features-copilot/' | relative_url }}).
 

@@ -107,6 +107,8 @@ The screenshots show each action's settings dialog just after you open the actio
 
 ## Actions not yet in the official reference
 
+{% include plan-line.html plan="unclear" text="Not in the official list yet, so we couldn't confirm the terms." %}
+
 The release notes announced these actions as new, but they don't appear in the list of actions on Learn.
 
 - **Filter list**: Extracts only the items that meet the conditions from a list. Added in 2605.

@@ -34,6 +34,8 @@ sources:
 
 ## Custom actions
 
+{% include plan-line.html plan="paid" %}
+
 You can use C# to create actions that aren't included by default, and distribute them within your organization. They're a good fit for automating internal systems or for combining steps you use often into a single action.
 
 ### Create
@@ -58,11 +60,15 @@ The screenshots come from version 2612 in the Japanese version of the app. Selec
 
 ## Add connectors
 
+{% include plan-line.html plan="mixed" text="Standard connectors also work with a free work or school account. Premium connectors and sharing flows are paid." %}
+
 From "Connectors" in the assets library, you can add actions for cloud services. Choose one from the list and select "Add". When you share a flow that uses connectors, the connections themselves aren't shared. Run-only users run the flow from the console with their own connections. They can't run it from a cloud flow. You can also embed your connection in the flow so that co-owners can use it. For details, see [the cloud connectors article]({{ '/en/features/pad-actions-cloud-custom/' | relative_url }}).
 
 {% include shot.html file="features/screens/assets-connectors.webp" alt="The connectors tab of the assets library, with the list and the Add button on the left and a description on the right" w="783" h="500" max="783" %}
 
 ## Templates for Dynamics 365
+
+{% include plan-line.html plan="unclear" text="The official page only tells you to try it with a trial license. You need Dynamics 365 separately." %}
 
 Microsoft provides solutions that automate work in Dynamics 365.
 
@@ -71,5 +77,7 @@ Microsoft provides solutions that automate work in Dynamics 365.
 - **Customer Service**: Verify the identity of customers who contact you
 
 ## Migrate from Softomotive products
+
+{% include plan-line.html plan="unclear" text="We couldn't confirm the terms." %}
 
 This tool converts flows from the earlier WinAutomation and ProcessRobot products to desktop flows. It was deprecated in November 2023. It's still in preview, and it only works properly in an environment that uses the old storage format (v1 schema).

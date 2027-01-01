@@ -91,6 +91,18 @@ These are the premium RPA features in the official list.
 
 Prices can change, so check Microsoft's pricing page.
 
+## How to read the marks on articles
+{: #plan-marks}
+
+Feature articles and recipes have a mark that shows whether you need a paid plan to use PAD for that purpose.
+
+- {% include plan-chip.html plan="free" %}: No extra cost for PAD. You can build flows and run them on your own PC with a personal Microsoft account or a free work or school account. If only one of them works, the article says so.
+- {% include plan-chip.html plan="mixed" %}: Some parts are free and some are paid. The start of the article and the lines under the headings say which.
+- {% include plan-chip.html plan="paid" %}: You need a paid plan, such as Power Automate Premium, or a trial.
+- {% include plan-chip.html plan="unclear" %}: We checked the official pages, but they don't state the terms. This mark appears only under headings.
+
+"Also needs" lists what you need besides PAD. Even when the mark says "Free", products such as Excel and Outlook aren't included. We checked the marks against Microsoft's official pages on {{ site.data.plans.checked | date: "%B %-d, %Y" }}. Terms can change, so check the sources in each article before you use a feature at work.
+
 ## System requirements
 
 - **OS**: Windows 10 and 11 (Home, Pro, Enterprise), and Windows Server 2016, 2019, 2022, and 2025. ARM processors aren't supported.

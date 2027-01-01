@@ -75,6 +75,8 @@ To use Step over and Step out, turn on "Stepping Mode" in the designer's "Debug"
 
 ## Test cases
 
+{% include plan-line.html plan="paid" %}
+
 This feature runs a flow or subflow and automatically checks that the result is what you expect. After you change a flow, you can check that it still works as before. It requires 2.54 or later and a Power Automate Premium license.
 
 1. In "Tests" in the console, create a new test case.
@@ -85,6 +87,8 @@ This feature runs a flow or subflow and automatically checks that the result is 
 For the actions to use, see [the list of testing actions]({{ '/en/features/pad-actions-workqueue-log-test/' | relative_url }}).
 
 ## Flow checker (static analysis)
+
+{% include plan-line.html plan="paid" text="It needs a managed environment or a pay-as-you-go environment, and both are paid." %}
 
 The flow checker finds potential problems in how a flow is built, without running it, and shows warnings. Select the "Flow checker" button on the right side of the designer to see the problems it found and how to fix them. According to the official documentation, it's available only in Managed Environments. The 2606 release notes say that it's now also available in pay-as-you-go environments if premium features are enabled and you have the required permissions. The official page lists the following rules.
 

@@ -86,6 +86,8 @@ These actions exchange data with the web and with APIs without using a browser. 
 
 ## An action not yet in the official reference
 
+{% include plan-line.html plan="unclear" text="Not in the official list yet, so we couldn't confirm the terms." %}
+
 - **Get web control**: Stores in a variable a web element whose target changes based on runtime values. Added in 2606.
   {% include shot.html file="features/browser-automation-web-data-extraction/05-get-web-control.webp" alt="Settings dialog of the Get web control action, in Japanese" w="620" h="295" %}
 

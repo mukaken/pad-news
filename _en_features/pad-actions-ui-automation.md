@@ -111,6 +111,8 @@ In "Click UI element in window", "Press button in window", and "Populate text fi
 
 ## Actions not yet in the official reference
 
+{% include plan-line.html plan="unclear" text="Not in the official list yet, so we couldn't confirm the terms." %}
+
 - **Get UI control**: Stores in a variable a UI element whose target changes based on values at run time. A single action can then work with different elements depending on the value. Added in 2606.
   {% include shot.html file="features/ui-automation-data-extraction/08-get-ui-control.webp" alt="Settings dialog of the Get UI control action, in Japanese" w="620" h="295" %}
 - **If virtual desktop available**: Branches depending on whether a remote desktop is available. You specify which desktop by choosing a UI element in it. Added in 2502.
