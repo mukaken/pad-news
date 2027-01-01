@@ -60,7 +60,7 @@ The screenshots come from version 2612 in the Japanese version of the app. Selec
 
 ## Add connectors
 
-{% include plan-line.html plan="mixed" text="Standard connectors also work with a free work or school account. Premium connectors and sharing flows are paid." %}
+{% include plan-line.html plan="mixed" text="Standard connectors also work with a free work or school account. Premium connectors and sharing flows need Power Automate Premium." %}
 
 From "Connectors" in the assets library, you can add actions for cloud services. Choose one from the list and select "Add". When you share a flow that uses connectors, the connections themselves aren't shared. Run-only users run the flow from the console with their own connections. They can't run it from a cloud flow. You can also embed your connection in the flow so that co-owners can use it. For details, see [the cloud connectors article]({{ '/en/features/pad-actions-cloud-custom/' | relative_url }}).
 

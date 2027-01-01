@@ -64,7 +64,7 @@ This group was added in 2607.
 
 ## Credentials
 
-{% include plan-line.html plan="paid" text="&quot;Get credential&quot; is paid. &quot;Get password from CyberArk&quot; needs a CyberArk contract, and the official page doesn't state the terms on the PAD side." %}
+{% include plan-line.html plan="paid" text="This is for &quot;Get credential&quot;. &quot;Get password from CyberArk&quot; needs a CyberArk contract, and the official page doesn't state the terms on the PAD side." %}
 
 - **Get credential**: Retrieves the user name and password from a credential created in the Power Automate portal. You can also select a user mapping, which switches the credential depending on the user who runs the flow (2.71 and later). The actual values are stored in CyberArk or Azure Key Vault. They're retrieved only at run time and aren't kept in the logs. You can select only credentials that were created for use in desktop flows. The PC that runs the flow must be registered as a machine, even when you run the flow from the console or the designer.
   {% include shot.html file="features/power-automate-secret-variables/01-get-credential.webp" alt="Settings dialog of the Get credential action, in Japanese" w="582" h="393" %}
@@ -74,7 +74,7 @@ This group was added in 2607.
 
 ## Power Automate environment
 
-{% include plan-line.html plan="unclear" text="The official page doesn't state whether it needs a paid plan." %}
+{% include plan-line.html plan="unclear" text="The official page doesn't state whether it needs Premium." %}
 
 This is a new group, so check which version you need. The action that reads a single variable was added in 2602, the actions that get environment and flow information in 2609, and the action that reads several variables in 2610.
 

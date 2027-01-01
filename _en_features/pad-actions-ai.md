@@ -42,7 +42,7 @@ The screenshots show each action's settings dialog just after you open the actio
 
 ## AI Builder (preview)
 
-{% include plan-line.html plan="paid" %}
+{% include plan-line.html plan="paid" text="It also uses credits." %}
 
 You need an organization premium account, and an administrator has to enable Copilot. The actions consume credits according to how much you use them. On November 1, 2026, AI Builder credit add-ons reached end of life, and new premium licenses no longer include AI Builder credits. Credits you already have can be used until your contract ends. If you have none, you need Copilot credits. Without either, the actions don't work. All of these actions are in preview and aren't meant for production use. Their functionality might be restricted.
 

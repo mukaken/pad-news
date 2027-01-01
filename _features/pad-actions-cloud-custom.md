@@ -24,7 +24,7 @@ sources:
 
 ## クラウドコネクタ（Cloud connectors）
 
-{% include plan-line.html plan="mixed" text="標準のコネクタは無料、プレミアムのコネクタは有料です。" %}
+{% include plan-line.html plan="mixed" text="標準のコネクタは無料版で使えます。プレミアムのコネクタには Premium が必要です。" %}
 
 クラウドフローと同じコネクタを、デスクトップフローのアクションとして使えます。別にクラウドフローを作る必要はありません。公式のページでは、次の11個が最初から並ぶコネクタとされています。
 

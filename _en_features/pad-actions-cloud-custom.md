@@ -24,7 +24,7 @@ These groups let you use cloud services and Power Apps directly from a desktop f
 
 ## Cloud connectors
 
-{% include plan-line.html plan="mixed" text="Standard connectors are free, and premium connectors are paid." %}
+{% include plan-line.html plan="mixed" text="Standard connectors work with the free version. Premium connectors need Power Automate Premium." %}
 
 The same connectors that cloud flows use are available as actions in desktop flows. You don't need to create a separate cloud flow. The official page lists the following 11 connectors as preloaded.
 
@@ -87,7 +87,7 @@ SharePoint and Office 365 Outlook have many other operations. The full lists are
 
 ## Power Platform
 
-{% include plan-line.html plan="unclear" text="You need access to Power Apps in the same environment. The official page doesn't state whether it needs a paid plan." %}
+{% include plan-line.html plan="unclear" text="You need access to Power Apps in the same environment. The official page doesn't state whether it needs Premium." %}
 
 The screenshot shows the action's settings dialog just after you open the action in version 2612, in the Japanese version of the app. Select an image to enlarge it.
 

@@ -4,7 +4,7 @@ title: "PADの機能一覧　全体像・アカウント別の違い・動作環
 date: 2026-12-24 11:26:00 +0900
 group: functions
 categories: [features]
-summary: "PAD でできることの全体像と、無料と有料で使える機能の違い、必要なライセンス、PC の条件をまとめました。"
+summary: "PAD でできることの全体像と、無料版と Premium で使える機能の違い、必要なライセンス、PC の条件をまとめました。"
 sources:
   - title: "デスクトップフローの紹介（Microsoft Learn・英語）"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction"
@@ -41,7 +41,7 @@ Power Automate for desktop（PAD）は、Windows の操作を自動化するア�
 - **UI 要素と画像**：操作する相手を見分けるための情報です。
 - **変数と式**：データを入れて計算や加工をします。
 - **エラー処理とデバッグ、テスト**：止まらないフローにするための機能です。
-- **クラウドとの連携**：クラウドフローからの実行、スケジュール、監視、共有です。多くは有料です。
+- **クラウドとの連携**：クラウドフローからの実行、スケジュール、監視、共有です。多くは Premium が必要です。
 
 ## アカウントで変わること
 
@@ -94,14 +94,14 @@ Power Automate for desktop（PAD）は、Windows の操作を自動化するア�
 ## 記事に付けた印の見方
 {: #plan-marks}
 
-機能の記事とレシピには、PAD を使うのに有料の契約が要るかどうかの印を付けています。
+機能の記事とレシピには、その機能を使うのに必要な Power Automate のプランの印を付けています。記事そのものは、どれも無料で読めます。
 
-- {% include plan-chip.html plan="free" %}：PAD の追加料金はかかりません。個人の Microsoft アカウントか、無料の職場または学校アカウントで、作って自分の PC で動かせます。どちらか一方だけで使えるときは、そう書いています。
-- {% include plan-chip.html plan="mixed" %}：無料で使える部分と、有料の部分があります。どこが有料かは、記事の最初と見出しの下に書いています。
-- {% include plan-chip.html plan="paid" %}：Power Automate Premium などの有料の契約か、試用版が必要です。
+- {% include plan-chip.html plan="free" %}：無料版の PAD で使えます。個人の Microsoft アカウントか、無料の職場または学校アカウントで、作って自分の PC で動かせます。どちらか一方だけで使えるときは、そう書いています。
+- {% include plan-chip.html plan="mixed" %}：無料版で使える部分と、Premium が必要な部分があります。どこに必要かは、記事の最初と見出しの下に書いています。
+- {% include plan-chip.html plan="paid" %}：Power Automate Premium のプランが必要です。90日間の試用版でも試せます。従量課金制の環境なら、Premium の代わりに使った分の支払いで使える機能もあります。無人実行の Process、ホスト型 RPA の Hosted Process、AI Builder のクレジットのように、別のものが要るときは、記事に書いています。
 - {% include plan-chip.html plan="unclear" %}：公式ページを調べても、料金の条件が書かれていなかった部分です。見出しの下にだけ付けています。
 
-「別に必要」は、PAD のほかに用意するものです。印が「無料」でも、Excel や Outlook などは含まれません。印は、{{ site.data.plans.checked | date: "%Y年%-m月%-d日" }}に Microsoft の公式ページで確かめました。条件は変わることがあるので、仕事で使う前に、各記事の出典も確かめてください。
+「別に必要」は、PAD のほかに用意するものです。印が「無料版でOK」でも、Excel や Outlook などは含まれません。印は、{{ site.data.plans.checked | date: "%Y年%-m月%-d日" }}に Microsoft の公式ページで確かめました。条件は変わることがあるので、仕事で使う前に、各記事の出典も確かめてください。
 
 ## 動作環境
 

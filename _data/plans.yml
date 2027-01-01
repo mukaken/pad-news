@@ -1,68 +1,68 @@
-# 機能の記事とレシピに付ける「無料・一部有料・有料」の印。README の「無料・有料の印を付ける」を見てください。
+# 機能の記事とレシピに付ける「無料版でOK・一部Premiumが必要・Premiumが必要」の印。README の「必要なプランの印を付ける」を見てください。
 # キーは記事のファイル名（.md なし）。日本語と英語の両方の記事に使います。
-# plan: free（無料） / mixed（一部有料） / paid（有料）。needs: PAD のほかに必要なもの。note: 記事の最初の枠に出す文。
+# plan: free（無料版でOK） / mixed（一部Premiumが必要） / paid（Premiumが必要）。needs: PAD のほかに必要なもの。note: 記事の最初の枠に出す文。
 checked: 2027-01-01  # 公式ページで確かめた日。全部を確かめ直したら書き換えます。
 features:
   pad-features-index:
     plan: mixed
-    note: "無料の機能も有料の機能も並べています。それぞれの記事の印で確かめてください。"
-    note_en: "This list covers both free and paid features. Check the mark on each article."
+    note: "無料版で使える機能も、Premium が必要な機能も並べています。それぞれの記事の印で確かめてください。"
+    note_en: "This list covers features in the free version and features that need Premium. Check the mark on each article."
   pad-features-overview:
     plan: mixed
-    note: "無料と有料で使える機能の違いを、アカウント別の表にまとめています。"
-    note_en: "A table in this article shows which features are free and which are paid, by account."
+    note: "無料版と Premium で使える機能の違いを、アカウント別の表にまとめています。"
+    note_en: "A table in this article shows which features work in the free version and which need Premium, by account."
   pad-howto-links:
     plan: mixed
-    note: "無人実行、フローの共有、プレミアムのコネクタ、資格情報など、有料の機能の記事も入っています。"
-    note_en: "Some of the linked articles cover paid features, such as unattended runs, sharing flows, premium connectors, and credentials."
+    note: "無人実行、フローの共有、プレミアムのコネクタ、資格情報など、Premium が必要な機能の記事も入っています。無人実行には Process のライセンスも必要です。"
+    note_en: "Some of the linked articles cover features that need Premium, such as sharing flows, premium connectors, and credentials. Unattended runs also need a Process license."
   pad-features-install:
     plan: free
-    note: "インストール、更新、ブラウザー拡張機能は無料です。クラウドフローから動かすためのマシンランタイムは、有料の契約で使います。"
-    note_en: "Installing, updating, and the browser extensions are free. The machine runtime, which runs flows from the cloud, is for paid plans."
+    note: "インストール、更新、ブラウザー拡張機能は、無料版で使えます。マシンランタイムでクラウドフローから動かすには、Premium が必要です。"
+    note_en: "Installing, updating, and the browser extensions work with the free version. Running flows from the cloud through the machine runtime needs Premium."
   pad-features-console:
     plan: mixed
-    note: "有料なのは、共有、テストケース、複数の環境の使い分け、実行ログの表示です。テンプレート、タグ、タイムアウトは、無料でも職場または学校アカウントなら使えます。"
-    note_en: "Sharing, test cases, multiple environments, and run logs are paid. Templates, tags, and the flow timeout need a work or school account, but not a paid plan."
+    note: "Premium が必要なのは、共有、テストケース、複数の環境の使い分け、実行ログの表示です。テンプレート、タグ、タイムアウトは、無料版でも職場または学校アカウントなら使えます。"
+    note_en: "Sharing, test cases, multiple environments, and run logs need Premium. Templates, tags, and the flow timeout need a work or school account, but not Premium."
   pad-features-designer:
     plan: mixed
-    note: "フローを作る画面は無料です。資産ライブラリの一部と、ほかの人と一緒に使うための機能は有料です。"
-    note_en: "The designer itself is free. Parts of the assets library and the features for working with other people are paid."
+    note: "フローを作る画面は、無料版で使えます。資産ライブラリの一部と、ほかの人と一緒に使うための機能には Premium が必要です。"
+    note_en: "The designer itself works with the free version. Parts of the assets library and the features for working with other people need Premium."
   pad-features-recorder:
     plan: free
   pad-features-ui-elements:
     plan: mixed
-    note: "UI 要素、セレクター、画像は無料です。UI 要素コレクションと AI による修復は有料です。"
-    note_en: "UI elements, selectors, and images are free. UI elements collections and AI-powered repair are paid."
+    note: "UI 要素、セレクター、画像は、無料版で使えます。UI 要素コレクションと AI による修復には Premium が必要です。"
+    note_en: "UI elements, selectors, and images work with the free version. UI elements collections and AI-powered repair need Premium."
   pad-features-variables:
     plan: free
   pad-features-debug-test:
     plan: mixed
-    note: "エラー処理、デバッグ、トラブルシューティング ツールは無料です。テストケースとフロー チェッカーは有料です。"
-    note_en: "Error handling, debugging, and the troubleshooter are free. Test cases and the flow checker are paid."
+    note: "エラー処理、デバッグ、トラブルシューティング ツールは、無料版で使えます。テストケースには Premium が必要です。フロー チェッカーには、Premium で使うマネージド環境か、従量課金制の環境が必要です。"
+    note_en: "Error handling, debugging, and the troubleshooter work with the free version. Test cases need Premium. The flow checker needs a managed environment, which requires Premium, or a pay-as-you-go environment."
   pad-features-copilot:
     plan: mixed
-    note: "自己修復と、AI による UI オートメーションの修復は有料です。PAD の中の Copilot は職場または学校アカウントで使えますが、料金の条件は公式ページに書かれていません。"
-    note_en: "Self-healing and AI-assisted UI automation repair are paid. Copilot in PAD needs a work or school account, but the official page doesn't say whether it needs a paid plan."
+    note: "自己修復と、AI による UI オートメーションの修復には Premium が必要です。PAD の中の Copilot は職場または学校アカウントで使えますが、料金の条件は公式ページに書かれていません。"
+    note_en: "Self-healing and AI-assisted UI automation repair need Premium. Copilot in PAD needs a work or school account, but the official page doesn't say whether it needs Premium."
   pad-features-run:
     plan: mixed
-    note: "自分の PC でその場で動かすのは無料です。クラウドフロー、スケジュール トリガー、無人実行は有料です。"
-    note_en: "Running flows yourself on your own PC is free. Cloud flows, scheduled triggers, and unattended runs are paid."
+    note: "自分の PC でその場で動かすのは、無料版でできます。クラウドフローやスケジュール トリガーで動かすには Premium が必要です。無人実行には Process のライセンスも必要です。"
+    note_en: "You can run flows yourself on your own PC with the free version. Cloud flows and scheduled triggers need Premium. Unattended runs also need a Process license."
   pad-features-machines:
     plan: paid
-    note: "マシンの登録、資格情報、接続には、Power Automate Premium などの有料の契約が必要です。無人実行とホスト型 RPA には、さらに別のライセンスも必要です。"
-    note_en: "Registering machines, credentials, and connections need a paid plan such as Power Automate Premium. Unattended runs and hosted RPA need another license on top of that."
+    note: "マシンの登録、資格情報、接続には、Power Automate Premium が必要です。無人実行には Process、ホスト型 RPA には Hosted Process という、別のライセンスが必要です。"
+    note_en: "Registering machines, credentials, and connections need Power Automate Premium. Unattended runs need a separate Process license, and hosted RPA needs a separate Hosted Process license."
   pad-features-work-queue-monitor:
     plan: paid
-    note: "作業キューも、ポータルでの実行の監視も、Power Automate Premium などの有料の契約が必要です。"
-    note_en: "Both work queues and run monitoring in the portal need a paid plan such as Power Automate Premium."
+    note: "作業キューも、ポータルでの実行の監視も、Power Automate Premium が必要です。"
+    note_en: "Both work queues and run monitoring in the portal need Power Automate Premium."
   pad-features-extend:
     plan: mixed
-    note: "カスタムアクションは有料です。標準のコネクタは、無料の職場または学校アカウントでも使えます。"
-    note_en: "Custom actions are paid. Standard connectors also work with a free work or school account."
+    note: "カスタムアクションには Premium が必要です。標準のコネクタは、無料の職場または学校アカウントでも使えます。"
+    note_en: "Custom actions need Premium. Standard connectors also work with a free work or school account."
   pad-features-admin:
     plan: mixed
-    note: "レジストリの設定は、無料の範囲で使う PC にも効きます。複数の環境に分けて管理する方法（ALM）は有料です。"
-    note_en: "The registry settings also apply to PCs where PAD is used for free. Managing flows across several environments (ALM) is paid."
+    note: "レジストリの設定は、無料版を使う PC にも効きます。複数の環境に分けて管理する方法（ALM）には Premium が必要です。"
+    note_en: "The registry settings also apply to PCs that use the free version. Managing flows across several environments (ALM) needs Premium."
   pad-actions-variables:
     plan: free
     note: "公式の一覧にまだ載っていないアクションは、料金の条件を確かめられていません。"
@@ -107,8 +107,8 @@ features:
     plan: free
   pad-actions-security-environment:
     plan: mixed
-    note: "暗号化は無料です。「認証情報の取得」は有料です。Power Automate 環境のアクションは、料金の条件が公式ページに書かれていません。"
-    note_en: "Encryption is free. \"Get credential\" is paid. The official page doesn't state the terms for the Power Automate environment actions."
+    note: "暗号化は、無料版で使えます。「認証情報の取得」には Premium が必要です。Power Automate 環境のアクションは、料金の条件が公式ページに書かれていません。"
+    note_en: "Encryption works with the free version. \"Get credential\" needs Premium. The official page doesn't state the terms for the Power Automate environment actions."
   pad-actions-xml-ftp:
     plan: free
   pad-actions-ad-aws-azure:
@@ -119,27 +119,27 @@ features:
     plan: mixed
     needs: "つなぐ AI サービスの契約やキー"
     needs_en: "A subscription or key for the AI service you connect to"
-    note: "AI Builder は有料で、使った分のクレジットもかかります。Microsoft と Google のコグニティブは、PAD の追加料金はありませんが、各社のキーが必要です。"
-    note_en: "AI Builder is paid and also uses credits. The Microsoft and Google Cognitive actions add no PAD cost, but you need a key from each company."
+    note: "AI Builder には、Premium のほかに、使った分のクレジットも必要です。Microsoft と Google のコグニティブは無料版で使えますが、各社のキーが必要です。"
+    note_en: "AI Builder needs Premium and also uses credits. The Microsoft and Google Cognitive actions work with the free version, but you need a key from each company."
   pad-actions-sap:
     plan: free
     needs: "SAP GUI"
     needs_en: "SAP GUI"
   pad-actions-workqueue-log-test:
     plan: paid
-    note: "3つのグループとも、Power Automate Premium などの有料の契約が必要です。"
-    note_en: "All three groups need a paid plan such as Power Automate Premium."
+    note: "3つのグループとも、Power Automate Premium が必要です。"
+    note_en: "All three groups need Power Automate Premium."
   pad-actions-cloud-custom:
     plan: mixed
     needs: "Microsoft 365 など、つなぐサービスの契約"
     needs_en: "A subscription for the service you connect to, such as Microsoft 365"
-    note: "標準のコネクタは、無料の職場または学校アカウントでも使えます。Dataverse などのプレミアムのコネクタと、カスタムアクションは有料です。"
-    note_en: "Standard connectors also work with a free work or school account. Premium connectors, such as Dataverse, and custom actions are paid."
+    note: "標準のコネクタは、無料の職場または学校アカウントでも使えます。Dataverse などのプレミアムのコネクタと、カスタムアクションには Premium が必要です。"
+    note_en: "Standard connectors also work with a free work or school account. Premium connectors, such as Dataverse, and custom actions need Power Automate Premium."
 recipes:
   app-keyboard:
     plan: free
-    note: "パスワードなどを「認証情報の取得」で取り出す場合だけ、有料の契約が必要です。"
-    note_en: "You need a paid plan only if you use \"Get credential\" for the password or key."
+    note: "パスワードなどを「認証情報の取得」で取り出す場合だけ、Premium が必要です。"
+    note_en: "You need Premium only if you use \"Get credential\" for the password or key."
   app-launch-wait:
     plan: free
   app-ocr-read:
@@ -184,12 +184,12 @@ recipes:
     plan: free
   date-skip-holiday:
     plan: free
-    note: "決まった時刻に自動で始めるのに、クラウドフローやスケジュール トリガーを使う場合は、有料の契約が必要です。"
-    note_en: "You need a paid plan if you start the flow automatically with a cloud flow or a scheduled trigger."
+    note: "決まった時刻に自動で始めるのに、クラウドフローやスケジュール トリガーを使う場合は、Premium が必要です。"
+    note_en: "You need Premium if you start the flow automatically with a cloud flow or a scheduled trigger."
   flow-log-file:
     plan: free
-    note: "ファイルに書く方法なので無料です。「ログ メッセージ」のアクションは有料です。"
-    note_en: "This recipe writes to a file, so it's free. The \"Log message\" action is paid."
+    note: "ファイルに書く方法なので、無料版で作れます。「ログ メッセージ」のアクションには Premium が必要です。"
+    note_en: "This recipe writes to a file, so the free version is enough. The \"Log message\" action needs Premium."
   csv-to-excel:
     plan: free
     needs: "Excel"
@@ -264,8 +264,8 @@ recipes:
     plan: free
     needs: "Excel に書く方法だけ Excel"
     needs_en: "Excel, for the Excel method only"
-    note: "パスワードなどを「認証情報の取得」で取り出す場合だけ、有料の契約が必要です。"
-    note_en: "You need a paid plan only if you use \"Get credential\" for the password or key."
+    note: "パスワードなどを「認証情報の取得」で取り出す場合だけ、Premium が必要です。"
+    note_en: "You need Premium only if you use \"Get credential\" for the password or key."
   flow-notify-error:
     plan: free
     needs: "従来の Outlook"
@@ -290,13 +290,13 @@ recipes:
     plan: free
     needs: "使う API の契約やキー（要る場合）"
     needs_en: "A plan or key for the API, if it requires one"
-    note: "パスワードなどを「認証情報の取得」で取り出す場合だけ、有料の契約が必要です。"
-    note_en: "You need a paid plan only if you use \"Get credential\" for the password or key."
+    note: "パスワードなどを「認証情報の取得」で取り出す場合だけ、Premium が必要です。"
+    note_en: "You need Premium only if you use \"Get credential\" for the password or key."
   word-template:
     plan: free
     needs: "Word、Excel"
     needs_en: "Word, Excel"
   web-login:
     plan: mixed
-    note: "Power Automate の資格情報を使う作り方は有料です。無料で使う場合は、「資格情報を使えないとき」の方法を選びます。"
-    note_en: "The steps that use Power Automate credentials are paid. To do it for free, use one of the methods in \"When you can't use credentials\"."
+    note: "Power Automate の資格情報を使う作り方には Premium が必要です。無料版で作る場合は、「資格情報を使えないとき」の方法を選びます。"
+    note_en: "The steps that use Power Automate credentials need Premium. With the free version, use one of the methods in \"When you can't use credentials\"."

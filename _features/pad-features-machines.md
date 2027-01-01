@@ -38,7 +38,7 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/allowlist-tenant-for-connect-with-sign-in-and-registration"
 ---
 
-クラウドからフローを動かすための準備です。会社で本格的に使うときの機能で、有料の契約が必要です。
+クラウドからフローを動かすための準備です。会社で本格的に使うときの機能で、Power Automate Premium が必要です。
 
 ## マシン
 

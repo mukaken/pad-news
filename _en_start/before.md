@@ -46,7 +46,7 @@ Your first flow goes better if you pick a good task for it. This table is this s
 
 You can use PAD at no extra cost with a personal Microsoft account or with a work or school account. You can build flows and run them on your own PC. This guide stays within what's free. Part 6 also needs Excel on your PC.
 
-You need a paid plan (organization premium) to do these things:
+You need Power Automate Premium to do these things:
 
 - Run a flow from a cloud flow, for example on a schedule
 - Share flows with other people

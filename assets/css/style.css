@@ -196,7 +196,7 @@ html[lang="en"] body { line-height: 1.65; }
 .contact-from { background: var(--accent-soft); border-radius: 8px; padding: 10px 14px; overflow-wrap: anywhere; }
 .contact-from[hidden] { display: none; }
 
-/* 無料・有料の印 */
+/* 必要なプランの印 */
 .plan { display: inline-block; flex: none; font-size: .78rem; font-weight: 700; line-height: 1; padding: 4px 9px; border: 1.5px solid currentColor; border-radius: 999px; white-space: nowrap; color: var(--muted); }
 .plan-free { color: var(--plan-free); }
 .plan-mixed { color: var(--plan-mixed); }

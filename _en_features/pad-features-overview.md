@@ -4,7 +4,7 @@ title: "PAD features: Overview, differences by account, and system requirements"
 date: 2026-12-24 11:26:00 +0900
 group: functions
 categories: [features]
-summary: "An overview of what PAD can do, how the free and paid features differ, the licenses you need, and the PC requirements."
+summary: "An overview of what PAD can do, how the free version and Premium differ, the licenses you need, and the PC requirements."
 sources:
   - title: "Introduction to desktop flows (Microsoft Learn)"
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction"
@@ -41,7 +41,7 @@ Power Automate for desktop (PAD) is an app that automates work on Windows. It's 
 - **UI elements and images**: Information that identifies what a flow works on.
 - **Variables and expressions**: Hold data for calculations and processing.
 - **Error handling, debugging, and testing**: Features that help you build flows that don't stop unexpectedly.
-- **Cloud integration**: Running from cloud flows, scheduling, monitoring, and sharing. Most of these are paid.
+- **Cloud integration**: Running from cloud flows, scheduling, monitoring, and sharing. Most of these need Premium.
 
 ## What changes by account
 
@@ -94,14 +94,14 @@ Prices can change, so check Microsoft's pricing page.
 ## How to read the marks on articles
 {: #plan-marks}
 
-Feature articles and recipes have a mark that shows whether you need a paid plan to use PAD for that purpose.
+Feature articles and recipes have a mark that shows which Power Automate plan you need to use the feature. The articles themselves are all free to read.
 
-- {% include plan-chip.html plan="free" %}: No extra cost for PAD. You can build flows and run them on your own PC with a personal Microsoft account or a free work or school account. If only one of them works, the article says so.
-- {% include plan-chip.html plan="mixed" %}: Some parts are free and some are paid. The start of the article and the lines under the headings say which.
-- {% include plan-chip.html plan="paid" %}: You need a paid plan, such as Power Automate Premium, or a trial.
+- {% include plan-chip.html plan="free" %}: The free version of PAD is enough. You can build flows and run them on your own PC with a personal Microsoft account or a free work or school account. If only one of them works, the article says so.
+- {% include plan-chip.html plan="mixed" %}: Some parts work with the free version and some need Premium. The start of the article and the lines under the headings say which.
+- {% include plan-chip.html plan="paid" %}: You need Power Automate Premium. You can also try it with the 90-day trial. In a pay-as-you-go environment, you can use many of these features and pay for what you use instead. When you need something else, such as a Process license for unattended runs, a Hosted Process license for hosted RPA, or credits for AI Builder, the article says so.
 - {% include plan-chip.html plan="unclear" %}: We checked the official pages, but they don't state the terms. This mark appears only under headings.
 
-"Also needs" lists what you need besides PAD. Even when the mark says "Free", products such as Excel and Outlook aren't included. We checked the marks against Microsoft's official pages on {{ site.data.plans.checked | date: "%B %-d, %Y" }}. Terms can change, so check the sources in each article before you use a feature at work.
+"Also needs" lists what you need besides PAD. Even when the mark says "Free version OK", products such as Excel and Outlook aren't included. We checked the marks against Microsoft's official pages on {{ site.data.plans.checked | date: "%B %-d, %Y" }}. Terms can change, so check the sources in each article before you use a feature at work.
 
 ## System requirements
 

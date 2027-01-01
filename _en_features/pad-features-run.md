@@ -67,13 +67,13 @@ You can use it on the Pro or Enterprise edition of Windows 10 and 11, or on Wind
 
 ## Run flows with scheduled triggers (preview)
 
-{% include plan-line.html plan="paid" text="You need the license that matches the run mode, attended or unattended." %}
+{% include plan-line.html plan="paid" text="This is for attended runs. Unattended runs need a Process license." %}
 
 You can run a desktop flow repeatedly at set times without creating a cloud flow. You create the trigger in the automation center in the Power Automate portal. You need a published flow and a registered machine or machine group. The feature is rolling out region by region, so you might not see it yet. For details, see the [article on the October and November update]({{ '/en/2026/11/10/power-platform-october-november-2026-update/' | relative_url }}).
 
 ## Run flows from a cloud flow
 
-{% include plan-line.html plan="paid" %}
+{% include plan-line.html plan="paid" text="Unattended runs also need a Process license." %}
 
 Add the "Run a flow built with Power Automate for desktop" action to a cloud flow, and you can run a desktop flow on a schedule, when an email arrives, and so on. You can pass input variables and receive output variables. You need a premium license. The license must be held by the person who created the desktop flow connection.
 

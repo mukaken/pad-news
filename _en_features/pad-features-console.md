@@ -101,7 +101,7 @@ Starting with 2611, you can grant, change, and revoke access to a flow inside th
 
 ## Version control
 
-{% include plan-line.html plan="unclear" text="The official page doesn't state whether it needs a paid plan." %}
+{% include plan-line.html plan="unclear" text="The official page doesn't state whether it needs Premium." %}
 
 You can keep drafts and published versions separately. The published version is the one that runs from the console or the cloud, so select "Publish" in the designer to put your changes into effect. You can view an earlier version, restore it, or compare two versions side by side.
 

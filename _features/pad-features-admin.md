@@ -83,7 +83,7 @@ sources:
 
 ## データ損失防止（DLP）
 
-{% include plan-line.html plan="unclear" text="公式ページでは、有料の契約で使うマネージド環境の機能に挙げられています。無料の環境で使えるかは書かれていません。" %}
+{% include plan-line.html plan="unclear" text="公式ページでは、Premium などで使うマネージド環境の機能に挙げられています。無料版の環境で使えるかは書かれていません。" %}
 
 使ってよいアクションを、会社の決まりとして設定します。
 
@@ -107,7 +107,7 @@ sources:
 
 ## 開発から本番へ（ALM）
 
-{% include plan-line.html plan="paid" text="複数の環境の使い分けが、有料の機能です。" %}
+{% include plan-line.html plan="paid" text="複数の環境の使い分けに、Premium が必要です。" %}
 
 フローをソリューションにまとめて、開発、テスト、本番の環境に移します。
 

@@ -67,13 +67,13 @@ ms-powerautomate:/console/flow/run?workflowId=フローのID
 
 ## スケジュール トリガーで動かす（プレビュー）
 
-{% include plan-line.html plan="paid" text="有人か無人か、動かし方に合ったライセンスが必要です。" %}
+{% include plan-line.html plan="paid" text="有人で動かす場合です。無人で動かすには、Process のライセンスが必要です。" %}
 
 クラウドフローを作らずに、デスクトップフローを決まった時刻にくり返し動かせます。Power Automate ポータルのオートメーション センター（Automation center）で作ります。公開したフローと、登録したマシンかマシングループが必要です。地域ごとに順に提供されているため、まだ出ないことがあります。くわしくは[10月・11月の更新の記事]({{ '/2026/11/10/power-platform-october-november-2026-update/' | relative_url }})で紹介しています。
 
 ## クラウドフローから動かす
 
-{% include plan-line.html plan="paid" %}
+{% include plan-line.html plan="paid" text="無人実行には、Process のライセンスも必要です。" %}
 
 クラウドフローに「デスクトップ用 Power Automate で構築したフローを実行する」アクションを置くと、スケジュールや、メールが届いたときなどをきっかけに動かせます。入力変数を渡し、出力変数を受け取れます。プレミアムのライセンスが必要です。ライセンスが要るのは、デスクトップフローの接続を作った人です。
 

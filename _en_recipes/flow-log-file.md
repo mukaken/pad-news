@@ -64,7 +64,7 @@ Add these two actions wherever you want to log something.
 - **"Encoding" is set to Unicode by default**. If you change it partway through, one file ends up with two encodings and the text is garbled. Settle on UTF-8 from the start.
 - **The folder might not be created automatically**. Create `C:\Logs` beforehand.
 - **Don't log personal information or passwords**. Log an ID or a row number instead of a name.
-- There's also an action called "Log message", but it requires a paid plan and each message is limited to 128 characters. It's a good fit for logging flows that you run from the cloud.
+- There's also an action called "Log message", but it requires Power Automate Premium and each message is limited to 128 characters. It's a good fit for logging flows that you run from the cloud.
 
 ## See the settings screens
 

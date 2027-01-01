@@ -82,7 +82,7 @@ sources:
 
 ## 資格情報
 
-{% include plan-line.html plan="paid" text="「認証情報の取得」は有料です。「CyberArk からパスワードを取得」には CyberArk の契約が必要で、PAD の側の条件は公式ページに書かれていません。" %}
+{% include plan-line.html plan="paid" text="「認証情報の取得」の条件です。「CyberArk からパスワードを取得」には CyberArk の契約が必要で、PAD の側の条件は公式ページに書かれていません。" %}
 
 - **認証情報の取得**（Get credential）：Power Automate ポータルで作った資格情報から、ユーザー名とパスワードを取り出します。フローを実行するユーザーごとに使う資格情報を切り替える「ユーザーマッピング」も選べます（2.71 以降）。中身は CyberArk か Azure Key Vault に置きます。実行のときにだけ取り出され、ログには残りません。選べるのは、デスクトップフローで使う資格情報として作ったものだけです。フローを動かす PC は、コンソールやデザイナーから動かすときも、マシンとして登録しておく必要があります。
   {% include shot.html file="features/power-automate-secret-variables/01-get-credential.webp" alt="「認証情報の取得」の設定画面" w="582" h="393" %}

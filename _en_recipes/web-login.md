@@ -43,7 +43,7 @@ The screenshots come from the Japanese version of the app (2612). They show each
 
 {% include plan-line.html plan="free" %}
 
-To use credentials, you need a paid (premium) plan or a trial. If you don't have one, you have these two options.
+To use credentials, you need Power Automate Premium or a trial. If you don't have one, you have these two options.
 
 - **Have someone type it in every time the flow runs**: Set "Input type" in "Display input dialog" to "Password". The characters they type aren't shown on the screen. However, the result, `%UserInput%`, is ordinary text. Right-click it in the variables pane and select "Mark as sensitive".
 - **Enter it directly in the action's field**: With the toggle to the left of "Text" in the action that fills in the box, you can choose "Direct encrypted input", the input method that stores the value encrypted. The value works only on the PC where you saved it.

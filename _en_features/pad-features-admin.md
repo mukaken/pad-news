@@ -83,7 +83,7 @@ Outside the registry, you can use AppLocker to restrict whether PAD can start at
 
 ## Data loss prevention (DLP)
 
-{% include plan-line.html plan="unclear" text="An official page lists it as a feature of managed environments, which need a paid plan. It doesn't say whether it works in a free environment." %}
+{% include plan-line.html plan="unclear" text="An official page lists it as a feature of managed environments, which need a license such as Premium. It doesn't say whether it works with the free version." %}
 
 As a company policy, you set which actions people may use.
 
@@ -107,7 +107,7 @@ This is the current standard format for storing desktop flows in Dataverse. It h
 
 ## From development to production (ALM)
 
-{% include plan-line.html plan="paid" text="Using multiple environments is a paid feature." %}
+{% include plan-line.html plan="paid" text="Using multiple environments needs Premium." %}
 
 You package flows in a solution and move them through the development, test, and production environments.
 

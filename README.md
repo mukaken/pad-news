@@ -16,7 +16,7 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `_features/` | PAD の機能一覧の記事。ニュースとは別で、トップや過去の記事には出ません |
 | `features.html` | 機能一覧の記事を並べるページ（`/features/`） |
 | `_start/` `_en_start/` | 入門の記事（日本語と英語、同じファイル名）。ニュースとは別で、トップや過去の記事には出ません |
-| `_data/plans.yml` `_includes/plan-*.html` | 機能の記事とレシピに付ける、無料・有料の印 |
+| `_data/plans.yml` `_includes/plan-*.html` | 機能の記事とレシピに付ける、必要なプランの印 |
 | `start.html` `en/start.html` `_layouts/start.html` | 入門の目次（`/start/` `/en/start/`）と、各回のページの枠 |
 | `_errors/` | エラー逆引き集の記事。ニュースとは別で、トップや過去の記事には出ません |
 | `errors.html` `assets/js/error-search.js` | エラー逆引き集の一覧と、エラーの文で探す欄（`/errors/`） |
@@ -67,13 +67,13 @@ GitHub のサイト上で「Add file → Create new file」を使えば、ブラ
 2. 並ぶ順番は `date` の順です。`step` には何回目かの数字、`short` には目次に出す短い題名を書きます。間に足したときは、後ろの回の `step`、`title` の番号、本文の「4回目」のような書き方も直します。
 3. 英語の記事から、日本語にしかないかもしれない記事へつなぐときは、`{% include en-link.html to="/recipes/excel-loop-rows/" text="..." %}` を使います。英語版があれば英語版へ、なければ「(in Japanese)」を付けて日本語版へつなぎます。
 
-## 無料・有料の印を付ける
+## 必要なプランの印を付ける
 
-機能の記事とレシピの「無料」「一部有料」「有料」の印は、`_data/plans.yml` にまとめて書いてあります。記事の題名や先頭の部分には書きません。
+機能の記事とレシピの「無料版でOK」「一部Premiumが必要」「Premiumが必要」の印は、`_data/plans.yml` にまとめて書いてあります。記事の題名や先頭の部分には書きません。
 
 1. 記事を足したら、`_data/plans.yml` の `features` か `recipes` に、ファイル名（`.md` なし）で1つ足します。日本語と英語の記事に同時に付きます。書き忘れても、印が出ないだけです。
 2. 記事の中の見出しに付けるときは、見出しの下に `{% include plan-line.html plan="paid" text="短い説明" %}` を置きます。`plan` は `free`、`mixed`、`paid`、`unclear`（公式ページに記載なし）のどれかです。
-3. 公式ページに書かれていないものは「無料」にしません。Excel など、ほかの製品が要るときは `needs` と `needs_en` に書きます。
+3. 公式ページに書かれていないものは「無料版でOK」にしません。Premium のほかのライセンス（Process、Hosted Process、クレジットなど）が要るときは、`note` か `text` に書きます。「有料記事」と読まれないように、印や説明には「有料」と書かず、プランの名前を書きます。Excel など、ほかの製品が要るときは `needs` と `needs_en` に書きます。
 4. 全部を公式ページで確かめ直したら、`checked` の日付を変えます。
 
 ## サイト内検索と、検索サイト向けの情報
