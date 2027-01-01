@@ -70,6 +70,10 @@ collections:
   recipes:
     output: true
     permalink: /recipes/:name/
+  # AI と組み合わせた活用例。/examples/ のページにだけ並べます。
+  examples:
+    output: true
+    permalink: /examples/:name/
   # エラー逆引き集。/errors/ のページにだけ並べます。
   errors:
     output: true
@@ -84,6 +88,9 @@ collections:
   en_recipes:
     output: true
     permalink: /en/recipes/:name/
+  en_examples:
+    output: true
+    permalink: /en/examples/:name/
   en_errors:
     output: true
     permalink: /en/errors/:name/
@@ -105,6 +112,11 @@ defaults:
   - scope:
       path: ""
       type: en_recipes
+    values:
+      lang: en
+  - scope:
+      path: ""
+      type: en_examples
     values:
       lang: en
   - scope:

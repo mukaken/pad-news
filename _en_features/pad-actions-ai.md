@@ -38,6 +38,8 @@ sources:
 
 If you're building something new, AI Builder and a local LLM are the options to consider. The three cognitive groups have been around for a long time, and many of the services they connect to have ended. Assume that the IBM group, and Spell check and the three text actions in the Microsoft group, no longer work. We found no notice that the Google services are ending.
 
+For everyday uses, see [AI and PAD examples]({{ '/en/examples/' | relative_url }}).
+
 The screenshots show each action's settings dialog just after you open the action in version 2612, in the Japanese version of the app. Select an image to enlarge it. The three text actions in "Microsoft Cognitive" have no image.
 
 ## AI Builder (preview)

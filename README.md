@@ -23,6 +23,8 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `errors.html` `assets/js/error-search.js` | エラー逆引き集の一覧と、エラーの文で探す欄（`/errors/`） |
 | `_recipes/` | 逆引きレシピの記事。ニュースとは別で、トップや過去の記事には出ません |
 | `recipes.html` | 逆引きレシピを分野ごとに並べるページ（`/recipes/`） |
+| `_examples/` `_en_examples/` | AIとPADの活用例（日本語と英語、同じファイル名）。ニュースとは別で、トップや過去の記事には出ません |
+| `examples.html` `en/examples.html` `_includes/example-*.html` | 活用例の一覧と、AI ごとの違いの表（`/examples/` `/en/examples/`）、記事の最初に出す注意書き |
 | `quiz.html` `assets/quiz/` | 練習問題のページ（`/quiz/`）。問題は `assets/quiz/questions.json` にあり、直すときは `id` と選択肢の順番を変えません |
 | `search.html` `en/search.html` `assets/js/site-search.js` | サイト内検索のページ（`/search/` `/en/search/`）と、その動き |
 | `search.json` `en/search.json` `_includes/search-index.html` | 検索の索引。全部の記事から自動で作られます |
@@ -67,6 +69,14 @@ GitHub のサイト上で「Add file → Create new file」を使えば、ブラ
 1. `_start/` と `_en_start/` に、同じファイル名で置きます。`layout: start`、`categories: [start]` にします。
 2. 並ぶ順番は `date` の順です。`step` には何回目かの数字、`short` には目次に出す短い題名を書きます。間に足したときは、後ろの回の `step`、`title` の番号、本文の「4回目」のような書き方も直します。
 3. 英語の記事から、日本語にしかないかもしれない記事へつなぐときは、`{% include en-link.html to="/recipes/excel-loop-rows/" text="..." %}` を使います。英語版があれば英語版へ、なければ「(in Japanese)」を付けて日本語版へつなぎます。
+
+## AIとPADの活用例を足す
+
+1. `_examples/` と `_en_examples/` に、同じファイル名で置きます。`categories: [examples]` にし、`ai` に使う AI の名前を書きます（一覧に出ます）。並ぶ順番は `date` の順です。
+2. 最初の説明のあとに `{% include example-note.html %}` を置きます。「実際の事例ではない」「通しで動かしていない」という注意書きが出ます。動かして確かめた記事では、代わりに何をどこまで確かめたかを書きます。
+3. `_data/plans.yml` の `examples` に1つ足します。
+4. 実際の会社の名前、確かめていない効果や時間の短縮は書きません。AI に何のデータが渡るか、人がどこを確かめるかを、必ず書きます。
+5. AI のモデルの名前と料金はよく変わります。直したら、`examples.html` と `en/examples.html` の表と、表の上の日付も直します。
 
 ## 必要なプランの印を付ける
 

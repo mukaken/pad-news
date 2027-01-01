@@ -1,4 +1,5 @@
 # 機能の記事とレシピに付ける「無料版でOK・一部Premiumが必要・Premiumが必要」の印。README の「必要なプランの印を付ける」を見てください。
+# examples は、AIとPADの活用例（_examples/）です。
 # キーは記事のファイル名（.md なし）。日本語と英語の両方の記事に使います。
 # plan: free（無料版でOK） / mixed（一部Premiumが必要） / paid（Premiumが必要）。needs: PAD のほかに必要なもの。note: 記事の最初の枠に出す文。
 checked: 2027-01-01  # 公式ページで確かめた日。全部を確かめ直したら書き換えます。
@@ -300,3 +301,34 @@ recipes:
     plan: mixed
     note: "Power Automate の資格情報を使う作り方には Premium が必要です。無料版で作る場合は、「資格情報を使えないとき」の方法を選びます。"
     note_en: "The steps that use Power Automate credentials need Premium. With the free version, use one of the methods in \"When you can't use credentials\"."
+examples:
+  invoice-to-excel:
+    plan: free
+    needs: "Excel、Claude API の利用料"
+    needs_en: "Excel and a paid Claude API account"
+    note: "PAD は無料版で作れます。AI には、使った分の料金がかかります。"
+    note_en: "You can build this with the free version of PAD. You pay the AI provider for what you use."
+  mail-sort-draft:
+    plan: free
+    needs: "従来の Outlook、Excel、OpenAI API の利用料"
+    needs_en: "Classic Outlook, Excel, and a paid OpenAI API account"
+    note: "PAD は無料版で作れます。AI には、使った分の料金がかかります。"
+    note_en: "You can build this with the free version of PAD. You pay the AI provider for what you use."
+  fax-order-ai-builder:
+    plan: paid
+    needs: "Excel、Copilot クレジット"
+    needs_en: "Excel and Copilot Credits"
+    note: "AI Builder には Power Automate Premium と、読み取ったページの分のクレジットが必要です。使うアクションはプレビューです。"
+    note_en: "AI Builder needs Power Automate Premium, plus credits for each page it reads. The action used here is in preview."
+  survey-local-llm:
+    plan: unclear
+    needs: "Excel、AI のモデルを動かせる PC"
+    needs_en: "Excel and a PC that can run an AI model"
+    note: "Invoke LLM のアクションは、料金の条件が公式ページに書かれていません。代わりに HTTP のアクションを使えば、無料版でも作れます。"
+    note_en: "Microsoft's pages don't say which plan the Invoke LLM action needs. If you use the HTTP action instead, you can build this with the free version."
+  contract-deadline:
+    plan: free
+    needs: "Excel、Gemini API の利用料"
+    needs_en: "Excel and a paid Gemini API account"
+    note: "PAD は無料版で作れます。毎朝自動で動かすには Premium が必要です。AI には、使った分の料金がかかります。"
+    note_en: "You can build this with the free version of PAD. Running it on a schedule needs Premium. You pay the AI provider for what you use."

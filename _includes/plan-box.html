@@ -1,4 +1,4 @@
-{% comment %}記事の最初に出す枠。{% endcomment %}{% assign pk = page.collection | remove: 'en_' %}{% if pk == 'features' or pk == 'recipes' %}{% assign pl = site.data.plans[pk][page.slug] %}{% if pl %}<div class="plan-box">
+{% comment %}記事の最初に出す枠。{% endcomment %}{% assign pk = page.collection | remove: 'en_' %}{% if pk == 'features' or pk == 'recipes' or pk == 'examples' %}{% assign pl = site.data.plans[pk][page.slug] %}{% if pl %}<div class="plan-box">
       {% include plan-row.html post=page %}
       <p>{% if page.lang == 'en' %}{% if pl.note_en %}{{ pl.note_en }}{% elsif pl.plan == 'paid' %}You need Power Automate Premium.{% else %}You can do this with the free version of PAD.{% endif %} <a href="{{ '/en/features/pad-features-overview/' | relative_url }}#plan-marks">About the marks</a> (checked {{ site.data.plans.checked | date: "%B %-d, %Y" }}){% else %}{% if pl.note %}{{ pl.note }}{% elsif pl.plan == 'paid' %}Power Automate Premium のプランが必要です。{% else %}無料版の PAD で使えます。{% endif %}<a href="{{ '/features/pad-features-overview/' | relative_url }}#plan-marks">印の見方</a>（{{ site.data.plans.checked | date: "%Y年%-m月%-d日" }}に確認）{% endif %}</p>
     </div>{% endif %}{% endif %}

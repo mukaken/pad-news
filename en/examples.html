@@ -1,0 +1,47 @@
+---
+layout: default
+title: AI and PAD examples
+description: Invoices, customer emails, faxed orders, surveys, and contracts. Worked examples of combining AI with Power Automate for desktop in everyday office jobs.
+permalink: /en/examples/
+---
+<section class="hero">
+  <h1>AI and PAD examples</h1>
+  <p>AI reads the documents and messages, and PAD handles the files and Excel. These examples show how to combine the two in jobs that even small companies have. In every one, a person makes the final check. There are {{ site.en_examples.size }} examples.</p>
+</section>
+<p class="muted">These are worked examples, not case studies of real companies. We haven't run the flows from start to finish yet.</p>
+{% include plan-legend.html %}
+
+{% assign docs = site.en_examples | sort: "date" %}
+<ul class="recipe-list">
+{% for post in docs %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% include plan-row.html post=post %}<p class="ex-ai">AI used: {{ post.ai }}</p><p>{{ post.summary }}</p></li>
+{% endfor %}</ul>
+
+<div class="post-body">
+<h2>Who does what</h2>
+<ul>
+<li><strong>AI</strong>: reads documents in different layouts, sorts text, and drafts replies</li>
+<li><strong>PAD</strong>: collects files, calculates, checks answers against the words you allow, and writes to Excel</li>
+<li><strong>People</strong>: compare the readings with the originals, send, pay, and decide what to ship</li>
+</ul>
+<p>If a job always uses the same layout and the same screens, you don't need AI. The ways in the <a href="{{ '/en/recipes/' | relative_url }}">recipes</a> are cheaper and give the same result every time.</p>
+
+<h2>The AI services and where your data goes</h2>
+<p>We checked these points on each company's official pages on January 1, 2027.</p>
+<table>
+<thead><tr><th>AI</th><th>Where the data goes</th><th>Used for training?</th><th>How long it's kept</th></tr></thead>
+<tbody>
+<tr><td>Claude API</td><td>Anthropic</td><td>Not by default</td><td>Deleted within 30 days by default</td></tr>
+<tr><td>OpenAI API</td><td>OpenAI</td><td>Not unless you opt in</td><td>Logs for detecting abuse, up to 30 days by default</td></tr>
+<tr><td>Gemini API</td><td>Google</td><td>Not on the paid tier. <strong>On the free tier, it's used to improve Google's products</strong></td><td>A limited time, to detect policy violations. You can turn off storage of each exchange</td></tr>
+<tr><td>AI Builder</td><td>Microsoft data centers in the region of your company's Power Platform environment</td><td colspan="2">Not stated on the pages we read. Ask your administrator</td></tr>
+<tr><td>Ollama (on your PC)</td><td>Stays on the PC, unless you choose a cloud model</td><td>Nothing is sent</td><td>Nothing is sent</td></tr>
+</tbody>
+</table>
+<p>Whichever AI you use, check three things before you send anything.</p>
+<ol>
+<li>Do your company's rules allow this kind of document to go to an outside AI?</li>
+<li>Does it break an agreement with a customer or partner, or your privacy policy?</li>
+<li>Is your account the business API, not a personal chat app?</li>
+</ol>
+<p class="muted">The full sources are at the end of each article.</p>
+</div>

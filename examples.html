@@ -1,0 +1,47 @@
+---
+layout: default
+title: AIとPADの活用例
+description: 請求書、問い合わせメール、FAX の注文書、アンケート、契約書。会社の身近な仕事で、AI と Power Automate for desktop を組み合わせる作り方の例を紹介します。
+permalink: /examples/
+---
+<section class="hero">
+  <h1>AIとPADの活用例</h1>
+  <p>文章や書類を読むところは AI、ファイルや Excel の操作は PAD。小さな会社にもよくある仕事で、2つを組み合わせる作り方を紹介します。どれも、最後は人が確かめる流れにしています。全部で{{ site.examples.size }}本です。</p>
+</section>
+<p class="muted">作り方の例で、実際の会社の事例ではありません。通しで動かした確認は、まだしていません。</p>
+{% include plan-legend.html %}
+
+{% assign docs = site.examples | sort: "date" %}
+<ul class="recipe-list">
+{% for post in docs %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% include plan-row.html post=post %}<p class="ex-ai">使う AI：{{ post.ai }}</p><p>{{ post.summary }}</p></li>
+{% endfor %}</ul>
+
+<div class="post-body">
+<h2>分け方の基本</h2>
+<ul>
+<li><strong>AI に任せる</strong>：書式の違う書類を読む、文章を分類する、返信の案を書く</li>
+<li><strong>PAD に任せる</strong>：ファイルを集める、計算する、決めた言葉かどうかを調べる、Excel に書く</li>
+<li><strong>人が行う</strong>：読み取りを見比べる、送る、支払う、出荷を決める</li>
+</ul>
+<p>いつも同じ書式、同じ画面の仕事なら、AI は要りません。<a href="{{ '/recipes/' | relative_url }}">逆引きレシピ</a>の作り方のほうが、安くて結果も毎回同じです。</p>
+
+<h2>使う AI と、データの行き先</h2>
+<p>2027年1月1日に、各社の公式ページで確かめた内容です。</p>
+<table>
+<thead><tr><th>AI</th><th>データの行き先</th><th>学習に使われるか</th><th>残る期間</th></tr></thead>
+<tbody>
+<tr><td>Claude API</td><td>Anthropic</td><td>標準では使われない</td><td>標準で30日以内に削除</td></tr>
+<tr><td>OpenAI API</td><td>OpenAI</td><td>自分で許可しないかぎり使われない</td><td>不正利用を調べる記録が標準で最長30日</td></tr>
+<tr><td>Gemini API</td><td>Google</td><td>有料の枠では使われない。<strong>無料の枠では製品の改善に使われる</strong></td><td>規約違反を調べるため、限られた期間。やり取りの保存は設定で止められる</td></tr>
+<tr><td>AI Builder</td><td>会社の Power Platform 環境がある地域の Microsoft のデータセンター</td><td colspan="2">記事で見たページには記載なし。組織の管理者に確かめる</td></tr>
+<tr><td>Ollama（PC の中）</td><td>PC の外に出ない（クラウドのモデルを選んだときを除く）</td><td>送られない</td><td>送られない</td></tr>
+</tbody>
+</table>
+<p>どの AI でも、送る前に次の3つを確かめてください。</p>
+<ol>
+<li>会社の決まりで、外の AI に送ってよい書類か</li>
+<li>取引先やお客様との約束、プライバシーポリシーに反しないか</li>
+<li>契約が、個人用のチャットではなく、仕事用の API になっているか</li>
+</ol>
+<p class="muted">くわしい出典は、それぞれの記事の最後にあります。</p>
+</div>

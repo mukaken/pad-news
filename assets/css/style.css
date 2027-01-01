@@ -15,6 +15,7 @@
   --errors: #b3261e;
   --recipes: #9a4a00;
   --start: #1e7a3c;
+  --examples: #5b3fb5;
   --plan-free: #1e7a3c;
   --plan-mixed: #8a5200;
   --plan-paid: #b3261e;
@@ -176,6 +177,8 @@ html[lang="en"] body { line-height: 1.65; }
 .lessons a:hover { text-decoration: underline; }
 .lessons p { margin: 0; color: var(--muted); font-size: .95rem; }
 .badge-start { background: var(--start); }
+.badge-examples { background: var(--examples); }
+.recipe-list .ex-ai { color: var(--ink); }
 .post-body .flow { list-style: none; counter-reset: f; margin: 12px 0 20px; padding: 0; border: 1px solid var(--line); border-radius: 10px; }
 .post-body .flow li { counter-increment: f; margin: 0; padding: 9px 14px 9px 3em; position: relative; line-height: 1.6; }
 .post-body .flow li + li { border-top: 1px solid var(--line); }

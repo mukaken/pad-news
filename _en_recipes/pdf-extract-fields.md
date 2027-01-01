@@ -45,7 +45,7 @@ The screenshots come from the Japanese version of the app (2612). They show each
 
 - If the text inside a table comes out in the wrong order, turn on "Optimize for structured data" under "Advanced" and repeat step 2.
 - To process every PDF in a folder, put these steps inside the loop from "Process the files in a folder one by one".
-- If each company uses a different layout, use **Switch** to branch by sender or file name.
+- If each company uses a different layout, use **Switch** to branch by sender or file name. If there are too many layouts, you can also [have AI read them]({{ '/en/examples/invoice-to-excel/' | relative_url }}).
 
 ## Watch out for
 
