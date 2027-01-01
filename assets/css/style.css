@@ -210,18 +210,18 @@ html[lang="en"] body { line-height: 1.65; }
 .post-body .plan-line { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: -4px 0 12px; font-size: .93rem; color: var(--muted); }
 
 /* レシピの「コピーして PAD に貼る」 */
-.flow { background: var(--accent-soft); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 20px 0 0; }
-.flow h2 { font-size: 1.1rem; margin: 0 0 8px; }
-.flow p { margin: 0 0 10px; }
-.flow p:last-child { margin-bottom: 0; font-size: .9rem; }
+section.flow { background: var(--accent-soft); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 20px 0 0; }
+section.flow h2 { font-size: 1.1rem; margin: 0 0 8px; }
+section.flow p { margin: 0 0 10px; }
+section.flow p:last-child { margin-bottom: 0; font-size: .9rem; }
 .flow-part + .flow-part { margin-top: 14px; }
 .flow-part { margin-bottom: 12px; }
 .flow-label { font-weight: 700; }
 .flow-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
 .flow-copy { min-height: 44px; font: inherit; font-weight: 700; color: var(--bg); background: var(--accent); border: 0; border-radius: 10px; padding: 0 22px; cursor: pointer; }
 .flow-copy[hidden] { display: none; }
-.flow-copy:focus-visible, .flow summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.flow-copy:focus-visible, section.flow summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .flow-state { font-size: .93rem; }
-.flow summary { cursor: pointer; padding: 10px 0; color: var(--accent); }
-.flow pre { margin: 0; background: #0f1720; color: #e5edf5; padding: 14px; border-radius: 8px; overflow: auto; max-height: 24em; font-size: .85rem; }
+section.flow summary { cursor: pointer; padding: 10px 0; color: var(--accent); }
+section.flow pre { margin: 0; background: #0f1720; color: #e5edf5; padding: 14px; border-radius: 8px; overflow: auto; max-height: 24em; font-size: .85rem; }
 .flow-none { margin: 16px 0 0; }
