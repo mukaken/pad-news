@@ -1,0 +1,2 @@
+{% comment %} アクセス解析（Cloudflare Web Analytics）のタグ。全ページの最後に入ります。トークンは _config.yml の cloudflare_analytics_token。空のとき、または手元のプレビュー（production でないビルド）では何も出ません。 {% endcomment %}{% if site.cloudflare_analytics_token and site.cloudflare_analytics_token != "" and jekyll.environment == "production" %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflare_analytics_token }}"}'></script>
+{% endif %}

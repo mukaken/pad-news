@@ -22,6 +22,10 @@ PAD News is a site with short articles, in English, about new versions of Power 
 - Each article ends with links to the official pages it's based on. Check the sources for the exact details.
 - Articles are based on the information that could be confirmed when they were published.
 
+## Visit counts
+
+To see which pages are read most, this site counts visits with Cloudflare Web Analytics. It doesn't use cookies. We only look at totals, such as views per page and which sites visitors come from, and they don't show who you are.
+
 ## Contact
 
 You can send comments, article requests, and corrections from the [contact page]({{ '/en/contact/' | relative_url }}). You don't need a GitHub account.

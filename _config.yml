@@ -33,6 +33,10 @@ webmaster_verifications:
   google: ""
   bing: ""
 
+# アクセス解析（Cloudflare Web Analytics）のトークン。秘密の文字ではなく、公開されるページにそのまま出ます（README の「アクセス解析」）。
+# 空のままなら、どのページにもタグは出ません。
+cloudflare_analytics_token: "7c1d608517ad4ef3a112c1e303bf5d0b"
+
 feed:
   path: feed.xml
 

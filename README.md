@@ -112,6 +112,13 @@ Microsoft の説明文は写さず、自分の言葉で書きます。
 
 検索はブラウザーの中だけで動き、入れた言葉をどこにも送りません。外部のサービスも使っていません。検索ページのアドレスの `#q=` のうしろに言葉が入るので、そのアドレスを人に送ると同じ結果を見せられます。
 
+## アクセス解析
+
+- Cloudflare Web Analytics（無料、Cookie なし）で、ページごとの閲覧数と、どこから来たかを数えています。結果は Cloudflare にサインインして「Web Analytics」で見ます。見られるのは過去6か月分です。
+- タグは `_includes/analytics.html` で、`_layouts/default.html` から全ページに入ります。トークンは `_config.yml` の `cloudflare_analytics_token` です。空にすると、タグは出なくなります。手元のプレビューでも出ません。
+- 読む人への説明は `about.md` と `en/about.md` の「アクセス解析」です。やめるときは、その説明も消します。
+- 広告をブロックする機能を使っている人の閲覧は、数えられないことがあります。
+
 ## お問い合わせのページ
 
 - ページは `contact.md` と `en/contact.md`、送り方の2つの枠は `_includes/contact-ways.html` です。どのページの下からも行けます（`_includes/footer.html`）。
