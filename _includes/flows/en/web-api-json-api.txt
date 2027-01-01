@@ -1,0 +1,8 @@
+# Change this to the address of your API
+SET ApiUrl TO $'''https://api.example.com/items'''
+Web.InvokeWebService.InvokeWebService Url: ApiUrl Method: Web.Method.Get Accept: $'''application/json''' ContentType: $'''application/json''' ConnectionTimeout: 30 FollowRedirection: True ClearCookies: False FailOnErrorStatus: False EncodeRequestBody: True UserAgent: $'''PowerAutomateDesktop''' Encoding: Web.Encoding.AutoDetect AcceptUntrustedCertificates: False TrimRequestBody: True ResponseHeaders=> WebServiceResponseHeaders Response=> WebServiceResponse StatusCode=> StatusCode
+IF StatusCode <> 200 THEN
+    EXIT Code: 1 ErrorMessage: $'''API response: %StatusCode%'''
+END
+Variables.ConvertJsonToCustomObject Json: WebServiceResponse CustomObject=> JsonAsCustomObject
+# Read the values by name after this

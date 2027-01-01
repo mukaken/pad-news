@@ -1,0 +1,4 @@
+# Change this to part of the title of the open tab
+SET TabTitle TO $'''Requests'''
+WebAutomation.LaunchEdge.AttachToEdgeByTitle TargetDesktop: $'''{"DisplayName":"Local Computer","Route":{"ServerType":"Local","ServerAddress":""}}''' TabTitle: TabTitle MatchMode: WebAutomation.MatchMode.Partial AttachTimeout: 10 CommunicationMode: WebAutomation.BrowserCommunicationMethod.Extension BrowserInstance=> Browser
+# Use Browser as the web browser instance in later actions

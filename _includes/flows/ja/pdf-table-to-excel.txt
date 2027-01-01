@@ -1,0 +1,11 @@
+# 元の PDF と、書き込むブック
+SET PdfFile TO $'''C:\受信\価格表.pdf'''
+SET ExcelFile TO $'''C:\報告\価格表.xlsx'''
+# 表の1行目も Excel に入れるため、見出しとして扱わない設定にしています
+Pdf.ExtractTablesFromPDF.ExtractTables PDFFile: PdfFile MultiPageTables: True SetFirstRowAsHeader: False ExtractedPDFTables=> ExtractedPDFTables
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+LOOP FOREACH CurrentItem IN ExtractedPDFTables
+    Excel.GetFirstFreeColumnRow Instance: ExcelInstance FirstFreeColumn=> FirstFreeColumn FirstFreeRow=> FirstFreeRow
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: CurrentItem.DataTable Column: $'''A''' Row: FirstFreeRow
+END
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

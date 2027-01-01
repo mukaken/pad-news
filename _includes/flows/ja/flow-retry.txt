@@ -1,0 +1,17 @@
+# この例では、ファイルができているかを5回まで調べる
+SET TargetFile TO $'''C:\受信\売上.csv'''
+SET Done TO False
+LOOP LoopIndex FROM 1 TO 5 STEP 1
+    IF (File.IfFile.Exists File: TargetFile) THEN
+        SET Done TO True
+        EXIT LOOP
+    END
+    WAIT 30
+END
+IF Done = False THEN
+    EXIT Code: 1 ErrorMessage: $'''5回調べましたが、準備ができていません'''
+END
+# 1つのアクションをやり直す例（3回、5秒おき）
+File.ReadTextFromFile.ReadText File: TargetFile Encoding: File.TextFileEncoding.UTF8 Content=> FileContents
+ON ERROR REPEAT 3 TIMES WAIT 5
+END

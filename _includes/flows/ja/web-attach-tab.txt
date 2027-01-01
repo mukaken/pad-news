@@ -1,0 +1,4 @@
+# 開いているタブのタイトルの一部に変える
+SET TabTitle TO $'''受付一覧'''
+WebAutomation.LaunchEdge.AttachToEdgeByTitle TargetDesktop: $'''{"DisplayName":"Local Computer","Route":{"ServerType":"Local","ServerAddress":""}}''' TabTitle: TabTitle MatchMode: WebAutomation.MatchMode.Partial AttachTimeout: 10 CommunicationMode: WebAutomation.BrowserCommunicationMethod.Extension BrowserInstance=> Browser
+# あとのアクションの「Web ブラウザー インスタンス」に Browser を指定する

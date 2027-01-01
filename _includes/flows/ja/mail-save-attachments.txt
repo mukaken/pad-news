@@ -1,0 +1,12 @@
+# 自分のアドレス、メールのフォルダー、保存先（先に作っておく）
+SET MyAddress TO $'''taro@example.com'''
+SET MailFolder TO $'''受信トレイ'''
+SET SaveFolder TO $'''C:\受信\請求書'''
+Outlook.Launch Instance=> OutlookInstance
+# メールを既読にしない設定。「請求書」は件名で探す文字
+Outlook.RetrieveEmailMessages.RetrieveEmailsAndSaveAttachments Instance: OutlookInstance Account: MyAddress MailFolder: MailFolder EmailsToRetrieve: Outlook.RetrieveMessagesMode.Unread MarkAsRead: False ReadBodyAsHtml: False SubjectContains: $'''請求書''' SaveAttachmentsInto: SaveFolder Messages=> RetrievedEmails
+LOOP FOREACH CurrentItem IN RetrievedEmails
+    # 件名は CurrentItem.Subject、保存したファイルは CurrentItem.Attachments
+    SET MailSubject TO CurrentItem.Subject
+END
+Outlook.Close Instance: OutlookInstance

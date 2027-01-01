@@ -1,0 +1,12 @@
+# 片付けるフォルダーと、退避用のフォルダー（先に作っておく）
+SET SourceFolder TO $'''C:\ログ'''
+SET ArchiveFolder TO $'''C:\ログ退避'''
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> CurrentDateTime
+DateTime.Add DateTime: CurrentDateTime TimeToAdd: -30 TimeUnit: DateTime.TimeUnit.Days ResultedDate=> ResultedDate
+Folder.GetFiles Folder: SourceFolder FileFilter: $'''*.log''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.NoSort SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+LOOP FOREACH CurrentItem IN Files
+    IF CurrentItem.LastModified < ResultedDate THEN
+        # 消さずに、退避用のフォルダーへ移す
+        File.Move Files: CurrentItem Destination: ArchiveFolder IfFileExists: File.IfExists.DoNothing MovedFiles=> MovedFiles
+    END
+END

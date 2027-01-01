@@ -1,0 +1,24 @@
+# The folder and name of the file to wait for
+SET TargetFolder TO $'''C:\Inbox'''
+SET TargetName TO $'''Sales.csv'''
+SET TimedOut TO False
+# Wait up to 60 seconds for the file
+WAIT (File.WaitForFile.Created File: $'''%TargetFolder%\\%TargetName%''') FOR 60
+ON ERROR
+    SET TimedOut TO True
+END
+IF TimedOut = True THEN
+    EXIT Code: 1 ErrorMessage: $'''The file did not appear'''
+END
+# Wait until the size stops changing
+SET LastSize TO -1
+LOOP LoopIndex FROM 1 TO 30 STEP 1
+    Folder.GetFiles Folder: TargetFolder FileFilter: TargetName IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.NoSort SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+    IF Files[0].Size = LastSize THEN
+        IF Files[0].Size > 0 THEN
+            EXIT LOOP
+        END
+    END
+    SET LastSize TO Files[0].Size
+    WAIT 2
+END

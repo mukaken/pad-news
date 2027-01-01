@@ -1,0 +1,9 @@
+# Replace the sample text with your own
+SET SourceText TO $'''Invoice number: INV-0042 Amount: 12,300 yen Phone: 045-000-0000'''
+# Get only what follows "Invoice number"
+Text.ParseText.RegexParseForFirstOccurrence Text: SourceText TextToFind: $'''(?<=Invoice number[：:]\s*)[A-Za-z0-9-]+''' StartingPosition: 0 IgnoreCase: False OccurrencePosition=> Position Match=> Match
+IF Position = -1 THEN
+    Display.ShowMessageDialog.ShowMessage Title: $'''Result''' Message: $'''Not found''' Icon: Display.Icon.Warning Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed
+ELSE
+    Display.ShowMessageDialog.ShowMessage Title: $'''Result''' Message: $'''%Match%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed
+END

@@ -1,0 +1,8 @@
+# The folder to process, and the folder for finished files (create it first)
+SET SourceFolder TO $'''C:\Inbox'''
+SET DoneFolder TO $'''C:\Inbox\Done'''
+Folder.GetFiles Folder: SourceFolder FileFilter: $'''*.pdf''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.NoSort SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+LOOP FOREACH CurrentItem IN Files
+    # Put the work for one file here. Its path is CurrentItem.FullName
+    File.Move Files: CurrentItem Destination: DoneFolder IfFileExists: File.IfExists.DoNothing MovedFiles=> MovedFiles
+END

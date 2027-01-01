@@ -1,0 +1,6 @@
+BLOCK MainWork
+ON BLOCK ERROR all
+    CALL NotifyError
+END
+    # ここに、メインの処理を全部置く
+END

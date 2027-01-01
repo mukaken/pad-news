@@ -1,0 +1,7 @@
+# 先にメモ帳を開いておく。タイトルは自分のアプリに合わせて変える
+SET WindowTitle TO $'''*メモ帳*'''
+UIAutomation.FocusWindow.FocusByTitleClass Title: WindowTitle Class: $''''''
+# 文字は、クリップボードに入れて貼り付ける
+Clipboard.SetText Text: $'''こんにちは'''
+MouseAndKeyboard.SendKeys.FocusAndSendKeys TextToSend: $'''{Control}({V})''' DelayBetweenKeystrokes: 10 SendTextAsHardwareKeys: False
+MouseAndKeyboard.SendKeys.FocusAndSendKeys TextToSend: $'''{Enter}''' DelayBetweenKeystrokes: 10 SendTextAsHardwareKeys: False

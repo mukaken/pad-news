@@ -1,0 +1,13 @@
+# 読み取るブックと、日付と金額のセル
+SET ExcelFile TO $'''C:\報告\売上.xlsx'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadCell Instance: ExcelInstance StartColumn: $'''A''' StartRow: 2 GetCellContentsMode: Excel.GetCellContentsMode.TypedValues CellValue=> DateValue
+Excel.ReadFromExcel.ReadCell Instance: ExcelInstance StartColumn: $'''B''' StartRow: 2 GetCellContentsMode: Excel.GetCellContentsMode.TypedValues CellValue=> AmountValue
+# 画面に見えているとおりの文字でも読み取る
+Excel.ReadFromExcel.ReadCell Instance: ExcelInstance StartColumn: $'''A''' StartRow: 2 GetCellContentsMode: Excel.GetCellContentsMode.PlainText CellValue=> DateAsShown
+Excel.CloseExcel.Close Instance: ExcelInstance
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: DateValue CustomFormat: $'''yyyy/MM/dd''' Result=> FormattedDateTime
+Text.FromNumber Number: AmountValue DecimalPlaces: 0 UseThousandsSeparator: True FormattedNumber=> FormattedNumber
+Display.ShowMessageDialog.ShowMessage Title: $'''結果''' Message: $'''日付: %FormattedDateTime%
+見えているとおりの日付: %DateAsShown%
+金額: %FormattedNumber%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

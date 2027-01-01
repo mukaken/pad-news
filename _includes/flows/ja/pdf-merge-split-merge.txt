@@ -1,0 +1,6 @@
+# 元の PDF があるフォルダーと、まとめた PDF の保存先（別のフォルダー）
+SET SourceFolder TO $'''C:\受信\明細'''
+SET MergedFile TO $'''C:\報告\まとめ.pdf'''
+Folder.GetFiles Folder: SourceFolder FileFilter: $'''*.pdf''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.Name SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+# 同じ名前があれば、番号の付いた別の名前で保存する
+Pdf.MergeFiles PDFFiles: Files MergedPDFPath: MergedFile IfFileExists: Pdf.IfFileExists.AddSequentialSuffix MergedPDF=> MergedPDF

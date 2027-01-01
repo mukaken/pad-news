@@ -1,0 +1,18 @@
+# 自分のアドレス、メールのフォルダー、移す先のフォルダー（先に作っておく）
+SET MyAddress TO $'''taro@example.com'''
+SET MailFolder TO $'''受信トレイ'''
+SET DoneFolder TO $'''受信トレイ\処理済み'''
+Outlook.Launch Instance=> OutlookInstance
+# 件名に「申請」がある未読メールだけを対象にする
+Outlook.RetrieveEmailMessages.RetrieveEmails Instance: OutlookInstance Account: MyAddress MailFolder: MailFolder EmailsToRetrieve: Outlook.RetrieveMessagesMode.Unread MarkAsRead: False ReadBodyAsHtml: False SubjectContains: $'''申請''' Messages=> RetrievedEmails
+LOOP FOREACH CurrentItem IN RetrievedEmails
+    BLOCK OneMail
+    ON BLOCK ERROR all
+    END
+        # ここに、1通分の処理を置く。本文は CurrentItem.Body
+        SET MailText TO CurrentItem.Body
+        # 処理が終わったメールだけを移す
+        Outlook.ProcessEmailMessages.MoveEmails Instance: OutlookInstance Account: MyAddress EmailsToProcess: CurrentItem MailFolder: DoneFolder
+    END
+END
+Outlook.Close Instance: OutlookInstance

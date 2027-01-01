@@ -1,0 +1,19 @@
+# The workbook, and the sheet for the totals (headings in row 1)
+SET ExcelFile TO $'''C:\Reports\Sales.xlsx'''
+SET OutputSheet TO $'''Totals'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> ExcelData
+Variables.RetrieveDataTableColumnIntoList DataTable: ExcelData ColumnNameOrIndex: $'''Owner''' ColumnAsList=> ColumnAsList
+Variables.RemoveDuplicateItemsFromList List: ColumnAsList IgnoreCase: False
+Excel.SetActiveWorksheet.ActivateWorksheetByName Instance: ExcelInstance Name: OutputSheet
+LOOP FOREACH Person IN ColumnAsList
+    Variables.FilterDataTable DataTable: ExcelData FilterParameters: { ^['RULE', 'COLUMN', 'OPERATOR', 'VALUE'], [$'''''', $'''Owner''', $'''Equal''', Person] } MatchCase: True FilteredDataTable=> FilteredDataTable
+    SET Total TO 0
+    LOOP FOREACH Row IN FilteredDataTable
+        Variables.IncreaseVariable Value: Total IncrementValue: Row['Amount']
+    END
+    Excel.GetFirstFreeColumnRow Instance: ExcelInstance FirstFreeColumn=> FirstFreeColumn FirstFreeRow=> FirstFreeRow
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: Person Column: $'''A''' Row: FirstFreeRow
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: Total Column: $'''B''' Row: FirstFreeRow
+END
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

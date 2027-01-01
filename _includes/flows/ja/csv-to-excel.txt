@@ -1,0 +1,8 @@
+# 読み取る CSV と、書き込むブック（1行目に見出し）
+SET CsvFile TO $'''C:\受信\売上.csv'''
+SET ExcelFile TO $'''C:\報告\売上.xlsx'''
+# 文字化けするときは Encoding を「システムの既定値」に変える
+File.ReadFromCSVFile.ReadCSV CSVFile: CsvFile Encoding: File.CSVEncoding.UTF8 TrimFields: True FirstLineContainsColumnNames: True ColumnsSeparator: File.CSVColumnsSeparator.Comma CSVTable=> CSVTable
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: CSVTable Column: $'''A''' Row: 2
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

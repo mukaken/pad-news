@@ -1,0 +1,11 @@
+# The PDF, and the workbook to write to
+SET PdfFile TO $'''C:\Inbox\Price list.pdf'''
+SET ExcelFile TO $'''C:\Reports\Price list.xlsx'''
+# The first row is not treated as headings, so it goes into Excel too
+Pdf.ExtractTablesFromPDF.ExtractTables PDFFile: PdfFile MultiPageTables: True SetFirstRowAsHeader: False ExtractedPDFTables=> ExtractedPDFTables
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+LOOP FOREACH CurrentItem IN ExtractedPDFTables
+    Excel.GetFirstFreeColumnRow Instance: ExcelInstance FirstFreeColumn=> FirstFreeColumn FirstFreeRow=> FirstFreeRow
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: CurrentItem.DataTable Column: $'''A''' Row: FirstFreeRow
+END
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

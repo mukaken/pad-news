@@ -1,0 +1,11 @@
+# An example with Notepad. Change the path, process name, and title for your app
+SET AppPath TO $'''C:\Windows\System32\notepad.exe'''
+SET WindowTitle TO $'''*Notepad*'''
+IF (System.IfProcess.ProcessIsRunning ProcessName: $'''notepad''') THEN
+    UIAutomation.FocusWindow.FocusByTitleClass Title: WindowTitle Class: $''''''
+ELSE
+    System.RunApplication.RunApplicationAndWaitToLoad ApplicationPath: AppPath WindowStyle: System.ProcessWindowStyle.Normal Timeout: 60 ProcessId=> AppProcessId WindowHandle=> WindowHandle
+END
+# Wait up to 30 seconds for the window
+WAIT (UIAutomation.WaitForWindow.ToOpenByTitleClass Title: WindowTitle Class: $'''''' FocusWindow: True) FOR 30
+# Put the typing and button actions after this

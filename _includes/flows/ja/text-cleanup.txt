@@ -1,0 +1,11 @@
+# 元の文字を自分のものに変えて使います
+SET SourceText TO $'''  株式会社 青木商店　　横浜支店  '''
+# 前後の空白を消す
+Text.Trim Text: SourceText TrimOption: Text.TrimOption.Both TrimmedText=> TrimmedText
+# 途中の空白と改行も全部消す
+Text.Replace.ReplaceTextWithRegex Text: SourceText TextToFind: $'''\s+''' ReplaceWith: $'''%""%''' ActivateEscapeSequences: False IgnoreCase: False Result=> NoSpaces
+# 続いた空白を1つにする
+Text.Replace.ReplaceTextWithRegex Text: TrimmedText TextToFind: $'''[ \u3000]+''' ReplaceWith: $'''%" "%''' ActivateEscapeSequences: False IgnoreCase: False Result=> SingleSpaces
+Display.ShowMessageDialog.ShowMessage Title: $'''結果''' Message: $'''前後だけ: [%TrimmedText%]
+全部: [%NoSpaces%]
+1つにまとめる: [%SingleSpaces%]''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

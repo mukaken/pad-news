@@ -1,0 +1,14 @@
+# 読み取る PDF
+SET PdfFile TO $'''C:\受信\請求書.pdf'''
+Pdf.ExtractTextFromPDF.ExtractTextFromPage PDFFile: PdfFile PageNumber: 1 DetectLayout: False ExtractedText=> ExtractedPDFText
+# 探す形は、取り出した文字の並びを見て直す
+Text.ParseText.RegexParseForFirstOccurrence Text: ExtractedPDFText TextToFind: $'''(?<=請求番号[：:]\s*)\S+''' StartingPosition: 0 IgnoreCase: False OccurrencePosition=> InvoiceNoPos Match=> InvoiceNo
+Text.ParseText.RegexParseForFirstOccurrence Text: ExtractedPDFText TextToFind: $'''(?<=請求日[：:]?\s*)[0-9]{4}年[0-9]{1,2}月[0-9]{1,2}日''' StartingPosition: 0 IgnoreCase: False OccurrencePosition=> InvoiceDatePos Match=> InvoiceDate
+Text.ParseText.RegexParseForFirstOccurrence Text: ExtractedPDFText TextToFind: $'''(?<=ご請求金額[：:]?\s*[¥￥]?\s*)[0-9,]+''' StartingPosition: 0 IgnoreCase: False OccurrencePosition=> AmountPos Match=> Amount
+IF InvoiceNoPos = -1 OR InvoiceDatePos = -1 OR AmountPos = -1 THEN
+    Display.ShowMessageDialog.ShowMessage Title: $'''要確認''' Message: $'''見つからない項目があります''' Icon: Display.Icon.Warning Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed
+ELSE
+    Display.ShowMessageDialog.ShowMessage Title: $'''結果''' Message: $'''%InvoiceNo%
+%InvoiceDate%
+%Amount%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed
+END

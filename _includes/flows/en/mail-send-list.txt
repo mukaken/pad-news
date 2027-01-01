@@ -1,0 +1,18 @@
+# The address list, and your own address
+SET ExcelFile TO $'''C:\Reports\Addresses.xlsx'''
+SET MyAddress TO $'''taro@example.com'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.PlainText FirstLineIsHeader: True RangeValue=> ExcelData
+Excel.CloseExcel.Close Instance: ExcelInstance
+Outlook.Launch Instance=> OutlookInstance
+LOOP FOREACH CurrentItem IN ExcelData
+    # Skip the row if its attachment is missing
+    IF (File.IfFile.DoesNotExist File: CurrentItem['Attachment']) THEN
+        NEXT LOOP
+    END
+    # Save as a draft without sending
+    Outlook.SendEmailThroughOutlook.SendEmail Instance: OutlookInstance Account: MyAddress SendTo: CurrentItem['Email'] Subject: $'''Information for you''' Body: $'''Dear %CurrentItem['Name']%,
+
+Please find the document attached.''' IsBodyHtml: False IsDraft: True Attachments: CurrentItem['Attachment']
+END
+Outlook.Close Instance: OutlookInstance

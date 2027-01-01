@@ -1,0 +1,18 @@
+# Your address, the mail folder, and the folder to move to (create it first)
+SET MyAddress TO $'''taro@example.com'''
+SET MailFolder TO $'''Inbox'''
+SET DoneFolder TO $'''Inbox\Processed'''
+Outlook.Launch Instance=> OutlookInstance
+# Only unread emails with Request in the subject
+Outlook.RetrieveEmailMessages.RetrieveEmails Instance: OutlookInstance Account: MyAddress MailFolder: MailFolder EmailsToRetrieve: Outlook.RetrieveMessagesMode.Unread MarkAsRead: False ReadBodyAsHtml: False SubjectContains: $'''Request''' Messages=> RetrievedEmails
+LOOP FOREACH CurrentItem IN RetrievedEmails
+    BLOCK OneMail
+    ON BLOCK ERROR all
+    END
+        # Put the work for one email here. The text is in CurrentItem.Body
+        SET MailText TO CurrentItem.Body
+        # Move the email only after the work is finished
+        Outlook.ProcessEmailMessages.MoveEmails Instance: OutlookInstance Account: MyAddress EmailsToProcess: CurrentItem MailFolder: DoneFolder
+    END
+END
+Outlook.Close Instance: OutlookInstance

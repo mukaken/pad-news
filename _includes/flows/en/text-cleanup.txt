@@ -1,0 +1,11 @@
+# Replace the sample text with your own
+SET SourceText TO $'''  Contoso   Ltd.    Seattle office  '''
+# Remove spaces at both ends
+Text.Trim Text: SourceText TrimOption: Text.TrimOption.Both TrimmedText=> TrimmedText
+# Remove every space and line break
+Text.Replace.ReplaceTextWithRegex Text: SourceText TextToFind: $'''\s+''' ReplaceWith: $'''%""%''' ActivateEscapeSequences: False IgnoreCase: False Result=> NoSpaces
+# Turn repeated spaces into one
+Text.Replace.ReplaceTextWithRegex Text: TrimmedText TextToFind: $'''[ \u3000]+''' ReplaceWith: $'''%" "%''' ActivateEscapeSequences: False IgnoreCase: False Result=> SingleSpaces
+Display.ShowMessageDialog.ShowMessage Title: $'''Results''' Message: $'''Ends only: [%TrimmedText%]
+All: [%NoSpaces%]
+One space: [%SingleSpaces%]''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

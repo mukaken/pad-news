@@ -1,0 +1,17 @@
+# 対象のブックと、「状態」の列
+SET ExcelFile TO $'''C:\報告\受付一覧.xlsx'''
+SET StatusColumn TO $'''F'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> ExcelData
+# 1 は見出しの行の番号
+SET RowNumber TO 1
+LOOP FOREACH CurrentItem IN ExcelData
+    Variables.IncreaseVariable Value: RowNumber IncrementValue: 1
+    IF CurrentItem['状態'] = $'''済''' THEN
+        NEXT LOOP
+    END
+    # ここに、1行分の処理を置く
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: $'''済''' Column: StatusColumn Row: RowNumber
+    Excel.SaveExcel.Save Instance: ExcelInstance
+END
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

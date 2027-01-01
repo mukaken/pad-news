@@ -1,0 +1,14 @@
+# The page to open, and the text to wait for
+SET PageUrl TO $'''https://www.example.com/'''
+SET WaitText TO $'''Example Domain'''
+SET TimedOut TO False
+WebAutomation.LaunchEdge.LaunchEdge Url: PageUrl WindowState: WebAutomation.BrowserWindowState.Normal ClearCache: False ClearCookies: False WaitForPageToLoadTimeout: 60 Timeout: 60 BrowserInstance=> Browser
+# Wait up to 30 seconds for the text
+WAIT (WebAutomation.WaitForWebPageContent.WebPageToContainText BrowserInstance: Browser Text: WaitText) FOR 30
+ON ERROR
+    SET TimedOut TO True
+END
+IF TimedOut = True THEN
+    EXIT Code: 1 ErrorMessage: $'''The text did not appear on the page'''
+END
+# Put the next actions after this

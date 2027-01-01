@@ -1,0 +1,6 @@
+# 読み取る画像のファイル
+SET ImageFile TO $'''C:\画像\画面.png'''
+OCR.ExtractTextWithOCR.ExtractTextFromFileWithWindowsOcr ImageFile: ImageFile WindowsOcrLanguage: OCR.WindowsOcrLanguage.Japanese ImageWidthMultiplier: 2 ImageHeightMultiplier: 2 OcrText=> OcrText
+# 余分な空白を1つにまとめる
+Text.Replace.ReplaceTextWithRegex Text: OcrText TextToFind: $'''[ \u3000]+''' ReplaceWith: $'''%" "%''' ActivateEscapeSequences: False IgnoreCase: False Result=> Replaced
+Display.ShowMessageDialog.ShowMessage Title: $'''読み取った文字''' Message: $'''%Replaced%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

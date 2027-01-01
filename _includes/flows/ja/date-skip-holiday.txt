@@ -1,0 +1,18 @@
+# 休日の一覧（1行に1日、2027/01/01 の形、UTF-8）の場所
+SET HolidayFile TO $'''C:\設定\休日.txt'''
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> CurrentDateTime
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: CurrentDateTime CustomFormat: $'''yyyy/MM/dd''' Result=> FormattedDateTime
+# 曜日の値は、先に一度表示して確かめます
+SWITCH CurrentDateTime.DayOfWeek
+    CASE = $'''Saturday'''
+        EXIT Code: 0
+    CASE = $'''Sunday'''
+        EXIT Code: 0
+END
+File.ReadTextFromFile.ReadTextAsList File: HolidayFile Encoding: File.TextFileEncoding.UTF8 Contents=> FileContents
+LOOP FOREACH CurrentItem IN FileContents
+    IF CurrentItem = FormattedDateTime THEN
+        EXIT Code: 0
+    END
+END
+# ここに、平日だけ動かす処理を置く

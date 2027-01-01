@@ -1,0 +1,21 @@
+# The workbook, and the column for the results
+SET ExcelFile TO $'''C:\Reports\Requests.xlsx'''
+SET ResultColumn TO $'''F'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> ExcelData
+# 1 is the row number of the headings
+SET RowNumber TO 1
+LOOP FOREACH CurrentItem IN ExcelData
+    Variables.IncreaseVariable Value: RowNumber IncrementValue: 1
+    SET Result TO $'''Done'''
+    BLOCK OneRow
+    ON BLOCK ERROR all
+        SET Result TO $'''Error'''
+    END
+        # Put all the work for one row here. The next line is an example
+        Text.ToNumber Text: CurrentItem['Amount'] Number=> TextAsNumber
+    END
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: Result Column: ResultColumn Row: RowNumber
+    Excel.SaveExcel.Save Instance: ExcelInstance
+END
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

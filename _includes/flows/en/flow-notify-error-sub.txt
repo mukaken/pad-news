@@ -1,0 +1,23 @@
+ERROR => LastError
+# Change this to your own email address
+SET MyAddress TO $'''taro@example.com'''
+SET ScreenshotFailed TO False
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> CurrentDateTime
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: CurrentDateTime CustomFormat: $'''yyyyMMdd_HHmmss''' Result=> FormattedDateTime
+# Create the C:\Logs folder first
+SET ImageFile TO $'''C:\Logs\error_%FormattedDateTime%.png'''
+Workstation.TakeScreenshot.TakeScreenshotAndSaveToFile File: ImageFile ImageFormat: System.ImageFormat.Png
+ON ERROR
+    SET ScreenshotFailed TO True
+END
+SET MailBody TO $'''Where: %LastError.SubflowName%, line %LastError.ActionIndex%
+Action: %LastError.ActionName%
+Details: %LastError.Message%'''
+Outlook.Launch Instance=> OutlookInstance
+# Saved as a draft at first. Turn off "Save as draft" after you check it
+IF (File.IfFile.Exists File: ImageFile) THEN
+    Outlook.SendEmailThroughOutlook.SendEmail Instance: OutlookInstance Account: MyAddress SendTo: MyAddress Subject: $'''The flow stopped''' Body: MailBody IsBodyHtml: False IsDraft: True Attachments: ImageFile
+ELSE
+    Outlook.SendEmailThroughOutlook.SendEmail Instance: OutlookInstance Account: MyAddress SendTo: MyAddress Subject: $'''The flow stopped''' Body: MailBody IsBodyHtml: False IsDraft: True
+END
+EXIT Code: 1 ErrorMessage: $'''%LastError.Message%'''

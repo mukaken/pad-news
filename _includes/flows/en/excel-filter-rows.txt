@@ -1,0 +1,13 @@
+# The workbook
+SET ExcelFile TO $'''C:\Reports\Requests.xlsx'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> ExcelData
+# Keep only the rows where Status is Open
+Variables.FilterDataTable DataTable: ExcelData FilterParameters: { ^['RULE', 'COLUMN', 'OPERATOR', 'VALUE'], [$'''''', $'''Status''', $'''Equal''', $'''Open'''] } MatchCase: True FilteredDataTable=> FilteredDataTable
+# Write the rows to a new sheet
+Excel.AddWorksheet Instance: ExcelInstance Name: $'''Open''' WorksheetPosition: Excel.WorksheetPosition.Last
+Excel.SetActiveWorksheet.ActivateWorksheetByName Instance: ExcelInstance Name: $'''Open'''
+# Change the headings to match the columns in your table
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: { ['Date', 'Client', 'Amount', 'Status'] } Column: $'''A''' Row: 1
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: FilteredDataTable Column: $'''A''' Row: 2
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

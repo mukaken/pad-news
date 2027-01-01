@@ -1,0 +1,5 @@
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> LogNow
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: LogNow CustomFormat: $'''yyyy-MM-dd HH:mm:ss''' Result=> LogTime
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: LogNow CustomFormat: $'''yyyyMMdd''' Result=> LogDate
+# C:\ログ のフォルダーは、先に作っておく
+File.WriteText File: $'''C:\ログ\売上取込_%LogDate%.txt''' TextToWrite: $'''%LogTime% %LogMessage%''' AppendNewLine: True IfFileExists: File.IfFileExists.Append Encoding: File.FileEncoding.UTF8

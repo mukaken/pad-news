@@ -1,0 +1,5 @@
+SET LogMessage TO $'''開始'''
+CALL WriteLog
+# ここに処理を置く
+SET LogMessage TO $'''終了'''
+CALL WriteLog

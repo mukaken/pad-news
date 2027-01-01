@@ -1,0 +1,17 @@
+# The summary workbook (headings in row 1), and the folder with the source workbooks
+SET SummaryFile TO $'''C:\Reports\Summary.xlsx'''
+SET SourceFolder TO $'''C:\Reports\Branches'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: SummaryFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> SummaryExcel
+Folder.GetFiles Folder: SourceFolder FileFilter: $'''*.xlsx''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.NoSort SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+LOOP FOREACH CurrentItem IN Files
+    # Skip the temporary files that Excel makes
+    IF StartsWith(CurrentItem.Name, $'''~$''', False) THEN
+        NEXT LOOP
+    END
+    Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: CurrentItem.FullName UseMachineLocale: False Visible: True ReadOnly: True Instance=> SourceExcel
+    Excel.ReadFromExcel.ReadAllCells Instance: SourceExcel GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> ExcelData
+    Excel.CloseExcel.Close Instance: SourceExcel
+    Excel.GetFirstFreeColumnRow Instance: SummaryExcel FirstFreeColumn=> FirstFreeColumn FirstFreeRow=> FirstFreeRow
+    Excel.WriteToExcel.WriteCell Instance: SummaryExcel Value: ExcelData Column: $'''A''' Row: FirstFreeRow
+END
+Excel.CloseExcel.CloseAndSave Instance: SummaryExcel

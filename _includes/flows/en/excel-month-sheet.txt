@@ -1,0 +1,21 @@
+# The workbook, and the name of the template sheet
+SET ExcelFile TO $'''C:\Reports\Monthly.xlsx'''
+SET TemplateSheet TO $'''Template'''
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> CurrentDateTime
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: CurrentDateTime CustomFormat: $'''yyyy-MM''' Result=> FormattedDateTime
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.GetAllWorksheets Instance: ExcelInstance Worksheets=> SheetNames
+# Check whether this month's sheet already exists
+SET Found TO False
+LOOP FOREACH CurrentItem IN SheetNames
+    IF CurrentItem = FormattedDateTime THEN
+        SET Found TO True
+        EXIT LOOP
+    END
+END
+IF Found = False THEN
+    Excel.CopyExcelWorksheet.CopyWorksheetWithName SourceInstance: ExcelInstance SourceWorksheetName: TemplateSheet TargetInstance: ExcelInstance TargetWorksheetName: FormattedDateTime PasteWorksheetPosition: Excel.WorksheetPosition.Last
+    Excel.SetActiveWorksheet.ActivateWorksheetByName Instance: ExcelInstance Name: FormattedDateTime
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: FormattedDateTime Column: $'''A''' Row: 1
+END
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

@@ -1,0 +1,19 @@
+# 対象のブックと、結果を書くシート（1行目に見出し）
+SET ExcelFile TO $'''C:\報告\売上.xlsx'''
+SET OutputSheet TO $'''集計'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> ExcelData
+Variables.RetrieveDataTableColumnIntoList DataTable: ExcelData ColumnNameOrIndex: $'''担当者''' ColumnAsList=> ColumnAsList
+Variables.RemoveDuplicateItemsFromList List: ColumnAsList IgnoreCase: False
+Excel.SetActiveWorksheet.ActivateWorksheetByName Instance: ExcelInstance Name: OutputSheet
+LOOP FOREACH Person IN ColumnAsList
+    Variables.FilterDataTable DataTable: ExcelData FilterParameters: { ^['RULE', 'COLUMN', 'OPERATOR', 'VALUE'], [$'''''', $'''担当者''', $'''Equal''', Person] } MatchCase: True FilteredDataTable=> FilteredDataTable
+    SET Total TO 0
+    LOOP FOREACH Row IN FilteredDataTable
+        Variables.IncreaseVariable Value: Total IncrementValue: Row['金額']
+    END
+    Excel.GetFirstFreeColumnRow Instance: ExcelInstance FirstFreeColumn=> FirstFreeColumn FirstFreeRow=> FirstFreeRow
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: Person Column: $'''A''' Row: FirstFreeRow
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: Total Column: $'''B''' Row: FirstFreeRow
+END
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

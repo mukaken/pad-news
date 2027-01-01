@@ -1,0 +1,5 @@
+# 元の PDF、残すページ、新しい PDF の保存先
+SET SourceFile TO $'''C:\受信\明細.pdf'''
+SET Pages TO $'''1,3'''
+SET NewFile TO $'''C:\報告\抜き出し.pdf'''
+Pdf.ExtractPages PDFFile: SourceFile PageSelection: Pages ExtractedPDFPath: NewFile IfFileExists: Pdf.IfFileExists.AddSequentialSuffix ExtractedPDFFile=> ExtractedPDF

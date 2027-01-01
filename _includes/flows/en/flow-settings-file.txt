@@ -1,0 +1,10 @@
+# The settings file (the JSON in this recipe, saved as UTF-8)
+SET SettingsFile TO $'''C:\Settings\Settings.json'''
+File.ReadTextFromFile.ReadText File: SettingsFile Encoding: File.TextFileEncoding.UTF8 Content=> FileContents
+Variables.ConvertJsonToCustomObject Json: FileContents CustomObject=> JsonAsCustomObject
+SET SaveFolder TO JsonAsCustomObject['Save folder']
+# Catch mistakes in the settings at the start
+IF (Folder.IfFolderExists.DoesNotExist Path: SaveFolder) THEN
+    EXIT Code: 1 ErrorMessage: $'''Folder not found: %SaveFolder%'''
+END
+# Use SaveFolder in the rest of the flow

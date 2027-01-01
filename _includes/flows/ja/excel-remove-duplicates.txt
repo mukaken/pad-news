@@ -1,0 +1,12 @@
+# 対象のブックと、書き出すシートの名前
+SET ExcelFile TO $'''C:\報告\名簿.xlsx'''
+SET OutputSheet TO $'''重複なし'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: False RangeValue=> ExcelData
+# 行全体が同じものを消す（見出しの行も1行として残る）
+Variables.DeleteDuplicateRowsFromDataTable DataTable: ExcelData
+# 元の表は変えず、新しいシートに書き出す
+Excel.AddWorksheet Instance: ExcelInstance Name: OutputSheet WorksheetPosition: Excel.WorksheetPosition.Last
+Excel.SetActiveWorksheet.ActivateWorksheetByName Instance: ExcelInstance Name: OutputSheet
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: ExcelData Column: $'''A''' Row: 1
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

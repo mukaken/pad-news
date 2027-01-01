@@ -1,0 +1,13 @@
+# The workbook, and the cells with a date and an amount
+SET ExcelFile TO $'''C:\Reports\Sales.xlsx'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadCell Instance: ExcelInstance StartColumn: $'''A''' StartRow: 2 GetCellContentsMode: Excel.GetCellContentsMode.TypedValues CellValue=> DateValue
+Excel.ReadFromExcel.ReadCell Instance: ExcelInstance StartColumn: $'''B''' StartRow: 2 GetCellContentsMode: Excel.GetCellContentsMode.TypedValues CellValue=> AmountValue
+# Also read the text exactly as it is shown
+Excel.ReadFromExcel.ReadCell Instance: ExcelInstance StartColumn: $'''A''' StartRow: 2 GetCellContentsMode: Excel.GetCellContentsMode.PlainText CellValue=> DateAsShown
+Excel.CloseExcel.Close Instance: ExcelInstance
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: DateValue CustomFormat: $'''yyyy/MM/dd''' Result=> FormattedDateTime
+Text.FromNumber Number: AmountValue DecimalPlaces: 0 UseThousandsSeparator: True FormattedNumber=> FormattedNumber
+Display.ShowMessageDialog.ShowMessage Title: $'''Results''' Message: $'''Date: %FormattedDateTime%
+Date as shown: %DateAsShown%
+Amount: %FormattedNumber%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

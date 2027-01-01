@@ -1,0 +1,11 @@
+# 追記するブックと、書き込む値
+SET ExcelFile TO $'''C:\報告\記録.xlsx'''
+SET Name TO $'''青木商店'''
+SET Amount TO 12300
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateOnly CurrentDateTime=> CurrentDateTime
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: CurrentDateTime CustomFormat: $'''yyyy-MM-dd''' Result=> FormattedDateTime
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.GetFirstFreeColumnRow Instance: ExcelInstance FirstFreeColumn=> FirstFreeColumn FirstFreeRow=> FirstFreeRow
+# 日付、名前、金額を A列から横に書く
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: { [FormattedDateTime, Name, Amount] } Column: $'''A''' Row: FirstFreeRow
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

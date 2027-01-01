@@ -1,0 +1,7 @@
+# Open Notepad first. Change the title to match your own app
+SET WindowTitle TO $'''*Notepad*'''
+UIAutomation.FocusWindow.FocusByTitleClass Title: WindowTitle Class: $''''''
+# Put the text on the clipboard, then paste it
+Clipboard.SetText Text: $'''Hello'''
+MouseAndKeyboard.SendKeys.FocusAndSendKeys TextToSend: $'''{Control}({V})''' DelayBetweenKeystrokes: 10 SendTextAsHardwareKeys: False
+MouseAndKeyboard.SendKeys.FocusAndSendKeys TextToSend: $'''{Enter}''' DelayBetweenKeystrokes: 10 SendTextAsHardwareKeys: False

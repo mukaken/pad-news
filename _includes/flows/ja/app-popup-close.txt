@@ -1,0 +1,7 @@
+# 閉じてよい画面のタイトルに変える。ほかの画面に当てはまらない名前にする
+SET PopupTitle TO $'''更新の確認*'''
+# 画面が出るかもしれない操作のあとに置く
+WAIT 2
+IF (UIAutomation.IfWindow.IsOpenByTitleClass Title: PopupTitle Class: $'''''' InstantCheck: False) THEN
+    UIAutomation.CloseWindow.CloseByTitleClass Title: PopupTitle Class: $''''''
+END

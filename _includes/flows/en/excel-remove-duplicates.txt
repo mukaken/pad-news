@@ -1,0 +1,12 @@
+# The workbook, and the name of the sheet to write to
+SET ExcelFile TO $'''C:\Reports\Members.xlsx'''
+SET OutputSheet TO $'''No duplicates'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: False RangeValue=> ExcelData
+# Remove rows that are the same in every column (the heading row stays as a row)
+Variables.DeleteDuplicateRowsFromDataTable DataTable: ExcelData
+# Write to a new sheet and leave the original table as it is
+Excel.AddWorksheet Instance: ExcelInstance Name: OutputSheet WorksheetPosition: Excel.WorksheetPosition.Last
+Excel.SetActiveWorksheet.ActivateWorksheetByName Instance: ExcelInstance Name: OutputSheet
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: ExcelData Column: $'''A''' Row: 1
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

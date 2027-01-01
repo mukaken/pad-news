@@ -1,0 +1,16 @@
+# The folder to sort, and the parent folder for the results (create it first)
+SET SourceFolder TO $'''C:\Inbox'''
+SET ClientFolder TO $'''C:\Clients'''
+Folder.GetFiles Folder: SourceFolder FileFilter: $'''*.pdf''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.NoSort SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+LOOP FOREACH CurrentItem IN Files
+    # Split names like Contoso_20261225 at the _
+    Text.SplitText.SplitWithDelimiter Text: CurrentItem.NameWithoutExtension CustomDelimiter: $'''_''' IsRegEx: False Result=> TextList
+    # Skip names that do not follow the pattern
+    IF TextList.Count <> 2 THEN
+        NEXT LOOP
+    END
+    IF (Folder.IfFolderExists.DoesNotExist Path: $'''%ClientFolder%\\%TextList[0]%''') THEN
+        Folder.Create FolderPath: ClientFolder FolderName: TextList[0] Folder=> NewFolder
+    END
+    File.Move Files: CurrentItem Destination: $'''%ClientFolder%\\%TextList[0]%''' IfFileExists: File.IfExists.DoNothing MovedFiles=> MovedFiles
+END

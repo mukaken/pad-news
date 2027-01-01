@@ -1,0 +1,16 @@
+# 宛先の一覧、Word のひな形、保存先のフォルダー（先に作っておく）
+SET ExcelFile TO $'''C:\案内\宛先一覧.xlsx'''
+SET TemplateFile TO $'''C:\案内\ひな形.docx'''
+SET SaveFolder TO $'''C:\案内\完成'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.PlainText FirstLineIsHeader: True RangeValue=> ExcelData
+Excel.CloseExcel.Close Instance: ExcelInstance
+LOOP FOREACH CurrentItem IN ExcelData
+    Word.LaunchWord.LaunchAndOpen Path: TemplateFile Visible: True ReadOnly: False Instance=> WordInstance
+    Word.FindAndReplaceWord.FindAndReplaceAllWithoutWildcards Instance: WordInstance TextToFind: $'''【会社名】''' TextToReplaceWith: CurrentItem['会社名'] MatchCase: False MatchEntireWord: False
+    Word.FindAndReplaceWord.FindAndReplaceAllWithoutWildcards Instance: WordInstance TextToFind: $'''【氏名】''' TextToReplaceWith: CurrentItem['氏名'] MatchCase: False MatchEntireWord: False
+    Word.FindAndReplaceWord.FindAndReplaceAllWithoutWildcards Instance: WordInstance TextToFind: $'''【金額】''' TextToReplaceWith: CurrentItem['金額'] MatchCase: False MatchEntireWord: False
+    # ひな形は変えず、別の名前で保存する
+    Word.SaveWord.SaveAs Instance: WordInstance DocumentFormat: Word.WordFormat.FromExtension DocumentPath: $'''%SaveFolder%\\%CurrentItem['氏名']%.docx'''
+    Word.CloseWord.Close Instance: WordInstance
+END

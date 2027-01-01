@@ -11,6 +11,7 @@ layout: default
     {% if page.version %}<p class="post-version">{% if page.lang == 'en' %}Version{% else %}バージョン{% endif %} {{ page.version }}</p>{% endif %}
     {% assign sum = page.summary | default: page.description %}{% if sum %}<p class="post-summary">{{ sum }}</p>{% endif %}{% include plan-box.html %}
   </header>
+  {% if page.collection == 'recipes' or page.collection == 'en_recipes' %}{% include copy-flow.html %}{% endif %}
   <div class="post-body">
     {{ content }}
   </div>

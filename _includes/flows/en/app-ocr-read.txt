@@ -1,0 +1,6 @@
+# The image to read
+SET ImageFile TO $'''C:\Images\Screen.png'''
+OCR.ExtractTextWithOCR.ExtractTextFromFileWithWindowsOcr ImageFile: ImageFile WindowsOcrLanguage: OCR.WindowsOcrLanguage.English ImageWidthMultiplier: 2 ImageHeightMultiplier: 2 OcrText=> OcrText
+# Turn repeated spaces into one
+Text.Replace.ReplaceTextWithRegex Text: OcrText TextToFind: $'''[ \u3000]+''' ReplaceWith: $'''%" "%''' ActivateEscapeSequences: False IgnoreCase: False Result=> Replaced
+Display.ShowMessageDialog.ShowMessage Title: $'''Text found''' Message: $'''%Replaced%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

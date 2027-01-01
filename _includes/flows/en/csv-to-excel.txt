@@ -1,0 +1,8 @@
+# The CSV to read, and the workbook to write to (headings in row 1)
+SET CsvFile TO $'''C:\Inbox\Sales.csv'''
+SET ExcelFile TO $'''C:\Reports\Sales.xlsx'''
+# If the text is garbled, change Encoding to System default
+File.ReadFromCSVFile.ReadCSV CSVFile: CsvFile Encoding: File.CSVEncoding.UTF8 TrimFields: True FirstLineContainsColumnNames: True ColumnsSeparator: File.CSVColumnsSeparator.Comma CSVTable=> CSVTable
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: CSVTable Column: $'''A''' Row: 2
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

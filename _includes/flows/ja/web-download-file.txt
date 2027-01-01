@@ -1,0 +1,4 @@
+# ファイルのアドレスと、保存先のフォルダー（先に作っておく）
+SET FileUrl TO $'''https://www.example.com/files/report.csv'''
+SET SaveFolder TO $'''C:\受信'''
+Web.DownloadFromWeb.DownloadToFolder Url: FileUrl DestinationFolder: SaveFolder ConnectionTimeout: 30 FollowRedirection: True ClearCookies: False UserAgent: $'''PowerAutomateDesktop''' Encoding: Web.Encoding.AutoDetect AcceptUntrustedCertificates: False DownloadedFile=> DownloadedFile

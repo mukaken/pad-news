@@ -1,0 +1,8 @@
+# 使う API のアドレスに変える
+SET ApiUrl TO $'''https://api.example.com/items'''
+Web.InvokeWebService.InvokeWebService Url: ApiUrl Method: Web.Method.Get Accept: $'''application/json''' ContentType: $'''application/json''' ConnectionTimeout: 30 FollowRedirection: True ClearCookies: False FailOnErrorStatus: False EncodeRequestBody: True UserAgent: $'''PowerAutomateDesktop''' Encoding: Web.Encoding.AutoDetect AcceptUntrustedCertificates: False TrimRequestBody: True ResponseHeaders=> WebServiceResponseHeaders Response=> WebServiceResponse StatusCode=> StatusCode
+IF StatusCode <> 200 THEN
+    EXIT Code: 1 ErrorMessage: $'''API の応答: %StatusCode%'''
+END
+Variables.ConvertJsonToCustomObject Json: WebServiceResponse CustomObject=> JsonAsCustomObject
+# ここから先で、名前を使って値を取り出す

@@ -1,0 +1,5 @@
+# The PDF, the pages to keep, and where to save the new PDF
+SET SourceFile TO $'''C:\Inbox\Statement.pdf'''
+SET Pages TO $'''1,3'''
+SET NewFile TO $'''C:\Reports\Pages.pdf'''
+Pdf.ExtractPages PDFFile: SourceFile PageSelection: Pages ExtractedPDFPath: NewFile IfFileExists: Pdf.IfFileExists.AddSequentialSuffix ExtractedPDFFile=> ExtractedPDF

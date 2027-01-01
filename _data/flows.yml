@@ -1,0 +1,161 @@
+# 逆引きレシピに付ける、コピーして PAD に貼れるフロー。
+# キーはレシピのファイル名。フローの本文は _includes/flows/ja/ と _includes/flows/en/ の <id>.txt。
+# parts: 貼る順番。1つだけなら書かなくてよい（id はレシピ名と同じ）。
+# note_ja / note_en: レシピの手順と違うところや、先に用意するもの。
+# none: true なら「コピー用のフローはありません」と理由を出す。
+# checked: 貼り付けを確かめた PAD のバージョン。確かめていないものには書かない。
+
+app-keyboard:
+  note_ja: "メモ帳の例です。メモ帳を開いてから動かします。貼り付けた文字が、メモ帳に入力されます。"
+  note_en: "This example uses Notepad. Open Notepad before you run it. The flow pastes text into it."
+app-launch-wait:
+  note_ja: "メモ帳の例で、画面が出るまで待つところまでです。入力欄やボタンは自分の画面で選ぶ必要があるので、手順の4と5は入っていません。"
+  note_en: "This example uses Notepad and covers waiting for the window. Steps 4 and 5 aren't included, because you need to capture the fields and buttons of your own app."
+app-ocr-read:
+  note_ja: "画像のファイルを読む形です。"
+  note_en: "This version reads an image file."
+app-popup-close:
+  note_ja: "「出る場所が決まっているとき」の形です。ボタンを押す代わりに、タイトルで見つけた画面を閉じます。タイトルは、閉じてよい画面だけに当てはまるものにしてください。"
+  note_en: "This covers the case where you know when the box appears. Instead of pressing a button, it closes the window it finds by title, so use a title that matches only the box you can safely close."
+csv-to-excel:
+  note_ja: "書き込む先のブックの2行目から下を書き換えて、保存します。先にコピーで試してください。"
+  note_en: "This writes over the workbook from row 2 down and saves it. Try it on a copy first."
+date-from-text: {}
+date-month-range: {}
+date-skip-holiday:
+  note_ja: "休日の一覧のファイルを、先に作っておきます。曜日の値は、手順のとおり、お使いの PC で確かめてから使います。"
+  note_en: "Create the holiday list file first. Check how the day of the week is written on your PC, as the recipe explains."
+excel-append-row:
+  note_ja: "ブックに1行足して、保存します。"
+  note_en: "This adds one row to the workbook and saves it."
+excel-date-format:
+  note_ja: "A2 に日付、B2 に金額が入っているブックで試す形です。"
+  note_en: "This expects a date in A2 and an amount in B2."
+excel-filter-rows:
+  note_ja: "「未処理」という新しいシートを作って、保存します。"
+  note_en: "This adds a new sheet named Open and saves the workbook."
+excel-lookup:
+  note_ja: "「結果」シートの2行目から下を書き換えて、保存します。シートと見出しは先に用意します。"
+  note_en: "This writes over the Result sheet from row 2 down and saves the workbook. Create the sheet and its headings first."
+excel-loop-rows:
+  note_ja: "1行ずつ名前を表示します。「キャンセル」で終わります。ブックは読み取るだけで、変えません。"
+  note_en: "This shows one name at a time. Select Cancel to stop. The workbook is only read, not changed."
+excel-merge-files:
+  note_ja: "まとめ用のブックに行を足して、保存します。元のブックは読み取るだけです。"
+  note_en: "This adds rows to the summary workbook and saves it. The source workbooks are only read."
+excel-month-sheet:
+  note_ja: "今月のシートがないときだけ、シートを足して保存します。"
+  note_en: "This adds a sheet only when this month's sheet doesn't exist yet, and saves the workbook."
+excel-remove-duplicates:
+  note_ja: "「行全体が同じものを消す」の形です。手順と違い、元の表は消さずに、「重複なし」という新しいシートに書き出します。"
+  note_en: "This removes rows that are the same in every column. Unlike the steps, it leaves the original table alone and writes the result to a new sheet named No duplicates."
+excel-sum-group:
+  note_ja: "「集計」シートに行を足して、保存します。シートと見出しは先に用意します。"
+  note_en: "This adds rows to the Totals sheet and saves the workbook. Create the sheet and its headings first."
+excel-to-pdf:
+  note_ja: "同じ名前の PDF がもうあるときは、上書きせずに止まります。"
+  note_en: "If a PDF with the same name already exists, the flow stops instead of replacing it."
+excel-write-status:
+  note_ja: "F 列に「済」を書いて、保存します。列は自分の表に合わせて変えます。"
+  note_en: "This writes Done in column F and saves the workbook. Change the column to match your table."
+file-add-date:
+  note_ja: "「今あるファイルに日付を足す」の形です。ファイルの名前が変わります。"
+  note_en: "This covers adding the date to an existing file. The file is renamed."
+file-delete-old:
+  note_ja: "ファイルは消さずに、退避用のフォルダーへ移します。"
+  note_en: "Files aren't deleted. They're moved to another folder."
+file-latest:
+  note_ja: "見つけたファイルの場所を表示するだけです。"
+  note_en: "This only shows the path of the file it finds."
+file-loop-folder:
+  note_ja: "PDF を、処理済みのフォルダーへ移します。"
+  note_en: "This moves the PDFs to the folder for finished files."
+file-sort-folder:
+  note_ja: "PDF を、取引先ごとのフォルダーへ移します。名前の決まりに合わないファイルは、そのまま残します。"
+  note_en: "This moves the PDFs into a folder for each client. Files that don't follow the naming pattern stay where they are."
+file-wait: {}
+flow-ask-user:
+  note_ja: "「一覧から選んでもらう」の形です。"
+  note_en: "This covers choosing from a list."
+flow-child:
+  none: true
+  note_ja: "呼び出すフローと入出力変数は、貼り付けでは作れないためです。"
+  note_en: "Pasting can't create the other flow or its input and output variables."
+flow-log-file:
+  parts:
+    - {id: flow-log-file-main, ja: "1. Main に貼る", en: "1. Paste into Main"}
+    - {id: flow-log-file-sub, ja: "2. サブフロー WriteLog に貼る", en: "2. Paste into the WriteLog subflow"}
+  note_ja: "先に、空のサブフロー WriteLog と、C:\\ログ のフォルダーを作っておきます。2だけを貼ると、変数がないというエラーが出ます。"
+  note_en: "First create an empty subflow named WriteLog and the folder C:\\Logs. If you paste only part 2, you get an error about a missing variable."
+flow-notify-error:
+  parts:
+    - {id: flow-notify-error-sub, ja: "1. サブフロー NotifyError に貼る", en: "1. Paste into the NotifyError subflow"}
+    - {id: flow-notify-error-main, ja: "2. Main に貼る", en: "2. Paste into Main"}
+  note_ja: "先に、空のサブフロー NotifyError と、C:\\ログ のフォルダーを作っておきます。メールは送らず、下書きに保存する設定です。"
+  note_en: "First create an empty subflow named NotifyError and the folder C:\\Logs. The email is saved as a draft, not sent."
+flow-retry:
+  note_ja: "「結果を見てやり直す」の形と、1つのアクションをやり直す例です。ファイルがないときは、終わるまで2分半ほどかかります。"
+  note_en: "This covers checking the result and trying again, plus an example of retrying one action. If the file isn't there, the flow takes about two and a half minutes to finish."
+flow-settings-file:
+  note_ja: "「テキスト ファイルに書く」の形です。設定のファイルを、先に作っておきます。"
+  note_en: "This covers keeping the settings in a text file. Create the settings file first."
+flow-skip-error:
+  note_ja: "F 列に「済」か「エラー」を書いて、保存します。例として「金額」を数値に変えているので、そこに自分の処理を入れます。"
+  note_en: "This writes Done or Error in column F and saves the workbook. The example converts Amount to a number. Replace that line with your own work."
+mail-html-table:
+  note_ja: "メールは送らず、下書きに保存する設定です。"
+  note_en: "The email is saved as a draft, not sent."
+mail-save-attachments:
+  note_ja: "手順と違い、「既読としてマークします」はオフにしてあります。"
+  note_en: "Unlike the steps, Mark as read is turned off."
+mail-send-list:
+  note_ja: "メールは送らず、下書きに保存する設定です。送ったあとに「済」を書く手順は入っていません。"
+  note_en: "The emails are saved as drafts, not sent. Writing Done after sending isn't included."
+mail-unread-move:
+  note_ja: "件名に「申請」がある未読メールを、別のフォルダーへ移します。条件は自分のものに変えます。"
+  note_en: "This moves unread emails with Request in the subject to another folder. Change the condition to your own."
+pdf-extract-fields:
+  note_ja: "結果を表示するだけで、Excel には書き込みません。"
+  note_en: "This only shows the results. It doesn't write them to Excel."
+pdf-merge-split:
+  parts:
+    - {id: pdf-merge-split-merge, ja: "1つにまとめる", en: "Merge into one"}
+    - {id: pdf-merge-split-split, ja: "必要なページだけ取り出す", en: "Take out pages"}
+  note_ja: "2つは別々のフローです。使うほうだけを貼ります。"
+  note_en: "These are two separate flows. Paste the one you need."
+pdf-table-to-excel:
+  note_ja: "ブックに行を足して、保存します。表の1行目も書き込むため、「最初の行に列名が含まれています」はオフにしてあります。"
+  note_en: "This adds rows to the workbook and saves it. The setting that treats the first row as column names is off, so the first row is written too."
+text-cleanup: {}
+text-number-format: {}
+text-regex-extract: {}
+web-api-json:
+  parts:
+    - {id: web-api-json-sample, ja: "見本の JSON で試す", en: "Try it with sample JSON"}
+    - {id: web-api-json-api, ja: "API を呼び出す", en: "Call an API"}
+  note_ja: "2つは別々のフローです。見本のほうは、API がなくても動かせます。"
+  note_en: "These are two separate flows. The sample works without an API."
+web-attach-tab:
+  note_ja: "つなぐところまでです。ブラウザーの拡張機能が必要です。"
+  note_en: "This only connects to the tab. It needs the browser extension."
+web-download-file:
+  note_ja: "「アドレスが分かっているとき」の形です。"
+  note_en: "This covers the case where you know the address."
+web-form-from-excel:
+  none: true
+  note_ja: "入力欄やボタンは、自分の画面で選ぶ必要があるためです。"
+  note_en: "You need to capture the fields and buttons on your own page."
+web-login:
+  none: true
+  note_ja: "資格情報と入力欄は、自分の環境で選ぶ必要があるためです。"
+  note_en: "You need to choose the credential and capture the fields in your own environment."
+web-table-to-excel:
+  none: true
+  note_ja: "取り出す表は、自分のページで選ぶ必要があるためです。"
+  note_en: "You need to select the table on your own page."
+web-wait-load:
+  note_ja: "決めた文字が出るまで待つ形です。ボタンや入力欄を待つときは、自分の画面で選びます。"
+  note_en: "This waits for text on the page. To wait for a button or field, capture it on your own page."
+word-template:
+  note_ja: "ひな形は変えずに、1人分ずつ新しい文書を保存します。同じ名前の文書があると上書きされることがあるので、空のフォルダーを使います。"
+  note_en: "The template isn't changed. A new document is saved for each person. A document with the same name may be replaced, so use an empty folder."

@@ -1,0 +1,9 @@
+# 探すフォルダーとファイル名
+SET SourceFolder TO $'''C:\受信'''
+Folder.GetFiles Folder: SourceFolder FileFilter: $'''売上*.csv''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.LastModified SortDescending1: True SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+IF Files.Count = 0 THEN
+    EXIT Code: 0
+END
+# いちばん新しいファイル
+SET LatestFile TO Files[0]
+Display.ShowMessageDialog.ShowMessage Title: $'''いちばん新しいファイル''' Message: $'''%LatestFile.FullName%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

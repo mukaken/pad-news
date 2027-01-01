@@ -1,0 +1,10 @@
+# Turn text like December 25, 2026 into a date
+SET SourceText TO $'''December 25, 2026'''
+Text.ConvertTextToDateTime.ToDateTimeCustomFormat Text: SourceText CustomFormat: $'''MMMM d, yyyy''' DateTime=> TextAsDateTime
+# Turn a Reiwa (Japanese era) date into a date
+SET ReiwaText TO $'''令和8年12月25日'''
+Text.ParseText.RegexParse Text: ReiwaText TextToFind: $'''[0-9]+''' StartingPosition: 0 IgnoreCase: False OccurrencePositions=> Positions Matches=> Matches
+Text.ToNumber Text: Matches[0] Number=> TextAsNumber
+Text.ConvertTextToDateTime.ToDateTimeCustomFormat Text: $'''%TextAsNumber + 2018%/%Matches[1]%/%Matches[2]%''' CustomFormat: $'''yyyy/M/d''' DateTime=> ReiwaAsDateTime
+Display.ShowMessageDialog.ShowMessage Title: $'''Results''' Message: $'''%TextAsDateTime%
+%ReiwaAsDateTime%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

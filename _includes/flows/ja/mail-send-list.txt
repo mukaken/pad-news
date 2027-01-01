@@ -1,0 +1,18 @@
+# 宛先の一覧と、自分のアドレス
+SET ExcelFile TO $'''C:\報告\宛先一覧.xlsx'''
+SET MyAddress TO $'''taro@example.com'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.PlainText FirstLineIsHeader: True RangeValue=> ExcelData
+Excel.CloseExcel.Close Instance: ExcelInstance
+Outlook.Launch Instance=> OutlookInstance
+LOOP FOREACH CurrentItem IN ExcelData
+    # 添付するファイルがないときは飛ばす
+    IF (File.IfFile.DoesNotExist File: CurrentItem['添付']) THEN
+        NEXT LOOP
+    END
+    # 送らずに、下書きに保存する
+    Outlook.SendEmailThroughOutlook.SendEmail Instance: OutlookInstance Account: MyAddress SendTo: CurrentItem['メール'] Subject: $'''ご案内''' Body: $'''%CurrentItem['氏名']% 様
+
+資料をお送りします。ご確認ください。''' IsBodyHtml: False IsDraft: True Attachments: CurrentItem['添付']
+END
+Outlook.Close Instance: OutlookInstance

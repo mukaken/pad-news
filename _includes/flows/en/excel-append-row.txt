@@ -1,0 +1,11 @@
+# The workbook, and the values to write
+SET ExcelFile TO $'''C:\Reports\Log.xlsx'''
+SET Name TO $'''Contoso'''
+SET Amount TO 12300
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateOnly CurrentDateTime=> CurrentDateTime
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: CurrentDateTime CustomFormat: $'''yyyy-MM-dd''' Result=> FormattedDateTime
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.GetFirstFreeColumnRow Instance: ExcelInstance FirstFreeColumn=> FirstFreeColumn FirstFreeRow=> FirstFreeRow
+# Write the date, name, and amount across from column A
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: { [FormattedDateTime, Name, Amount] } Column: $'''A''' Row: FirstFreeRow
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

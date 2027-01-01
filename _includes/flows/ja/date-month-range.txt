@@ -1,0 +1,11 @@
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateOnly CurrentDateTime=> CurrentDateTime
+# 月初
+DateTime.Add DateTime: CurrentDateTime TimeToAdd: 1 - CurrentDateTime.Day TimeUnit: DateTime.TimeUnit.Days ResultedDate=> FirstDay
+# 来月の月初
+DateTime.Add DateTime: FirstDay TimeToAdd: 1 TimeUnit: DateTime.TimeUnit.Months ResultedDate=> NextMonth
+# 月末
+DateTime.Add DateTime: NextMonth TimeToAdd: -1 TimeUnit: DateTime.TimeUnit.Days ResultedDate=> LastDay
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: FirstDay CustomFormat: $'''yyyy/MM/dd''' Result=> FirstDayText
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: LastDay CustomFormat: $'''yyyy/MM/dd''' Result=> LastDayText
+Display.ShowMessageDialog.ShowMessage Title: $'''今月''' Message: $'''月初: %FirstDayText%
+月末: %LastDayText%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

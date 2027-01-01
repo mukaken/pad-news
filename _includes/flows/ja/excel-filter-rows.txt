@@ -1,0 +1,13 @@
+# 対象のブック
+SET ExcelFile TO $'''C:\報告\受付一覧.xlsx'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> ExcelData
+# 「状態」が「未処理」の行だけを残す
+Variables.FilterDataTable DataTable: ExcelData FilterParameters: { ^['RULE', 'COLUMN', 'OPERATOR', 'VALUE'], [$'''''', $'''状態''', $'''Equal''', $'''未処理'''] } MatchCase: True FilteredDataTable=> FilteredDataTable
+# 新しいシートを作って書き込む
+Excel.AddWorksheet Instance: ExcelInstance Name: $'''未処理''' WorksheetPosition: Excel.WorksheetPosition.Last
+Excel.SetActiveWorksheet.ActivateWorksheetByName Instance: ExcelInstance Name: $'''未処理'''
+# 見出しは、自分の表の列に合わせて書き直す
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: { ['日付', '取引先', '金額', '状態'] } Column: $'''A''' Row: 1
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: FilteredDataTable Column: $'''A''' Row: 2
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

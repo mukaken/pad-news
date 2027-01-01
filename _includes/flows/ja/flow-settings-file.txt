@@ -1,0 +1,10 @@
+# 設定ファイルの場所（レシピの JSON を UTF-8 で保存したもの）
+SET SettingsFile TO $'''C:\設定\設定.json'''
+File.ReadTextFromFile.ReadText File: SettingsFile Encoding: File.TextFileEncoding.UTF8 Content=> FileContents
+Variables.ConvertJsonToCustomObject Json: FileContents CustomObject=> JsonAsCustomObject
+SET SaveFolder TO JsonAsCustomObject['保存先']
+# 設定の書きまちがいに、最初に気づけるようにする
+IF (Folder.IfFolderExists.DoesNotExist Path: SaveFolder) THEN
+    EXIT Code: 1 ErrorMessage: $'''フォルダーがありません：%SaveFolder%'''
+END
+# このあとの処理では SaveFolder を使う

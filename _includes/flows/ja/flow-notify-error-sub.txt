@@ -1,0 +1,23 @@
+ERROR => LastError
+# 自分のメールアドレスに変える
+SET MyAddress TO $'''taro@example.com'''
+SET ScreenshotFailed TO False
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> CurrentDateTime
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: CurrentDateTime CustomFormat: $'''yyyyMMdd_HHmmss''' Result=> FormattedDateTime
+# C:\ログ のフォルダーは、先に作っておく
+SET ImageFile TO $'''C:\ログ\error_%FormattedDateTime%.png'''
+Workstation.TakeScreenshot.TakeScreenshotAndSaveToFile File: ImageFile ImageFormat: System.ImageFormat.Png
+ON ERROR
+    SET ScreenshotFailed TO True
+END
+SET MailBody TO $'''場所：%LastError.SubflowName% の %LastError.ActionIndex% 行目
+アクション：%LastError.ActionName%
+内容：%LastError.Message%'''
+Outlook.Launch Instance=> OutlookInstance
+# 最初は下書きに保存するだけ。確かめてから IsDraft（下書きとして保存）をオフにする
+IF (File.IfFile.Exists File: ImageFile) THEN
+    Outlook.SendEmailThroughOutlook.SendEmail Instance: OutlookInstance Account: MyAddress SendTo: MyAddress Subject: $'''フローが止まりました''' Body: MailBody IsBodyHtml: False IsDraft: True Attachments: ImageFile
+ELSE
+    Outlook.SendEmailThroughOutlook.SendEmail Instance: OutlookInstance Account: MyAddress SendTo: MyAddress Subject: $'''フローが止まりました''' Body: MailBody IsBodyHtml: False IsDraft: True
+END
+EXIT Code: 1 ErrorMessage: $'''%LastError.Message%'''

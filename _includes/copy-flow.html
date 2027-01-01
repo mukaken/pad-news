@@ -1,0 +1,16 @@
+{% comment %}レシピに、コピーして PAD に貼れるフローを出します。中身は _data/flows.yml と _includes/flows/。本文ではなくレイアウトに置くので、サイト内検索の索引には入りません。{% endcomment %}{% assign slug = page.path | split: '/' | last | remove: '.md' %}{% assign f = site.data.flows[slug] %}{% if f %}{% if page.lang == 'en' %}{% assign l = 'en' %}{% else %}{% assign l = 'ja' %}{% endif %}{% if l == 'en' %}{% assign note = f.note_en %}{% else %}{% assign note = f.note_ja %}{% endif %}{% if f.none %}<p class="flow-none muted">{% if l == 'en' %}There is no flow to copy for this recipe. {{ note }}{% else %}このレシピには、コピー用のフローはありません。{{ note }}{% endif %}</p>{% else %}<section class="flow" aria-labelledby="flow-title">
+  <h2 id="flow-title">{% if l == 'en' %}Copy the flow and paste it into PAD{% else %}コピーして PAD に貼る{% endif %}</h2>
+  <p>{% if l == 'en' %}Create a new, empty flow, click once in the blank area of the flow designer, and press Ctrl + V. Change the paths and names at the top to your own before you run it. Try it on copies of your files first.{% else %}新しい空のフローを作り、フロー デザイナーの何もない場所を1回クリックして、Ctrl + V を押します。上のほうにある場所や名前を、自分のものに変えてから動かします。はじめは、コピーしたファイルで試してください。{% endif %}</p>
+  {% if note %}<p>{{ note }}</p>{% endif %}
+  {% if f.parts %}{% for p in f.parts %}{% capture code %}{% include flows/{{ l }}/{{ p.id }}.txt %}{% endcapture %}<div class="flow-part">
+    <p class="flow-label">{{ p[l] }}</p>
+    <div class="flow-row"><button type="button" class="flow-copy" hidden>{% if l == 'en' %}Copy flow{% else %}フローをコピー{% endif %}</button><span class="flow-state" role="status"></span></div>
+    <details><summary>{% if l == 'en' %}Show the text{% else %}中身を見る{% endif %}</summary><pre tabindex="0"><code>{{ code | escape }}</code></pre></details>
+  </div>{% endfor %}{% else %}{% capture code %}{% include flows/{{ l }}/{{ slug }}.txt %}{% endcapture %}<div class="flow-part">
+    <div class="flow-row"><button type="button" class="flow-copy" hidden>{% if l == 'en' %}Copy flow{% else %}フローをコピー{% endif %}</button><span class="flow-state" role="status"></span></div>
+    <details><summary>{% if l == 'en' %}Show the text{% else %}中身を見る{% endif %}</summary><pre tabindex="0"><code>{{ code | escape }}</code></pre></details>
+  </div>{% endif %}
+  <p class="muted">{% if l == 'en' %}{% if site.data.flow_checks[slug].en %}Checked on {{ site.data.flow_checks.date_en }}: this pastes into the Japanese app, version {{ site.data.flow_checks.version }}, and the actions appear with no errors{{ site.data.flow_checks[slug].en_extra }}. We haven't run it.{% else %}We haven't tried pasting or running this flow yet.{% endif %} It doesn't paste into a flow that has Power Fx turned on.{% else %}{% if site.data.flow_checks[slug].ja %}{{ site.data.flow_checks.date_ja }}に、バージョン {{ site.data.flow_checks.version }} に貼り付けて、アクションがエラーなしで並ぶことを確かめました{{ site.data.flow_checks[slug].ja_extra }}。動かした確認はしていません。{% else %}貼り付けと動作は、まだ確かめていません。{% endif %}Power Fx をオンにしたフローには貼れません。{% endif %}</p>
+</section>
+<script src="{{ '/assets/js/copy-flow.js' | relative_url }}" defer></script>
+{% endif %}{% endif %}

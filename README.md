@@ -130,3 +130,13 @@ Ruby が入っていれば、このフォルダーで次を実行して http://l
 bundle install
 bundle exec jekyll serve
 ```
+
+## コピーして PAD に貼れるフロー
+
+逆引きレシピの上のほうに出る「フローをコピー」ボタンの中身です。レシピの本文は変えずに、次のファイルだけで決まります。
+
+- `_includes/flows/ja/` と `_includes/flows/en/`：フローの文字（レシピと同じファイル名の `.txt`）
+- `_data/flows.yml`：レシピごとの説明と、フローがいくつかに分かれるときの順番
+- `_data/flow_checks.yml`：PAD に貼り付けて確かめたかどうか。確かめていないフローは書かない
+
+メールアドレスは `example.com` のものだけを使い、パスワードは書きません。アクションの書き方は、[PAD Robin Action Knowledge Base](https://github.com/JoeG592/pad-robin-action-kb)（Joe Green、CC BY 4.0）を参考にし、値と組み合わせを変えています。

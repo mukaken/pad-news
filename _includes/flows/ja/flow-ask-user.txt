@@ -1,0 +1,6 @@
+Display.SelectFromListDialog.SelectFromList Title: $'''支店を選ぶ''' Message: $'''処理する支店を選んでください''' List: ['東京', '大阪', '福岡'] IsTopMost: True AllowEmpty: False SelectedItem=> SelectedItem SelectedIndex=> SelectedIndex ButtonPressed=> ButtonPressed
+IF ButtonPressed = $'''Cancel''' THEN
+    EXIT Code: 0
+END
+# 選ばれたものは SelectedItem に入る。ここから先に処理を置く
+Display.ShowMessageDialog.ShowMessage Title: $'''選んだ支店''' Message: $'''%SelectedItem%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> MessageButton

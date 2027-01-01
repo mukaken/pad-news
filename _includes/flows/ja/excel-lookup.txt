@@ -1,0 +1,15 @@
+# 売上の一覧、商品マスター、書き出し先のシート名
+SET SalesFile TO $'''C:\報告\売上.xlsx'''
+SET ProductsFile TO $'''C:\報告\商品マスター.xlsx'''
+SET OutputSheet TO $'''結果'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: SalesFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> Sales
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ProductsFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> MasterExcel
+Excel.ReadFromExcel.ReadAllCells Instance: MasterExcel GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> Products
+Excel.CloseExcel.Close Instance: MasterExcel
+# 「商品コード」が同じ行をつなげる。Left は売上の行を全部残す
+Variables.JoinDataTable FirstDataTable: Sales SecondDataTable: Products JoinOperation: Variables.JoinOperationType.Left JoinParameters: { ^['COLUMN 1', 'OPERATOR', 'COLUMN 2'], [$'''商品コード''', $'''Equal''', $'''商品コード'''] } JoinedDataTable=> JoinedDataTable
+# 書き出し先のシートには、1行目に見出しを入れておく
+Excel.SetActiveWorksheet.ActivateWorksheetByName Instance: ExcelInstance Name: OutputSheet
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: JoinedDataTable Column: $'''A''' Row: 2
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

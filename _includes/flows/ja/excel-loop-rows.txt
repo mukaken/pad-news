@@ -1,0 +1,12 @@
+# 読み取るブックの場所
+SET ExcelFile TO $'''C:\報告\社員一覧.xlsx'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> ExcelData
+Excel.CloseExcel.Close Instance: ExcelInstance
+LOOP FOREACH CurrentItem IN ExcelData
+    # 「氏名」を自分の表の見出しに変える
+    Display.ShowMessageDialog.ShowMessage Title: $'''1行ずつ表示''' Message: $'''%CurrentItem['氏名']%''' Icon: Display.Icon.None Buttons: Display.Buttons.OKCancel DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed
+    IF ButtonPressed = $'''Cancel''' THEN
+        EXIT LOOP
+    END
+END

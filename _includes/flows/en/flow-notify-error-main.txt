@@ -1,0 +1,6 @@
+BLOCK MainWork
+ON BLOCK ERROR all
+    CALL NotifyError
+END
+    # Put all of the main work here
+END

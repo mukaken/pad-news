@@ -1,0 +1,9 @@
+# 元の文章を自分のものに変えて使います
+SET SourceText TO $'''請求番号：INV-0042 金額：12,300円 電話：045-000-0000'''
+# 「請求番号」の後ろだけを取り出す
+Text.ParseText.RegexParseForFirstOccurrence Text: SourceText TextToFind: $'''(?<=請求番号[：:]\s*)[A-Za-z0-9-]+''' StartingPosition: 0 IgnoreCase: False OccurrencePosition=> Position Match=> Match
+IF Position = -1 THEN
+    Display.ShowMessageDialog.ShowMessage Title: $'''結果''' Message: $'''見つかりませんでした''' Icon: Display.Icon.Warning Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed
+ELSE
+    Display.ShowMessageDialog.ShowMessage Title: $'''結果''' Message: $'''%Match%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed
+END

@@ -1,0 +1,5 @@
+SET LogMessage TO $'''Started'''
+CALL WriteLog
+# Put your work here
+SET LogMessage TO $'''Finished'''
+CALL WriteLog

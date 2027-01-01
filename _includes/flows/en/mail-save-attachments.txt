@@ -1,0 +1,12 @@
+# Your address, the mail folder, and where to save (create it first)
+SET MyAddress TO $'''taro@example.com'''
+SET MailFolder TO $'''Inbox'''
+SET SaveFolder TO $'''C:\Inbox\Invoices'''
+Outlook.Launch Instance=> OutlookInstance
+# Emails stay unread. Invoice is the text to look for in the subject
+Outlook.RetrieveEmailMessages.RetrieveEmailsAndSaveAttachments Instance: OutlookInstance Account: MyAddress MailFolder: MailFolder EmailsToRetrieve: Outlook.RetrieveMessagesMode.Unread MarkAsRead: False ReadBodyAsHtml: False SubjectContains: $'''Invoice''' SaveAttachmentsInto: SaveFolder Messages=> RetrievedEmails
+LOOP FOREACH CurrentItem IN RetrievedEmails
+    # The subject is CurrentItem.Subject, and the saved files are in CurrentItem.Attachments
+    SET MailSubject TO CurrentItem.Subject
+END
+Outlook.Close Instance: OutlookInstance

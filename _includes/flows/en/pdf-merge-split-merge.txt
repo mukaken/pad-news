@@ -1,0 +1,6 @@
+# The folder with the PDFs, and where to save the result (a different folder)
+SET SourceFolder TO $'''C:\Inbox\Statements'''
+SET MergedFile TO $'''C:\Reports\Merged.pdf'''
+Folder.GetFiles Folder: SourceFolder FileFilter: $'''*.pdf''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.Name SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+# If the name is taken, the PDF is saved with a number added
+Pdf.MergeFiles PDFFiles: Files MergedPDFPath: MergedFile IfFileExists: Pdf.IfFileExists.AddSequentialSuffix MergedPDF=> MergedPDF

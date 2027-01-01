@@ -1,0 +1,4 @@
+# The address of the file, and the folder to save it in (create it first)
+SET FileUrl TO $'''https://www.example.com/files/report.csv'''
+SET SaveFolder TO $'''C:\Inbox'''
+Web.DownloadFromWeb.DownloadToFolder Url: FileUrl DestinationFolder: SaveFolder ConnectionTimeout: 30 FollowRedirection: True ClearCookies: False UserAgent: $'''PowerAutomateDesktop''' Encoding: Web.Encoding.AutoDetect AcceptUntrustedCertificates: False DownloadedFile=> DownloadedFile

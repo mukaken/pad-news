@@ -1,0 +1,22 @@
+# 元のブックと、作る PDF の場所
+SET ExcelFile TO $'''C:\報告\月報.xlsx'''
+SET PdfFile TO $'''C:\報告\月報.pdf'''
+# 同じ名前の PDF があれば、上書きせずに止める
+IF (File.IfFile.Exists File: PdfFile) THEN
+    EXIT Code: 1 ErrorMessage: $'''同じ名前の PDF があります'''
+END
+Scripting.RunPowershellScript.RunScript Script: $'''$excel = New-Object -ComObject Excel.Application
+$excel.DisplayAlerts = $false
+try {
+  $book = $excel.Workbooks.Open(\'%ExcelFile%\')
+  $book.ActiveSheet.ExportAsFixedFormat(0, \'%PdfFile%\')
+  $book.Close($false)
+}
+finally {
+  $excel.Quit()
+  [void][System.Runtime.InteropServices.Marshal]::ReleaseComObject($excel)
+}''' ScriptOutput=> PowershellOutput ScriptError=> ScriptError
+# PDF ができたかを確かめる
+IF (File.IfFile.DoesNotExist File: PdfFile) THEN
+    EXIT Code: 1 ErrorMessage: $'''%ScriptError%'''
+END

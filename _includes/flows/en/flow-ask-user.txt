@@ -1,0 +1,6 @@
+Display.SelectFromListDialog.SelectFromList Title: $'''Choose a branch''' Message: $'''Choose the branch to process''' List: ['Tokyo', 'Osaka', 'Fukuoka'] IsTopMost: True AllowEmpty: False SelectedItem=> SelectedItem SelectedIndex=> SelectedIndex ButtonPressed=> ButtonPressed
+IF ButtonPressed = $'''Cancel''' THEN
+    EXIT Code: 0
+END
+# The choice is in SelectedItem. Put your work after this
+Display.ShowMessageDialog.ShowMessage Title: $'''Your choice''' Message: $'''%SelectedItem%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> MessageButton

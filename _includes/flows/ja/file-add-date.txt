@@ -1,0 +1,3 @@
+# 日付を付けるファイル
+SET TargetFile TO $'''C:\報告\売上.xlsx'''
+File.RenameFiles.RenameAddDateOrTime Files: TargetFile DateTimeToAdd: File.DateTimeToAdd.Current DateTimeFormat: $'''yyyyMMdd''' DateTimePosition: File.AddTextPosition.AfterName DateTimeSeparator: File.Separator.Underscore IfFileExists: File.IfExists.DoNothing RenamedFiles=> RenamedFiles

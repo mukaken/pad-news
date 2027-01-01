@@ -1,0 +1,22 @@
+# 対象のブックと、自分のアドレス、宛先
+SET ExcelFile TO $'''C:\報告\未処理一覧.xlsx'''
+SET MyAddress TO $'''taro@example.com'''
+SET SendTo TO $'''keiri@example.com'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.PlainText FirstLineIsHeader: True RangeValue=> ExcelData
+Excel.CloseExcel.Close Instance: ExcelInstance
+SET Rows TO $'''%""%'''
+LOOP FOREACH CurrentItem IN ExcelData
+    # & と < で表が崩れないようにする
+    Text.Replace.ReplaceText Text: CurrentItem['取引先'] TextToFind: $'''&''' IgnoreCase: False ReplaceWith: $'''&amp;''' ActivateEscapeSequences: False ComparisonType: Text.TextComparisonType.CultureSensitive Result=> SafeName
+    Text.Replace.ReplaceText Text: SafeName TextToFind: $'''<''' IgnoreCase: False ReplaceWith: $'''&lt;''' ActivateEscapeSequences: False ComparisonType: Text.TextComparisonType.CultureSensitive Result=> SafeName
+    SET Rows TO $'''%Rows%<tr><td>%SafeName%</td><td align="right">%CurrentItem['金額']%</td></tr>'''
+END
+SET MailBody TO $'''<p>おつかれさまです。本日の一覧です。</p>
+<table border="1" cellspacing="0" cellpadding="6">
+<tr><th>取引先</th><th>金額</th></tr>
+%Rows%
+</table>'''
+Outlook.Launch Instance=> OutlookInstance
+# 送らずに、下書きに保存する
+Outlook.SendEmailThroughOutlook.SendEmail Instance: OutlookInstance Account: MyAddress SendTo: SendTo Subject: $'''本日の一覧''' Body: MailBody IsBodyHtml: True IsDraft: True

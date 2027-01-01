@@ -1,0 +1,18 @@
+# Your holiday list (one date per line, like 2027/01/01, UTF-8)
+SET HolidayFile TO $'''C:\Settings\Holidays.txt'''
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> CurrentDateTime
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: CurrentDateTime CustomFormat: $'''yyyy/MM/dd''' Result=> FormattedDateTime
+# Show the day value once first and check how it is written on your PC
+SWITCH CurrentDateTime.DayOfWeek
+    CASE = $'''Saturday'''
+        EXIT Code: 0
+    CASE = $'''Sunday'''
+        EXIT Code: 0
+END
+File.ReadTextFromFile.ReadTextAsList File: HolidayFile Encoding: File.TextFileEncoding.UTF8 Contents=> FileContents
+LOOP FOREACH CurrentItem IN FileContents
+    IF CurrentItem = FormattedDateTime THEN
+        EXIT Code: 0
+    END
+END
+# Put the work for business days here

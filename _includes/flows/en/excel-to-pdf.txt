@@ -1,0 +1,22 @@
+# The workbook, and the PDF to make
+SET ExcelFile TO $'''C:\Reports\Monthly report.xlsx'''
+SET PdfFile TO $'''C:\Reports\Monthly report.pdf'''
+# Stop instead of replacing a PDF with the same name
+IF (File.IfFile.Exists File: PdfFile) THEN
+    EXIT Code: 1 ErrorMessage: $'''A PDF with the same name already exists'''
+END
+Scripting.RunPowershellScript.RunScript Script: $'''$excel = New-Object -ComObject Excel.Application
+$excel.DisplayAlerts = $false
+try {
+  $book = $excel.Workbooks.Open(\'%ExcelFile%\')
+  $book.ActiveSheet.ExportAsFixedFormat(0, \'%PdfFile%\')
+  $book.Close($false)
+}
+finally {
+  $excel.Quit()
+  [void][System.Runtime.InteropServices.Marshal]::ReleaseComObject($excel)
+}''' ScriptOutput=> PowershellOutput ScriptError=> ScriptError
+# Check that the PDF was made
+IF (File.IfFile.DoesNotExist File: PdfFile) THEN
+    EXIT Code: 1 ErrorMessage: $'''%ScriptError%'''
+END

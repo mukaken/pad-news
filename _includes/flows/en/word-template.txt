@@ -1,0 +1,16 @@
+# The list, the Word template, and the folder to save in (create it first)
+SET ExcelFile TO $'''C:\Letters\List.xlsx'''
+SET TemplateFile TO $'''C:\Letters\Template.docx'''
+SET SaveFolder TO $'''C:\Letters\Finished'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.PlainText FirstLineIsHeader: True RangeValue=> ExcelData
+Excel.CloseExcel.Close Instance: ExcelInstance
+LOOP FOREACH CurrentItem IN ExcelData
+    Word.LaunchWord.LaunchAndOpen Path: TemplateFile Visible: True ReadOnly: False Instance=> WordInstance
+    Word.FindAndReplaceWord.FindAndReplaceAllWithoutWildcards Instance: WordInstance TextToFind: $'''[Company]''' TextToReplaceWith: CurrentItem['Company'] MatchCase: False MatchEntireWord: False
+    Word.FindAndReplaceWord.FindAndReplaceAllWithoutWildcards Instance: WordInstance TextToFind: $'''[Name]''' TextToReplaceWith: CurrentItem['Name'] MatchCase: False MatchEntireWord: False
+    Word.FindAndReplaceWord.FindAndReplaceAllWithoutWildcards Instance: WordInstance TextToFind: $'''[Amount]''' TextToReplaceWith: CurrentItem['Amount'] MatchCase: False MatchEntireWord: False
+    # Save under a new name and leave the template as it is
+    Word.SaveWord.SaveAs Instance: WordInstance DocumentFormat: Word.WordFormat.FromExtension DocumentPath: $'''%SaveFolder%\\%CurrentItem['Name']%.docx'''
+    Word.CloseWord.Close Instance: WordInstance
+END

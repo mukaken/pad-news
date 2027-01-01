@@ -1,0 +1,17 @@
+# The workbook, and the column for Status
+SET ExcelFile TO $'''C:\Reports\Requests.xlsx'''
+SET StatusColumn TO $'''F'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> ExcelData
+# 1 is the row number of the headings
+SET RowNumber TO 1
+LOOP FOREACH CurrentItem IN ExcelData
+    Variables.IncreaseVariable Value: RowNumber IncrementValue: 1
+    IF CurrentItem['Status'] = $'''Done''' THEN
+        NEXT LOOP
+    END
+    # Put the work for one row here
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: $'''Done''' Column: StatusColumn Row: RowNumber
+    Excel.SaveExcel.Save Instance: ExcelInstance
+END
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

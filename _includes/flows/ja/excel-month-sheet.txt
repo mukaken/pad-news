@@ -1,0 +1,21 @@
+# 対象のブックと、ひな形のシート名
+SET ExcelFile TO $'''C:\報告\月報.xlsx'''
+SET TemplateSheet TO $'''ひな形'''
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> CurrentDateTime
+Text.ConvertDateTimeToText.FromCustomDateTime DateTime: CurrentDateTime CustomFormat: $'''yyyy年MM月''' Result=> FormattedDateTime
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.GetAllWorksheets Instance: ExcelInstance Worksheets=> SheetNames
+# 今月のシートがもうあるかを調べる
+SET Found TO False
+LOOP FOREACH CurrentItem IN SheetNames
+    IF CurrentItem = FormattedDateTime THEN
+        SET Found TO True
+        EXIT LOOP
+    END
+END
+IF Found = False THEN
+    Excel.CopyExcelWorksheet.CopyWorksheetWithName SourceInstance: ExcelInstance SourceWorksheetName: TemplateSheet TargetInstance: ExcelInstance TargetWorksheetName: FormattedDateTime PasteWorksheetPosition: Excel.WorksheetPosition.Last
+    Excel.SetActiveWorksheet.ActivateWorksheetByName Instance: ExcelInstance Name: FormattedDateTime
+    Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: FormattedDateTime Column: $'''A''' Row: 1
+END
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

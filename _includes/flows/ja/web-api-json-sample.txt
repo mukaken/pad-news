@@ -1,0 +1,7 @@
+# API を呼ばずに、レシピの JSON で取り出し方を試す
+SET SampleJson TO $'''{ "city": "横浜", "items": [ { "name": "りんご", "stock": 12 }, { "name": "みかん", "stock": 0 } ] }'''
+Variables.ConvertJsonToCustomObject Json: SampleJson CustomObject=> JsonAsCustomObject
+SET City TO JsonAsCustomObject['city']
+LOOP FOREACH CurrentItem IN JsonAsCustomObject['items']
+    Display.ShowMessageDialog.ShowMessage Title: $'''%City%''' Message: $'''%CurrentItem['name']%: %CurrentItem['stock']%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed
+END

@@ -1,0 +1,15 @@
+# The sales list, the product list, and the sheet to write to
+SET SalesFile TO $'''C:\Reports\Sales.xlsx'''
+SET ProductsFile TO $'''C:\Reports\Products.xlsx'''
+SET OutputSheet TO $'''Result'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: SalesFile UseMachineLocale: False Visible: True ReadOnly: False Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> Sales
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ProductsFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> MasterExcel
+Excel.ReadFromExcel.ReadAllCells Instance: MasterExcel GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> Products
+Excel.CloseExcel.Close Instance: MasterExcel
+# Join rows with the same Product code. Left keeps every sales row
+Variables.JoinDataTable FirstDataTable: Sales SecondDataTable: Products JoinOperation: Variables.JoinOperationType.Left JoinParameters: { ^['COLUMN 1', 'OPERATOR', 'COLUMN 2'], [$'''Product code''', $'''Equal''', $'''Product code'''] } JoinedDataTable=> JoinedDataTable
+# Put headings in row 1 of the output sheet beforehand
+Excel.SetActiveWorksheet.ActivateWorksheetByName Instance: ExcelInstance Name: OutputSheet
+Excel.WriteToExcel.WriteCell Instance: ExcelInstance Value: JoinedDataTable Column: $'''A''' Row: 2
+Excel.CloseExcel.CloseAndSave Instance: ExcelInstance

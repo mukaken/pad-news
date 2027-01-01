@@ -1,0 +1,12 @@
+# The folder to tidy, and the folder to move files to (create it first)
+SET SourceFolder TO $'''C:\Logs'''
+SET ArchiveFolder TO $'''C:\Logs_old'''
+DateTime.GetCurrentDateTime.Local DateTimeFormat: DateTime.DateTimeFormat.DateAndTime CurrentDateTime=> CurrentDateTime
+DateTime.Add DateTime: CurrentDateTime TimeToAdd: -30 TimeUnit: DateTime.TimeUnit.Days ResultedDate=> ResultedDate
+Folder.GetFiles Folder: SourceFolder FileFilter: $'''*.log''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.NoSort SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+LOOP FOREACH CurrentItem IN Files
+    IF CurrentItem.LastModified < ResultedDate THEN
+        # Move the file instead of deleting it
+        File.Move Files: CurrentItem Destination: ArchiveFolder IfFileExists: File.IfExists.DoNothing MovedFiles=> MovedFiles
+    END
+END

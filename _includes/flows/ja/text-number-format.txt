@@ -1,0 +1,12 @@
+# 番号を0で埋める
+SET EmployeeNo TO 7
+Text.Pad Text: EmployeeNo PadPosition: Text.PadPosition.Left TotalLength: 3 PaddingText: $'''0''' PaddedText=> PaddedText
+# 金額をコンマ区切りにする
+SET Amount TO 12300
+Text.FromNumber Number: Amount DecimalPlaces: 0 UseThousandsSeparator: True FormattedNumber=> FormattedNumber
+# コンマ付きの文字を数値に戻す
+Text.Replace.ReplaceText Text: FormattedNumber TextToFind: $''',''' IgnoreCase: False ReplaceWith: $'''%""%''' ActivateEscapeSequences: False ComparisonType: Text.TextComparisonType.CultureSensitive Result=> Replaced
+Text.ToNumber Text: Replaced Number=> TextAsNumber
+Display.ShowMessageDialog.ShowMessage Title: $'''結果''' Message: $'''番号: %PaddedText%
+金額: %FormattedNumber%円
+数値に戻した値: %TextAsNumber%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

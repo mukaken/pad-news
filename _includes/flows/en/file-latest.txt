@@ -1,0 +1,9 @@
+# The folder and the file name to look for
+SET SourceFolder TO $'''C:\Inbox'''
+Folder.GetFiles Folder: SourceFolder FileFilter: $'''Sales*.csv''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.LastModified SortDescending1: True SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+IF Files.Count = 0 THEN
+    EXIT Code: 0
+END
+# The newest file
+SET LatestFile TO Files[0]
+Display.ShowMessageDialog.ShowMessage Title: $'''The newest file''' Message: $'''%LatestFile.FullName%''' Icon: Display.Icon.None Buttons: Display.Buttons.OK DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed

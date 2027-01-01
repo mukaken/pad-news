@@ -1,0 +1,12 @@
+# The workbook to read
+SET ExcelFile TO $'''C:\Reports\Employees.xlsx'''
+Excel.LaunchExcel.LaunchAndOpenUnderExistingProcess Path: ExcelFile UseMachineLocale: False Visible: True ReadOnly: True Instance=> ExcelInstance
+Excel.ReadFromExcel.ReadAllCells Instance: ExcelInstance GetCellContentsMode: Excel.GetCellContentsMode.TypedValues FirstLineIsHeader: True RangeValue=> ExcelData
+Excel.CloseExcel.Close Instance: ExcelInstance
+LOOP FOREACH CurrentItem IN ExcelData
+    # Change Name to a heading in your table
+    Display.ShowMessageDialog.ShowMessage Title: $'''One row at a time''' Message: $'''%CurrentItem['Name']%''' Icon: Display.Icon.None Buttons: Display.Buttons.OKCancel DefaultButton: Display.DefaultButton.Button1 IsTopMost: True ButtonPressed=> ButtonPressed
+    IF ButtonPressed = $'''Cancel''' THEN
+        EXIT LOOP
+    END
+END

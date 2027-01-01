@@ -1,0 +1,17 @@
+# This example checks up to 5 times whether a file is there
+SET TargetFile TO $'''C:\Inbox\Sales.csv'''
+SET Done TO False
+LOOP LoopIndex FROM 1 TO 5 STEP 1
+    IF (File.IfFile.Exists File: TargetFile) THEN
+        SET Done TO True
+        EXIT LOOP
+    END
+    WAIT 30
+END
+IF Done = False THEN
+    EXIT Code: 1 ErrorMessage: $'''Not ready after 5 tries'''
+END
+# An example of retrying one action (3 times, 5 seconds apart)
+File.ReadTextFromFile.ReadText File: TargetFile Encoding: File.TextFileEncoding.UTF8 Content=> FileContents
+ON ERROR REPEAT 3 TIMES WAIT 5
+END

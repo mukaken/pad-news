@@ -1,0 +1,8 @@
+# 対象のフォルダーと、処理済みのフォルダー（先に作っておく）
+SET SourceFolder TO $'''C:\受信'''
+SET DoneFolder TO $'''C:\受信\処理済み'''
+Folder.GetFiles Folder: SourceFolder FileFilter: $'''*.pdf''' IncludeSubfolders: False FailOnAccessDenied: True SortBy1: Folder.SortBy.NoSort SortDescending1: False SortBy2: Folder.SortBy.NoSort SortDescending2: False SortBy3: Folder.SortBy.NoSort SortDescending3: False Files=> Files
+LOOP FOREACH CurrentItem IN Files
+    # ここに、1つ分の処理を置く。場所は CurrentItem.FullName
+    File.Move Files: CurrentItem Destination: DoneFolder IfFileExists: File.IfExists.DoNothing MovedFiles=> MovedFiles
+END
