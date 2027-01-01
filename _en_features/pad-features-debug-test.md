@@ -47,6 +47,10 @@ Wrap actions in "On block error" to apply the same handling to all of them at on
 
 ## Debugging
 
+The screenshots come from version 2612 in the Japanese version of the app. Select an image to enlarge it.
+
+{% include shot.html file="features/screens/debug-menu.webp" alt="The Debug menu, with run, run next action, stepping mode, and more" w="560" h="370" max="560" %}
+
 | Command | Key | What it does |
 |---|---|---|
 | Run | F5 | Runs the flow |
@@ -58,12 +62,16 @@ Wrap actions in "On block error" to apply the same handling to all of them at on
 
 To use Step over and Step out, turn on "Stepping Mode" in the designer's "Debug" menu.
 
-- **Breakpoints**: Click to the left of a line number to add a red mark. The flow pauses there.
+- **Breakpoints**: Click to the left of a line number to add a red mark. The flow pauses there. In the image below, line 7 has one.
 - **Run from here**: Runs the flow from an action partway through.
 - **Run delay**: Sets how long to wait between actions.
-- **Errors pane**: Shows the list of errors and their details.
+- **Errors pane**: At the bottom of the designer. Shows the list of errors and warnings and their details.
 - **Variables pane**: Shows the values at the point where you paused the flow.
 - **Developer tools**: Show HTTP traffic and diagnostic logs. 2611 added a view where you can follow logs in real time (available only while verbose logging is on).
+
+{% include shot.html file="features/screens/debug-breakpoint.webp" alt="A red breakpoint dot to the left of line 7" w="923" h="455" %}
+
+{% include shot.html file="features/screens/debug-error-list.webp" alt="The errors pane with no errors and no warnings" w="923" h="159" %}
 
 ## Test cases
 
@@ -79,6 +87,8 @@ For the actions to use, see [the list of testing actions]({{ '/en/features/pad-a
 ## Flow checker (static analysis)
 
 The flow checker finds potential problems in how a flow is built, without running it, and shows warnings. Select the "Flow checker" button on the right side of the designer to see the problems it found and how to fix them. According to the official documentation, it's available only in Managed Environments. The 2606 release notes say that it's now also available in pay-as-you-go environments if premium features are enabled and you have the required permissions. The official page lists the following rules.
+
+{% include shot.html file="features/screens/flow-checker.webp" alt="The flow checker. The flow passed 94% of the static analysis checks and has one warning about an unused variable" w="336" h="275" max="336" %}
 
 - **Security**: Unsafe handling of passwords
 - **Design**: Subflows that call each other, an empty "On block error", an If with no content, loops that never end

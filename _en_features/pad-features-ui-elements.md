@@ -32,7 +32,13 @@ sources:
 
 ## UI elements
 
-UI elements hold the information that identifies parts such as buttons and input fields by their characteristics, not their position. Hold down Ctrl and left-click to capture one.
+UI elements hold the information that identifies parts such as buttons and input fields by their characteristics, not their position. Select the plus button in the UI elements pane to open the UI element picker. Then point to the element you want, hold down Ctrl, and left-click to capture it.
+
+The screenshots come from version 2612 in the Japanese version of the app. Select an image to enlarge it.
+
+{% include shot.html file="features/screens/ui-elements-pane.webp" alt="The UI elements pane before any elements are added, with the plus button at the upper right" w="336" h="475" max="336" %}
+
+{% include shot.html file="features/screens/ui-elements-picker.webp" alt="The UI element picker, which tells you to hold down Ctrl and left-click to add an element" w="314" h="603" max="314" %}
 
 - **Desktop elements**: Used by the UI automation actions.
 - **Web elements**: Used by the browser automation actions. They require the browser extension.
@@ -44,6 +50,8 @@ In the UI elements pane, you can sort elements, rename them, find where they're 
 ## Inspect UI elements
 
 This tool lists the elements on the screen as a tree and lets you check their attribute values. You can add even hard-to-find elements to your flow from here. Select "Inspect UI elements" in the "Tools" menu of the designer or in the UI elements pane to open it.
+
+{% include shot.html file="features/screens/ui-elements-add-menu.webp" alt="The menu next to the plus button: add a UI element, add a screen, and inspect UI elements" w="336" h="205" max="336" %}
 
 ## Selectors
 

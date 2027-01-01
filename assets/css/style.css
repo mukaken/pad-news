@@ -176,12 +176,3 @@ html[lang="en"] body { line-height: 1.65; }
 .post-body .flow li::before { content: counter(f); position: absolute; left: 14px; color: var(--muted); font-size: .88rem; }
 .post-body .flow .in { padding-left: 5em; }
 .post-body .flow small { display: block; color: var(--muted); font-size: .88rem; }
-.post-body .scr { margin: 12px 0 24px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: .88rem; line-height: 1.55; }
-.post-body .scr p { margin: 0; padding: 10px 12px; }
-.post-body .scr b { display: block; color: var(--accent); }
-.post-body .scr .bar { background: var(--accent-soft); }
-.post-body .scr .panes { display: grid; border-top: 1px solid var(--line); }
-.post-body .scr .panes p { min-height: 8.5em; }
-.post-body .scr .panes p + p { border-left: 1px solid var(--line); }
-.post-body .scr .p2 { grid-template-columns: 1fr 2.6fr; }
-.post-body .scr .p3 { grid-template-columns: 1fr 1.7fr 1fr; }

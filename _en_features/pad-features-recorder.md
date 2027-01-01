@@ -26,17 +26,26 @@ sources:
 
 The recorder records your mouse and keyboard operations and turns them into actions. Start it from "Recorder" in the designer. You can also pause the recording, add comments, and delete steps you don't need. When you finish, the actions and UI elements are added to your flow.
 
+The screenshots come from version 2612 in the Japanese version of the app. Select an image to enlarge it.
+
+{% include shot.html file="features/screens/recorder.webp" alt="The recorder window. Start with the Record button and select Done when you finish" w="315" h="629" max="315" %}
+
 You can't record conditionals or loops. Rather than using a recording as it is, it's best to treat it as a draft and fix it afterward.
 
 ### Recording methods
 
+Choose one under "Capture mode" in the menu (the three dots) at the upper right of the recorder.
+
+{% include shot.html file="features/screens/recorder-menu.webp" alt="The menu at the upper right of the recorder, for launching a new web browser and choosing the capture mode" w="315" h="629" max="315" %}
+
 - **UI Automation (UIA)**: The default method, suited to most of today's Windows apps.
 - **MSAA**: Use this with older apps when elements can't be captured properly.
-- **Image-based recording**: For apps that don't expose information about their elements. To use it, select the dots icon on the right side of the recorder and turn on "Image recording". It finds locations by using screen images and OCR.
+- **UIA3 Raw**: For advanced cases where you need the detailed hierarchy of elements.
+- **Image-based recording**: For apps that don't expose information about their elements. To use it, choose "Image recording". It finds locations by using screen images and OCR.
 
 ### Web recording
 
-Open Edge, Chrome, Firefox, or Internet Explorer from the recorder, or record in a browser that's already open.
+Open Edge, Chrome, Firefox, or Internet Explorer from the same menu, or record in a browser that's already open.
 
 ### Record with Copilot (deprecated)
 

@@ -27,6 +27,10 @@ The names of screen items follow Microsoft's English documentation. This exercis
 
 Both show up in the list of errors at the bottom of the flow designer, with a description and a line number. Double-click a row to see the details.
 
+{% include shot.html file="features/screens/debug-error-list.webp" alt="The error list with no errors and no warnings" w="923" h="159" %}
+
+The screenshots come from version 2612 in the Japanese version of the app. Select an image to enlarge it.
+
 ## Cause an error on purpose
 
 Practice with "Greeting" from part 4. It also works after you've added If in part 5.
@@ -49,6 +53,8 @@ If the flow runs but the result is wrong, run it a little at a time.
 | Stop | Shift + F5 | Stops partway. |
 
 Select the space to the left of an action's number to add a red dot. When you use "Run", the flow pauses there. That's handy when you only want to check the last part of a long flow. Select the dot again to remove it.
+
+{% include shot.html file="features/screens/debug-breakpoint.webp" alt="A red dot to the left of line 7" w="923" h="455" %}
 
 ## Look inside the variables
 

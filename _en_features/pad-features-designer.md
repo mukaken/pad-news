@@ -26,6 +26,10 @@ sources:
 
 This is the screen where you build flows. The list of actions is on the left, the flow is in the middle, and variables, UI elements, and so on are on the right.
 
+{% include shot.html file="features/screens/designer.webp" alt="The flow designer, with actions on the left, the flow in the middle, and variables on the right" w="1512" h="762" max="1000" %}
+
+The screenshots come from version 2612 in the Japanese version of the app and show a sample flow from Microsoft. Names, such as flow names and environment names, are hidden in gray. Select an image to enlarge it.
+
 ## Actions pane
 
 - You can search by part of a name (two or more characters).
@@ -57,7 +61,11 @@ This is the screen where you build flows. The list of actions is on the left, th
 
 This view shows the flow as a connected diagram. It was added in 2607. It's rolling out gradually by region, so you might not see it yet. You can switch between it and the usual list in the "View" menu. Both show the same flow, so a change you make in one appears in the other. You can't switch if the flow has errors.
 
+{% include shot.html file="features/screens/designer-view-menu.webp" alt="The View menu, with the flow checker, variables, UI elements, images, flowchart mode, and more" w="560" h="290" max="560" %}
+
 ## Panes on the right
+
+Switch between them with the icons on the right edge or in the "View" menu.
 
 - **Variables**: View the values of variables, rename them, and so on. For details, see [the variables article]({{ '/en/features/pad-features-variables/' | relative_url }}).
 - **UI elements**: Manage the elements that the flow works with. For details, see [the UI elements article]({{ '/en/features/pad-features-ui-elements/' | relative_url }}).
@@ -66,6 +74,8 @@ This view shows the flow as a connected diagram. It was added in 2607. It's roll
 ## Assets library
 
 Open it from the upper right of the designer. This is where you add components that aren't included by default to a flow.
+
+{% include shot.html file="features/screens/designer-toolbar.webp" alt="The buttons at the top of the designer: recorder, assets library, and search inside the flow" w="574" h="73" max="574" %}
 
 - **Custom actions**: Actions made by your organization.
 - **UI elements collections**: Shared sets of UI elements.

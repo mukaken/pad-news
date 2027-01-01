@@ -21,12 +21,15 @@ PAD has two screens. The **console** is the way in, where you find and run flows
 
 ## Console: find and run
 
-This is the first screen you see when you open PAD.
+The console is the first screen you see when you open PAD. The image shows it with Flows selected on the left.
 
-<div class="scr" role="img" aria-label="Rough layout of the console. New flow button, search, and settings at the top, tabs on the left, list of flows on the right">
-<p class="bar"><b>Top</b>"New flow" button, search, settings</p>
-<div class="panes p2"><p><b>Tabs</b>Home<br>My flows<br>Shared with me<br>Examples</p><p><b>List of flows</b>Each row shows a flow's name, when it was modified, and its status. The buttons in the row run, stop, or edit it.</p></div>
-</div>
+{% include shot.html file="features/screens/console-my-flows.webp" alt="The Flows page of the console, with the page tabs on the left and the list of flows on the right" w="1512" h="762" max="1000" %}
+
+- **Left**: Switch between Home, Flows, Templates, Tests, and Examples. Under Flows, you get the "My flows" and "Shared with me" tabs.
+- **Right**: The list of flows. Each row shows a flow's name, when it was modified, and its status. The buttons in the row run, stop, or edit it.
+- **Top**: "New" is on the left and "Settings" is on the right. The search box is just above the list.
+
+You'll use these two the most.
 
 - **My flows**: The flows you've created. You'll use this one the most.
 - **Examples**: Samples from Microsoft. Right-click one and select "Create a copy" to get your own copy that you can look inside and change.
@@ -35,18 +38,23 @@ This is the first screen you see when you open PAD.
 
 This is a separate screen that opens when you create or edit a flow.
 
-<div class="scr" role="img" aria-label="Rough layout of the flow designer. Save and run at the top, actions on the left, the steps in the middle, variables on the right">
-<p class="bar"><b>Top</b>Save, run, stop, run next action, recorder</p>
-<div class="panes p3"><p><b>Left: actions</b>The list of parts. Use the search box above it to find one.</p><p><b>Middle: workspace</b>You place the parts here. They run from top to bottom.</p><p><b>Right: variables</b>The names of the boxes, and what's in them when you run the flow.</p></div>
-</div>
+{% include shot.html file="features/screens/designer.webp" alt="The flow designer, with actions on the left, the steps in the middle, and variables on the right" w="1512" h="762" max="1000" %}
 
-The two diagrams show rough positions. They aren't copies of the real screens, and the arrangement of the buttons differs by version.
+- **Actions, on the left**: The list of parts. Use the search box above it to find one.
+- **Workspace, in the middle**: You place the parts here. They run from top to bottom.
+- **Variables, on the right**: The names of the boxes, and what's in them when you run the flow.
+- **Top**: Buttons to save, run, stop, run the next action, and open the recorder.
+
+The screenshots come from version 2612 in the Japanese version of the app. The flow designer shows a sample flow from Microsoft, and the names of flows and environments are hidden in gray. Select an image to enlarge it. The arrangement of the buttons differs by version.
 
 ## Create a flow to practice with
 
 Create the flow for the next part now.
 
-1. In the console, select "New flow".
+1. On the console's Home page, select "New flow". On any other page, select "New" at the upper left, and then "Flow".
+
+   {% include shot.html file="features/screens/console-new-menu.webp" alt="The menu that opens when you select New: flow, flow from a template, template, and test case" w="300" h="155" max="300" %}
+
 2. For the flow name, enter `Greeting`.
 3. If you see a setting to enable Power Fx, leave it off. Turning it on changes how you write expressions, and this guide would no longer match.
 4. Select "Create". After a moment, the flow designer opens.

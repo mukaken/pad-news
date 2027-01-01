@@ -28,6 +28,8 @@ sources:
     url: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/use-conditionals"
 ---
 
+The screenshots come from version 2612 in the Japanese version of the app. Select an image to enlarge it.
+
 ## Kinds of variables
 
 - **Flow variables**: Variables that you use only inside the flow.
@@ -35,7 +37,13 @@ sources:
 - **Output variables**: Return results to a cloud flow or parent flow.
 - **Global variables and local variables**: If you select "Local" when you create a subflow, it can have variables that are used only inside it. You can't change this choice after you create the subflow. When you use a global variable from a local subflow, it gets the prefix `global.`. You can't use this in Power Fx flows.
 
+Create input and output variables with the plus button in the variables pane.
+
+{% include shot.html file="features/screens/variables-add-menu.webp" alt="The plus button in the variables pane, with a choice of input or output" w="336" h="455" max="336" %}
+
 ## Variables pane
+
+{% include shot.html file="features/screens/variables-pane.webp" alt="The variables pane, divided into input, output, and flow variables, with seven flow variables listed" w="337" h="460" max="337" %}
 
 - You can search, rename variables, find where they're used, pin them, and filter by type.
 - Mark a variable as **sensitive** to hide its value during debugging. The mark isn't carried over when you move the value to another variable (credential variables are an exception and always stay sensitive). A password typed directly into an action stays visible in the action's settings and the flow definition even if the variable is marked, so don't hardcode one.

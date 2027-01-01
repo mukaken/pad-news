@@ -30,9 +30,17 @@ The console is the first screen you see when you open PAD. You use it to find fl
 
 ## What's on the screen
 
+The screenshots come from version 2612 in the Japanese version of the app. Names, such as flow names and environment names, are hidden in gray. Select an image to enlarge it.
+
+{% include shot.html file="features/screens/console-home.webp" alt="The Home page of the console" w="1512" h="762" max="1000" %}
+
+Use Home, Flows, Templates, Tests, and Examples on the left to switch pages.
+
+{% include shot.html file="features/screens/console-my-flows.webp" alt="The Flows page of the console, with the list of your flows, the filter, and the search box" w="1512" h="762" max="1000" %}
+
 - **Home**: The first screen. It shows getting-started guides.
-- **My flows**: The list of flows you created.
-- **Shared with me**: The list of flows other people have shared with you.
+- **My flows**: The list of flows you created. It's under Flows.
+- **Shared with me**: The list of flows other people have shared with you. It's also under Flows.
 - **Examples**: Sample flows. You can copy one and use it as your own flow.
 - **Tests**: The list of test cases.
 - **Templates**: The list of flow templates, divided into your own and those shared with you.
@@ -41,7 +49,13 @@ The console is the first screen you see when you open PAD. You use it to find fl
 
 ## Create a flow
 
-Select "New flow" and give the flow a name. At this point you can also choose whether to enable Power Fx. You can also copy an example or create a flow from a template.
+Select "New flow" on the Home page, or "New" at the upper left and then "Flow", and give the flow a name. At this point you can also choose whether to enable Power Fx. You can also copy an example or create a flow from a template.
+
+{% include shot.html file="features/screens/console-new-menu.webp" alt="The New menu: flow, flow from a template, template, and test case" w="300" h="155" max="300" %}
+
+The examples are divided into categories such as Excel and web.
+
+{% include shot.html file="features/screens/console-examples.webp" alt="The Examples page, with eight categories of sample flows such as Excel automation and web automation" w="1512" h="762" max="1000" %}
 
 - **Templates**: Added in 2610. You can turn a flow with standardized error handling and logging into a template and use it again and again. A flow created from a template is an independent copy, so it doesn't change if you edit the template later. You need a work or school account, and you can only use templates that have been published.
 
@@ -62,6 +76,10 @@ Select the run button in the flow's row. If the flow has input variables, a scre
 Tags, the timeout, and descriptions written by Copilot are available only with a work or school account. Tags, the timeout, and the setting that saves a screenshot in the logs apply only to flows stored in the new storage format (v2 schema).
 
 ## Settings
+
+Open them from "Settings" at the upper right. They're divided into three tabs: general, updates, and data collection.
+
+{% include shot.html file="features/screens/console-settings.webp" alt="The general tab of the settings: appearance, monitoring/notifications, hotkeys, and confirmation for external runs" w="267" h="737" max="267" %}
 
 - **Appearance**: Choose light, dark, or match the system.
 - **Monitoring/Notifications**: Choose Windows notifications, a dedicated monitoring window, or none.
