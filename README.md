@@ -27,7 +27,8 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `sitemap.xml` | 検索サイトに渡すページの一覧。自動で作られます |
 | `_includes/seo.html` | 検索サイト向けの題名、説明、正規のアドレス、構造化データ |
 | `categories.html` `about.md` `404.html` | 分類ページ、このサイトについて、404 |
-| `_en_news/` `_en_features/` | 英語版の記事。日本語の記事と同じファイル名です |
+| `_en_news/` `_en_features/` `_en_recipes/` `_en_errors/` | 英語版の記事。日本語の記事と同じファイル名です |
+| `assets/quiz/questions.en.json` | 練習問題の英語版。`questions.json` と同じ `id`、同じ順番、同じ答えの位置です。片方を直したら、もう片方も直します |
 | `en/` | 英語版の固定ページと RSS（`/en/`） |
 
 RSS（`feed.xml`）は自動で作られます。
@@ -51,7 +52,7 @@ GitHub のサイト上で「Add file → Create new file」を使えば、ブラ
 
 ## 英語版を追加する
 
-1. 日本語の記事が `_posts/` なら `_en_news/`、`_features/` なら `_en_features/` に、**同じファイル名**で英語の記事を置きます。
+1. 日本語の記事が `_posts/` なら `_en_news/`、`_features/` なら `_en_features/`、`_recipes/` なら `_en_recipes/`、`_errors/` なら `_en_errors/` に、**同じファイル名**で英語の記事を置きます。
 2. `date`、`categories`、`group` は日本語の記事と同じにします。`title`、`summary`、`version`、`sources` の題名は英語にします。
 3. 記事の中のサイト内リンクは `/en/` で始めます（例：`/en/features/pad-features-console/`）。画像は日本語版と同じファイルを使います。
 4. アドレスがそろうと、右上の「English」「日本語」で互いに行き来できます。英語版がない記事の「English」は、英語版のトップに移ります。

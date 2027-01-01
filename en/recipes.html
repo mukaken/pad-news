@@ -1,0 +1,23 @@
+---
+layout: default
+title: PAD recipes
+description: Find out how to build common tasks in Power Automate for desktop, such as going through Excel one row at a time or saving Outlook attachments.
+permalink: /en/recipes/
+---
+<section class="hero">
+  <h1>PAD recipes</h1>
+  <p>Start from what you want to do, and find out how to build it in Power Automate for desktop. Each recipe lists the actions in order, the settings to change, and the places where people get stuck. There are {{ site.en_recipes.size }} recipes in total.</p>
+</section>
+
+{% assign docs = site.en_recipes | sort: "date" %}
+{% assign groups = "excel:Excel,file:Files and folders,text:Text and dates,web:Web,mail:Email,doc:PDF and Word,app:Apps and screens,flow:Flow structure and errors" | split: "," %}
+<ul class="jump">
+{% for g in groups %}{% assign p = g | split: ":" %}<li><a class="chip" href="#{{ p[0] }}">{{ p[1] }}</a></li>
+{% endfor %}</ul>
+
+{% for g in groups %}{% assign p = g | split: ":" %}{% assign items = docs | where: "group", p[0] %}
+<h2 class="group-title" id="{{ p[0] }}">{{ p[1] }} <small>{{ items | size }} {% if items.size == 1 %}recipe{% else %}recipes{% endif %}</small></h2>
+<ul class="recipe-list">
+{% for post in items %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.summary }}</p></li>
+{% endfor %}</ul>
+{% endfor %}

@@ -76,6 +76,12 @@ collections:
   en_features:
     output: true
     permalink: /en/features/:name/
+  en_recipes:
+    output: true
+    permalink: /en/recipes/:name/
+  en_errors:
+    output: true
+    permalink: /en/errors/:name/
   en_start:
     output: true
     permalink: /en/start/:name/
@@ -89,6 +95,16 @@ defaults:
   - scope:
       path: ""
       type: en_features
+    values:
+      lang: en
+  - scope:
+      path: ""
+      type: en_recipes
+    values:
+      lang: en
+  - scope:
+      path: ""
+      type: en_errors
     values:
       lang: en
   - scope:

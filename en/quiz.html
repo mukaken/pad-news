@@ -1,0 +1,30 @@
+---
+layout: default
+title: "PAD practice quiz: 200 questions"
+description: "Multiple-choice practice questions on Power Automate for desktop: 70 beginner, 80 intermediate, and 50 advanced. Answer one at a time and see the answer, explanation, and sources right away."
+permalink: /en/quiz/
+---
+<link rel="stylesheet" href="{{ '/assets/quiz/quiz.css' | relative_url }}">
+<section class="hero">
+  <h1>PAD practice quiz: 200 questions</h1>
+  <p>Multiple-choice questions on Power Automate for desktop. As soon as you choose, you see the answer, an explanation, and the sources. The questions are based on version 2612 (2.75).</p>
+</section>
+<div id="quiz" data-src="{{ '/assets/quiz/questions.en.json' | relative_url }}">
+<div class="top"><p id="score" aria-live="polite">Loading</p>
+<div class="views" role="group" aria-label="View"><button type="button" id="v-solve" aria-pressed="true">One at a time</button><button type="button" id="v-list" aria-pressed="false">List and search</button><button type="button" id="v-big" aria-pressed="false">Large text</button></div></div>
+<div class="filters">
+<label>Level<select id="f-level"><option value="">All</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></label>
+<label>Topic<select id="f-area"><option value="">All</option></select></label>
+<label>Show<select id="f-state"><option value="">All</option><option value="new">Not answered yet</option><option value="ng">Answered wrong</option><option value="mark">Marked</option></select></label>
+<label id="l-order">Order<select id="f-order"><option value="">By number</option><option value="r">Shuffled</option></select></label>
+<label id="l-find" hidden>Search<input id="f-find" type="search" placeholder="Example: selector"></label>
+<p id="count"></p></div>
+<div class="sheet">
+<div id="solve"><p id="empty" hidden></p><div class="cols" id="cols"><article id="q" tabindex="-1"></article><aside><h3>Map of the 200 questions</h3><p>Blue is right, red is wrong. Select a number to go to that question.</p><div id="map"></div></aside></div></div>
+<div class="list" id="list" hidden></div>
+</div>
+<div class="foot"><p>These are our own questions. We checked the answers against Microsoft Learn, the release notes, and the descriptions in the app. We didn't run each question in PAD. The 8 questions that rest partly on inference say "Not checked in PAD".</p>
+<p>Your answers and marks stay only in this browser. They don't move to your other devices.</p><button type="button" id="reset">Clear my answers and start over</button> <button type="button" id="reset2" hidden>Yes, clear them</button></div>
+<noscript><p>This page uses JavaScript. Turn it on in your browser settings.</p></noscript>
+</div>
+<script src="{{ '/assets/quiz/quiz.js' | relative_url }}"></script>
