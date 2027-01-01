@@ -72,3 +72,8 @@ sources:
 - [フォルダーや宛先をフローの外のファイルに書いておく]({{ '/recipes/flow-settings-file/' | relative_url }})
 - [今月の月初と月末の日付を求める]({{ '/recipes/date-month-range/' | relative_url }})
 - [同じ処理を別のフローに分けて、値を渡して呼び出す]({{ '/recipes/flow-child/' | relative_url }})
+
+## 関連するエラー
+
+- [非インタラクティブ モードで…できません]({{ '/errors/non-interactive/' | relative_url }})
+- [型が合わない、演算子を適用できない]({{ '/errors/type-mismatch/' | relative_url }})

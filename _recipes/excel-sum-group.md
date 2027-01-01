@@ -85,3 +85,9 @@ sources:
 - [条件に合う行だけを取り出して別のシートに書く]({{ '/recipes/excel-filter-rows/' | relative_url }})
 - [Excel の重複した行を取り除く]({{ '/recipes/excel-remove-duplicates/' | relative_url }})
 - [Excel の最後の行の下に1行追記する]({{ '/recipes/excel-append-row/' | relative_url }})
+
+## 関連するエラー
+
+- [型が合わない、演算子を適用できない]({{ '/errors/type-mismatch/' | relative_url }})
+- [SQL ステートメントでエラーが発生しました]({{ '/errors/sql-statement-error/' | relative_url }})
+- [データ ソースに接続できません]({{ '/errors/db-connect-failed/' | relative_url }})

@@ -117,3 +117,20 @@ sources:
   <span class="tested"><b>試した設定：</b>12秒違いの2つの日時、単位は日（既定）</span>
   <span class="tested"><b>結果：</b>`0.0001388888888` で始まる数値になった（12秒を日で表した値）。</span>
   {% include shot.html file="features/date-time/02-subtract-dates.webp" alt="「日付の減算」の設定画面" w="620" h="382" %}
+
+## 関連するレシピ
+
+- [文章の中から電話番号や請求番号を抜き出す]({{ '/recipes/text-regex-extract/' | relative_url }})
+- [余分な空白や改行を取り除く]({{ '/recipes/text-cleanup/' | relative_url }})
+- [番号を0で埋める・金額をコンマ区切りにする]({{ '/recipes/text-number-format/' | relative_url }})
+- [「2026年12月25日」のような文字を日付に変える]({{ '/recipes/date-from-text/' | relative_url }})
+- [今月の月初と月末の日付を求める]({{ '/recipes/date-month-range/' | relative_url }})
+- [土日と祝日にはフローを動かさない]({{ '/recipes/date-skip-holiday/' | relative_url }})
+
+## 関連するエラー
+
+- [テキストを有効な数値に変換できません]({{ '/errors/number-convert/' | relative_url }})
+- [指定されたテキスト値を有効な datetime に変換できません]({{ '/errors/datetime-convert/' | relative_url }})
+- [正規表現が有効ではありません]({{ '/errors/regex-invalid/' | relative_url }})
+- [開始インデックスまたは長さが範囲外です]({{ '/errors/subtext-range/' | relative_url }})
+- [型が合わない、演算子を適用できない]({{ '/errors/type-mismatch/' | relative_url }})

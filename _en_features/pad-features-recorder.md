@@ -59,3 +59,8 @@ A flow on your local PC can also work with elements inside a remote screen.
 - **Unsupported combinations**: Windows Home. The Microsoft Store version of PAD doesn't work as it is either, and Microsoft's guidance is to install the Microsoft Visual C++ Redistributable.
 - **Note**: If you minimize the remote window, elements can't be found. Use the "Focus window" action first to bring that window to the front. Captured elements are tied to the machine they were captured on, so to use them on another machine, you need to capture them again there.
 - **Remote control software**: If you operate the PC that runs PAD through software that injects its own libraries into PAD, such as TeamViewer or Quick Assist, PAD might freeze. Microsoft recommends alternatives such as Remote Desktop Connection.
+
+## Related errors
+
+- [Errors on a virtual desktop or in picture-in-picture]({{ '/en/errors/virtual-desktop/' | relative_url }})
+- [Can't capture the elements of a Java app]({{ '/en/errors/java-elements/' | relative_url }})

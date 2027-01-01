@@ -69,3 +69,8 @@ These articles show and explain the settings of the actions used here.
 - [Wait until a file is ready]({{ '/en/recipes/file-wait/' | relative_url }})
 - [Use only the newest file]({{ '/en/recipes/file-latest/' | relative_url }})
 - [Sign in to a website without writing the password in the flow]({{ '/en/recipes/web-login/' | relative_url }})
+
+## Related errors
+
+- [Failed to download from the web]({{ '/en/errors/web-download-failed/' | relative_url }})
+- [Can't click a link or press a button on a web page]({{ '/en/errors/web-click-failed/' | relative_url }})

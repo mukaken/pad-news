@@ -44,3 +44,16 @@ You can choose between 2 engines.
 
 - **Windows OCR**: The default engine. It requires the Windows language pack for the language you want to read. Select the language to read in "OCR engine settings". According to the official reference, the default is English, so check this setting before you read Japanese.
 - **Tesseract**: English, German, Spanish, French, and Italian are included from the start. For Japanese and other languages, you need to provide the language data files and specify them. It requires a CPU that supports AVX2.
+
+## Related recipes
+
+- [Get the invoice number and amount from a PDF]({{ '/en/recipes/pdf-extract-fields/' | relative_url }})
+- [Put a table from a PDF into Excel]({{ '/en/recipes/pdf-table-to-excel/' | relative_url }})
+- [Merge PDFs, or take out only the pages you need]({{ '/en/recipes/pdf-merge-split/' | relative_url }})
+- [Read text from the screen or an image with OCR]({{ '/en/recipes/app-ocr-read/' | relative_url }})
+
+## Related errors
+
+- [Can't extract text or tables from a PDF]({{ '/en/errors/pdf-extract-failed/' | relative_url }})
+- [OCR language isn't installed, or failed to create the OCR engine]({{ '/en/errors/ocr-language/' | relative_url }})
+- [Image or text not found on screen]({{ '/en/errors/image-text-not-found/' | relative_url }})

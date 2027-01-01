@@ -81,3 +81,12 @@ Azure Key Vault と CyberArk の資格情報は、クラウドフローからの
 
 - **ユーザー名とパスワード**：Windows のアカウントを入力するか、資格情報を選びます。
 - **サインインで接続**：Microsoft Entra ID のアカウントでサインインします。有人実行だけで使えます。つなぐ PC は、Microsoft Entra ID か社内の Active Directory に参加している必要があります。フローを動かすときは、同じアカウントで PC にサインインしておきます。社内の Active Directory だけに参加している PC では、使うテナントを先に許可しておきます。
+
+## 関連するエラー
+
+- [コンピューターの登録中にエラーが発生しました]({{ '/errors/machine-registration-failed/' | relative_url }})
+- [資格情報のエラー（WindowsIdentityIncorrect）]({{ '/errors/credentials-invalid/' | relative_url }})
+- [空いているコンピューターがない（NoCandidateMachine）]({{ '/errors/queue-no-machine/' | relative_url }})
+- [資格情報の取得に失敗しました]({{ '/errors/credential-get-failed/' | relative_url }})
+- [無人実行で、画面（セッション）を作れない]({{ '/errors/unattended-session/' | relative_url }})
+- [クラウドから動かしたときの英語のエラー コード一覧]({{ '/errors/desktop-flow-codes/' | relative_url }})

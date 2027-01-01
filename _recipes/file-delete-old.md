@@ -69,3 +69,8 @@ sources:
 - [フォルダーの中のファイルを順に処理する]({{ '/recipes/file-loop-folder/' | relative_url }})
 - [ファイル名に今日の日付を付ける]({{ '/recipes/file-add-date/' | relative_url }})
 - [今月の月初と月末の日付を求める]({{ '/recipes/date-month-range/' | relative_url }})
+
+## 関連するエラー
+
+- [ファイルの移動、コピー、削除ができない]({{ '/errors/file-operation-failed/' | relative_url }})
+- [ファイルやフォルダーが見つからない]({{ '/errors/file-not-found/' | relative_url }})

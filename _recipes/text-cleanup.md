@@ -79,3 +79,9 @@ Write-Output $t.Normalize([Text.NormalizationForm]::FormKC)
 - [2つの表を突き合わせる（VLOOKUP の代わり）]({{ '/recipes/excel-lookup/' | relative_url }})
 - [文章の中から電話番号や請求番号を抜き出す]({{ '/recipes/text-regex-extract/' | relative_url }})
 - [番号を0で埋める・金額をコンマ区切りにする]({{ '/recipes/text-number-format/' | relative_url }})
+
+## 関連するエラー
+
+- [テキストを有効な数値に変換できません]({{ '/errors/number-convert/' | relative_url }})
+- [正規表現が有効ではありません]({{ '/errors/regex-invalid/' | relative_url }})
+- [PowerShell スクリプトを実行できませんでした]({{ '/errors/powershell-failed/' | relative_url }})

@@ -79,3 +79,8 @@ These articles show and explain the settings of the actions used here.
 - [Fill in names and amounts in a Word template]({{ '/en/recipes/word-template/' | relative_url }})
 - [Merge PDFs, or take out only the pages you need]({{ '/en/recipes/pdf-merge-split/' | relative_url }})
 - [Add today's date to a file name]({{ '/en/recipes/file-add-date/' | relative_url }})
+
+## Related errors
+
+- [Failed to run PowerShell script]({{ '/en/errors/powershell-failed/' | relative_url }})
+- [Can't run VBScript]({{ '/en/errors/vbscript-failed/' | relative_url }})

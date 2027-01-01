@@ -66,3 +66,9 @@ PC の調子で起動にかかる時間が変わっても、止まらないフ�
 - [ときどき出る確認画面を閉じる]({{ '/recipes/app-popup-close/' | relative_url }})
 - [ボタンを選べないアプリをキーボードで操作する]({{ '/recipes/app-keyboard/' | relative_url }})
 - [Web ページの表示を待ってから操作する]({{ '/recipes/web-wait-load/' | relative_url }})
+
+## 関連するエラー
+
+- [ウィンドウを取得できません]({{ '/errors/window-not-found/' | relative_url }})
+- [アプリケーションを実行できない、ファイルを開けない]({{ '/errors/run-application-failed/' | relative_url }})
+- [アクションはタイムアウトの秒数以内に完了しませんでした]({{ '/errors/ui-timeout/' | relative_url }})

@@ -63,3 +63,8 @@ sources:
 - [すでに開いているブラウザーのタブを操作する]({{ '/recipes/web-attach-tab/' | relative_url }})
 - [Web ページの表示を待ってから操作する]({{ '/recipes/web-wait-load/' | relative_url }})
 - [動かす前に、使う人に選んでもらう]({{ '/recipes/flow-ask-user/' | relative_url }})
+
+## 関連するエラー
+
+- [資格情報の取得に失敗しました]({{ '/errors/credential-get-failed/' | relative_url }})
+- [セレクターを含む要素が見つかりません]({{ '/errors/web-element-not-found/' | relative_url }})

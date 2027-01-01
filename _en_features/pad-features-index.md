@@ -80,3 +80,11 @@ There are 17 actions that were announced in the release notes but don't appear i
 ## Browse by task
 
 There's also a [collection of links]({{ '/en/features/pad-howto-links/' | relative_url }}) to the official how-to articles, sorted by purpose.
+
+## Related recipes
+
+- [All PAD recipes]({{ '/en/recipes/' | relative_url }})
+
+## Related errors
+
+- [PAD error guide: all articles]({{ '/en/errors/' | relative_url }})

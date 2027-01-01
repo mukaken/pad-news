@@ -59,3 +59,7 @@ These articles show and explain the settings of the actions used here.
 - [Copy only the rows that match a condition to another sheet]({{ '/en/recipes/excel-filter-rows/' | relative_url }})
 - [Remove duplicate rows from Excel]({{ '/en/recipes/excel-remove-duplicates/' | relative_url }})
 - [Read Excel dates and amounts in the form you want]({{ '/en/recipes/excel-date-format/' | relative_url }})
+
+## Related errors
+
+- [Column or property not found]({{ '/en/errors/column-not-found/' | relative_url }})

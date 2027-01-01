@@ -122,3 +122,10 @@ You can't use the following words as variable names or as property names of cust
 ACTION, AND, AS, BLOCK, CALL, CASE, DEFAULT, DISABLE, ELSE, END, ERROR, EXIT, FALSE, FOR, FOREACH, FROM, FUNCTION, GLOBAL, GOTO, IF, IMPORT, IN, INPUT, LABEL, LOOP, MAIN, MOD, NEXT, NO, NOT, ON, OR, OUTPUT, REPEAT, SET, STEP, SWITCH, THEN, THROW, TIMES, TO, TRUE, WAIT, WHILE, XOR, YES
 
 The actions that work with variables are in the [list of variable actions]({{ '/en/features/pad-actions-variables/' | relative_url }}).
+
+## Related errors
+
+- [Syntax error]({{ '/en/errors/syntax-error/' | relative_url }})
+- [A variable doesn't exist or isn't initialized]({{ '/en/errors/variable-not-found/' | relative_url }})
+- [The types don't match, or an operator can't be applied]({{ '/en/errors/type-mismatch/' | relative_url }})
+- [Expression couldn't be evaluated, or division by 0]({{ '/en/errors/expression-failed/' | relative_url }})

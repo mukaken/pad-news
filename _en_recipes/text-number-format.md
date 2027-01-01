@@ -66,3 +66,7 @@ These articles show and explain the settings of the actions used here.
 - [Read Excel dates and amounts in the form you want]({{ '/en/recipes/excel-date-format/' | relative_url }})
 - [Bring a CSV file into Excel without garbled text]({{ '/en/recipes/csv-to-excel/' | relative_url }})
 - [Remove extra spaces and line breaks]({{ '/en/recipes/text-cleanup/' | relative_url }})
+
+## Related errors
+
+- [Can't convert text into a valid number]({{ '/en/errors/number-convert/' | relative_url }})

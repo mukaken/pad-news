@@ -61,3 +61,8 @@ These articles show and explain the settings of the actions used here.
 - [Turn text such as "December 25, 2026" into a date]({{ '/en/recipes/date-from-text/' | relative_url }})
 - [Pad numbers with zeros and add thousands separators]({{ '/en/recipes/text-number-format/' | relative_url }})
 - [Process Excel one row at a time]({{ '/en/recipes/excel-loop-rows/' | relative_url }})
+
+## Related errors
+
+- [The types don't match, or an operator can't be applied]({{ '/en/errors/type-mismatch/' | relative_url }})
+- [Can't convert text into a valid number]({{ '/en/errors/number-convert/' | relative_url }})

@@ -59,3 +59,7 @@ sources:
 - [条件に合う行だけを取り出して別のシートに書く]({{ '/recipes/excel-filter-rows/' | relative_url }})
 - [Excel の重複した行を取り除く]({{ '/recipes/excel-remove-duplicates/' | relative_url }})
 - [Excel の日付や金額を思ったとおりの形で読み取る]({{ '/recipes/excel-date-format/' | relative_url }})
+
+## 関連するエラー
+
+- [列またはプロパティが見つかりません]({{ '/errors/column-not-found/' | relative_url }})

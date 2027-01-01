@@ -75,3 +75,8 @@ Outlook の下書きを開き、宛先、名前、添付の組み合わせを確
 - [Excel を1行ずつ処理する]({{ '/recipes/excel-loop-rows/' | relative_url }})
 - [Excel の表をメールの本文に入れて送る]({{ '/recipes/mail-html-table/' | relative_url }})
 - [処理の結果を Excel の同じ行に書き戻す]({{ '/recipes/excel-write-status/' | relative_url }})
+
+## 関連するエラー
+
+- [Outlook を起動できませんでした]({{ '/errors/outlook-launch-failed/' | relative_url }})
+- [Outlook のアカウントやメール フォルダーが見つからない]({{ '/errors/outlook-folder-not-found/' | relative_url }})

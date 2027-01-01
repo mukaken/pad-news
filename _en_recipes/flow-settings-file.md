@@ -80,3 +80,8 @@ These articles show and explain the settings of the actions used here.
 - [Ask the user to choose before the flow runs]({{ '/en/recipes/flow-ask-user/' | relative_url }})
 - [Move repeated steps into another flow and pass values to it]({{ '/en/recipes/flow-child/' | relative_url }})
 - [Sign in to a website without writing the password in the flow]({{ '/en/recipes/web-login/' | relative_url }})
+
+## Related errors
+
+- [Error parsing the JSON]({{ '/en/errors/json-error/' | relative_url }})
+- [File or folder not found]({{ '/en/errors/file-not-found/' | relative_url }})

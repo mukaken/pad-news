@@ -89,3 +89,15 @@ ms-powerautomate:/console/flow/run?workflowId=フローのID
 - **マシングループ**：複数の PC に仕事を振り分けます。くわしくは[マシンの記事]({{ '/features/pad-features-machines/' | relative_url }})へ。
 
 24時間を超えるような長いフローでは、クラウドフローのアクションのタイムアウトを延ばしておきます。
+
+## 関連するレシピ
+
+- [土日と祝日にはフローを動かさない]({{ '/recipes/date-skip-holiday/' | relative_url }})
+
+## 関連するエラー
+
+- [フローの開始に失敗しました]({{ '/errors/flow-not-start/' | relative_url }})
+- [無人実行で、画面（セッション）を作れない]({{ '/errors/unattended-session/' | relative_url }})
+- [非インタラクティブ モードで…できません]({{ '/errors/non-interactive/' | relative_url }})
+- [空いているコンピューターがない（NoCandidateMachine）]({{ '/errors/queue-no-machine/' | relative_url }})
+- [クラウドから動かしたときの英語のエラー コード一覧]({{ '/errors/desktop-flow-codes/' | relative_url }})

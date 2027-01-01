@@ -73,3 +73,8 @@ These articles show and explain the settings of the actions used here.
 - [Process the files in a folder one by one]({{ '/en/recipes/file-loop-folder/' | relative_url }})
 - [Add a row below the last row in Excel]({{ '/en/recipes/excel-append-row/' | relative_url }})
 - [Remove duplicate rows from Excel]({{ '/en/recipes/excel-remove-duplicates/' | relative_url }})
+
+## Related errors
+
+- [Failed to open Excel document]({{ '/en/errors/excel-file-open-error/' | relative_url }})
+- [Excel instance isn't initialized]({{ '/en/errors/excel-instance-lost/' | relative_url }})

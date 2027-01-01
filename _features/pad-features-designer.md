@@ -84,3 +84,9 @@ sources:
 2605 から、同じフローを開いているほかの人が、画面にアイコンで表示されます。変更が自動で合わさるわけではなく、最後に保存した人の内容で上書きされます。
 
 アクションの中身は、[機能一覧のまとめ]({{ '/features/pad-features-index/' | relative_url }})からグループごとの記事に進めます。止まる原因を調べる機能は[デバッグとテストの記事]({{ '/features/pad-features-debug-test/' | relative_url }})にあります。
+
+## 関連するエラー
+
+- [構文エラーです]({{ '/errors/syntax-error/' | relative_url }})
+- [End ステートメントがありません]({{ '/errors/block-end-missing/' | relative_url }})
+- [フローを保存できない、作れない、一覧に出ない]({{ '/errors/save-create-error/' | relative_url }})

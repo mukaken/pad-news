@@ -64,3 +64,9 @@ sources:
 - [Outlook の添付ファイルをまとめて保存する]({{ '/recipes/mail-save-attachments/' | relative_url }})
 - [1件失敗しても、残りの処理を続ける]({{ '/recipes/flow-skip-error/' | relative_url }})
 - [文章の中から電話番号や請求番号を抜き出す]({{ '/recipes/text-regex-extract/' | relative_url }})
+
+## 関連するエラー
+
+- [メールがあるのに 0 件になる]({{ '/errors/outlook-no-mail/' | relative_url }})
+- [Outlook のアカウントやメール フォルダーが見つからない]({{ '/errors/outlook-folder-not-found/' | relative_url }})
+- [Outlook を起動できませんでした]({{ '/errors/outlook-launch-failed/' | relative_url }})

@@ -76,3 +76,14 @@ These actions operate terminal software for mainframes and AS/400 (IBM i). There
   {% include shot.html file="features/terminal-emulation/07-wait-for-text-on-terminal-session.webp" alt="Settings dialog of the Wait for text on terminal session action, in Japanese" w="582" h="429" %}
 - **Search for text on terminal session**: Searches for text on the screen and returns every location where it's found as a table.
   {% include shot.html file="features/terminal-emulation/08-search-for-text-on-terminal-session.webp" alt="Settings dialog of the Search for text on terminal session action, in Japanese" w="582" h="417" %}
+
+## Related recipes
+
+- [Save an Excel workbook as a PDF]({{ '/en/recipes/excel-to-pdf/' | relative_url }})
+
+## Related errors
+
+- [Failed to run PowerShell script]({{ '/en/errors/powershell-failed/' | relative_url }})
+- [Failed to run Python script]({{ '/en/errors/python-failed/' | relative_url }})
+- [Can't run VBScript]({{ '/en/errors/vbscript-failed/' | relative_url }})
+- [Can't run a JavaScript function on a web page]({{ '/en/errors/javascript-not-run/' | relative_url }})

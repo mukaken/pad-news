@@ -68,3 +68,8 @@ sources:
 - [ひな形のシートをコピーして今月のシートを作る]({{ '/recipes/excel-month-sheet/' | relative_url }})
 - [30日より古いファイルを片付ける]({{ '/recipes/file-delete-old/' | relative_url }})
 - [いちばん新しいファイルを1つだけ使う]({{ '/recipes/file-latest/' | relative_url }})
+
+## 関連するエラー
+
+- [ファイルの移動、コピー、削除ができない]({{ '/errors/file-operation-failed/' | relative_url }})
+- [ファイルやフォルダーが見つからない]({{ '/errors/file-not-found/' | relative_url }})

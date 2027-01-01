@@ -106,3 +106,17 @@ This tool helps you find the cause when PAD isn't working properly. Open it from
 - Time taken to sign in to Windows (from 2608)
 
 It can also collect detailed logs (verbose logs). This slows PAD down, so turn it on only while you reproduce the problem. For problems with runs from the cloud, you can also use the diagnostics in the machine runtime app.
+
+## Related recipes
+
+- [Carry on with the rest when one item fails]({{ '/en/recipes/flow-skip-error/' | relative_url }})
+- [Try again a few times until it works]({{ '/en/recipes/flow-retry/' | relative_url }})
+- [Email yourself a screenshot when the flow fails]({{ '/en/recipes/flow-notify-error/' | relative_url }})
+- [Keep a text log of what the flow did and when]({{ '/en/recipes/flow-log-file/' | relative_url }})
+
+## Related errors
+
+- [How to read an error message and get the details]({{ '/en/errors/how-to-read/' | relative_url }})
+- [Build a flow that doesn't stop (error handling basics)]({{ '/en/errors/error-handling/' | relative_url }})
+- [Syntax error]({{ '/en/errors/syntax-error/' | relative_url }})
+- [The End statement is missing]({{ '/en/errors/block-end-missing/' | relative_url }})

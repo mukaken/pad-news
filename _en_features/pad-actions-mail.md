@@ -70,3 +70,18 @@ These actions support Exchange 2010 through 2013 SP1. For Exchange Online, the o
   {% include shot.html file="features/exchange-server/03-send-exchange-email-message.webp" alt="Settings dialog of the Send Exchange email message action, in Japanese" w="582" h="675" %}
 - **Process Exchange email messages**: Moves messages, deletes them, or marks them as unread.
   {% include shot.html file="features/exchange-server/04-process-exchange-email-messages.webp" alt="Settings dialog of the Process Exchange email messages action, in Japanese" w="582" h="487" %}
+
+## Related recipes
+
+- [Save Outlook attachments in bulk]({{ '/en/recipes/mail-save-attachments/' | relative_url }})
+- [Process only unread email, then move it to a folder]({{ '/en/recipes/mail-unread-move/' | relative_url }})
+- [Send one email to each address in an Excel list]({{ '/en/recipes/mail-send-list/' | relative_url }})
+- [Send an Excel table in the body of an email]({{ '/en/recipes/mail-html-table/' | relative_url }})
+
+## Related errors
+
+- [Failed to launch Outlook]({{ '/en/errors/outlook-launch-failed/' | relative_url }})
+- [Failed to find an Outlook account or mail folder]({{ '/en/errors/outlook-folder-not-found/' | relative_url }})
+- [There are emails, but the result is 0]({{ '/en/errors/outlook-no-mail/' | relative_url }})
+- [Can't sign in to or connect to the IMAP server]({{ '/en/errors/mail-auth-failed/' | relative_url }})
+- [Failed to send email]({{ '/en/errors/mail-send-failed/' | relative_url }})

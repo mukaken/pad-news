@@ -113,3 +113,7 @@ VBScript は Windows で廃止が決まっています。2027年以降に出る 
 - [Power Automate を更新する（前のバージョンに戻すのはサポート外）](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/update_power_automate)
 - [プロキシを設定する](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/proxy-settings)
 - [サインイン接続で使うテナントを許可する](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/allowlist-tenant-for-connect-with-sign-in-and-registration)
+
+## 関連するレシピ
+
+- [逆引きレシピの一覧]({{ '/recipes/' | relative_url }})

@@ -81,3 +81,10 @@ These articles show and explain the settings of the actions used here.
 - [Export a table on a web page to Excel]({{ '/en/recipes/web-table-to-excel/' | relative_url }})
 - [Keep folders and recipients in a file outside the flow]({{ '/en/recipes/flow-settings-file/' | relative_url }})
 - [Try again a few times until it works]({{ '/en/recipes/flow-retry/' | relative_url }})
+
+## Related errors
+
+- [Failed to invoke web service]({{ '/en/errors/web-service-failed/' | relative_url }})
+- [Error parsing the JSON]({{ '/en/errors/json-error/' | relative_url }})
+- [SSL trust and proxy (407) errors]({{ '/en/errors/web-ssl-proxy/' | relative_url }})
+- [Column or property not found]({{ '/en/errors/column-not-found/' | relative_url }})

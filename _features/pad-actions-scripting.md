@@ -88,3 +88,14 @@ PowerShell、VBScript、DOS、Python、JavaScript のアクションでは、や
   {% include shot.html file="features/terminal-emulation/07-wait-for-text-on-terminal-session.webp" alt="「ターミナル セッションでテキストを待機」の設定画面" w="582" h="429" %}
 - **ターミナル セッションのテキストを検索する**（Search for text on terminal session）：画面の中で文字を探し、見つかった場所をすべて表で返します。
   {% include shot.html file="features/terminal-emulation/08-search-for-text-on-terminal-session.webp" alt="「ターミナル セッションのテキストを検索する」の設定画面" w="582" h="417" %}
+
+## 関連するレシピ
+
+- [Excel を PDF にする]({{ '/recipes/excel-to-pdf/' | relative_url }})
+
+## 関連するエラー
+
+- [PowerShell スクリプトを実行できませんでした]({{ '/errors/powershell-failed/' | relative_url }})
+- [Python スクリプトを実行できませんでした]({{ '/errors/python-failed/' | relative_url }})
+- [VBScript を実行できない]({{ '/errors/vbscript-failed/' | relative_url }})
+- [Web ページで JavaScript 関数を実行できない]({{ '/errors/javascript-not-run/' | relative_url }})

@@ -72,3 +72,8 @@ These articles show and explain the settings of the actions used here.
 - [Start an app and wait for its window before you act]({{ '/en/recipes/app-launch-wait/' | relative_url }})
 - [Move repeated steps into another flow and pass values to it]({{ '/en/recipes/flow-child/' | relative_url }})
 - [Carry on with the rest when one item fails]({{ '/en/recipes/flow-skip-error/' | relative_url }})
+
+## Related errors
+
+- [Failed to get window]({{ '/en/errors/window-not-found/' | relative_url }})
+- [Errors from a flow called with "Run desktop flow"]({{ '/en/errors/child-flow-failed/' | relative_url }})

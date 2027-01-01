@@ -71,3 +71,20 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/date-time/01-add-to-datetime.webp" alt="Settings dialog of the Add to datetime action, in Japanese" w="582" h="393" %}
 - **Subtract dates**: Finds the difference between two dates and times in days, hours, minutes, or seconds. It subtracts "Subtract date" from "From date", so you generally put the later date and time in "From date".
   {% include shot.html file="features/date-time/02-subtract-dates.webp" alt="Settings dialog of the Subtract dates action, in Japanese" w="620" h="382" %}
+
+## Related recipes
+
+- [Pick phone numbers and invoice numbers out of text]({{ '/en/recipes/text-regex-extract/' | relative_url }})
+- [Remove extra spaces and line breaks]({{ '/en/recipes/text-cleanup/' | relative_url }})
+- [Pad numbers with zeros and add thousands separators]({{ '/en/recipes/text-number-format/' | relative_url }})
+- [Turn text such as "December 25, 2026" into a date]({{ '/en/recipes/date-from-text/' | relative_url }})
+- [Get the first and last day of this month]({{ '/en/recipes/date-month-range/' | relative_url }})
+- [Don't run the flow on weekends and holidays]({{ '/en/recipes/date-skip-holiday/' | relative_url }})
+
+## Related errors
+
+- [Can't convert text into a valid number]({{ '/en/errors/number-convert/' | relative_url }})
+- [Provided text value can't be converted into a valid datetime]({{ '/en/errors/datetime-convert/' | relative_url }})
+- [The regular expression isn't valid]({{ '/en/errors/regex-invalid/' | relative_url }})
+- [Start index or length is out of range]({{ '/en/errors/subtext-range/' | relative_url }})
+- [The types don't match, or an operator can't be applied]({{ '/en/errors/type-mismatch/' | relative_url }})

@@ -67,3 +67,8 @@ sources:
 - [Excel を1行ずつ処理する]({{ '/recipes/excel-loop-rows/' | relative_url }})
 - [1件失敗しても、残りの処理を続ける]({{ '/recipes/flow-skip-error/' | relative_url }})
 - [Excel の最後の行の下に1行追記する]({{ '/recipes/excel-append-row/' | relative_url }})
+
+## 関連するエラー
+
+- [Excel の読み書きに失敗する]({{ '/errors/excel-busy/' | relative_url }})
+- [Excel を保存できない、読み取り専用と言われる]({{ '/errors/excel-file-in-use/' | relative_url }})

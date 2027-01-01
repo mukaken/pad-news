@@ -81,3 +81,12 @@ A connection is the setting that a cloud flow uses to connect to a machine.
 
 - **Username and password**: Enter a Windows account, or select a credential.
 - **Connect with sign-in**: Sign in with a Microsoft Entra ID account. It works only for attended runs. The PC must be joined to Microsoft Entra ID or an on-premises Active Directory. When a flow runs, someone must be signed in to the PC with the same account. For PCs that are joined only to an on-premises Active Directory, allowlist the tenant first.
+
+## Related errors
+
+- [An error occurred while registering your machine]({{ '/en/errors/machine-registration-failed/' | relative_url }})
+- [Credential errors (WindowsIdentityIncorrect)]({{ '/en/errors/credentials-invalid/' | relative_url }})
+- [No machine is available (NoCandidateMachine)]({{ '/en/errors/queue-no-machine/' | relative_url }})
+- [Failed to get credential]({{ '/en/errors/credential-get-failed/' | relative_url }})
+- [Can't create a session for an unattended run]({{ '/en/errors/unattended-session/' | relative_url }})
+- [Error codes you see when a cloud flow runs a desktop flow]({{ '/en/errors/desktop-flow-codes/' | relative_url }})

@@ -73,3 +73,8 @@ These articles show and explain the settings of the actions used here.
 - [Download a file from the web to a set folder]({{ '/en/recipes/web-download-file/' | relative_url }})
 - [Use only the newest file]({{ '/en/recipes/file-latest/' | relative_url }})
 - [Try again a few times until it works]({{ '/en/recipes/flow-retry/' | relative_url }})
+
+## Related errors
+
+- [File or folder not found]({{ '/en/errors/file-not-found/' | relative_url }})
+- [Can't move, copy, or delete a file]({{ '/en/errors/file-operation-failed/' | relative_url }})

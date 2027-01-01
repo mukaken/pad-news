@@ -79,3 +79,8 @@ Word の文書なら、スクリプトは要りません。「Word を保存」�
 - [Word のひな形に名前や金額を差し込む]({{ '/recipes/word-template/' | relative_url }})
 - [PDF を1つにまとめる・必要なページだけ取り出す]({{ '/recipes/pdf-merge-split/' | relative_url }})
 - [ファイル名に今日の日付を付ける]({{ '/recipes/file-add-date/' | relative_url }})
+
+## 関連するエラー
+
+- [PowerShell スクリプトを実行できませんでした]({{ '/errors/powershell-failed/' | relative_url }})
+- [VBScript を実行できない]({{ '/errors/vbscript-failed/' | relative_url }})

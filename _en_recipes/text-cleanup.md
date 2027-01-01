@@ -79,3 +79,9 @@ These articles show and explain the settings of the actions used here.
 - [Match up two tables (instead of VLOOKUP)]({{ '/en/recipes/excel-lookup/' | relative_url }})
 - [Pick phone numbers and invoice numbers out of text]({{ '/en/recipes/text-regex-extract/' | relative_url }})
 - [Pad numbers with zeros and add thousands separators]({{ '/en/recipes/text-number-format/' | relative_url }})
+
+## Related errors
+
+- [Can't convert text into a valid number]({{ '/en/errors/number-convert/' | relative_url }})
+- [The regular expression isn't valid]({{ '/en/errors/regex-invalid/' | relative_url }})
+- [Failed to run PowerShell script]({{ '/en/errors/powershell-failed/' | relative_url }})

@@ -81,3 +81,11 @@ This feature groups the UI elements you captured and shares them with other flow
 ## AI-powered repair
 
 There's also a feature where AI helps when the screen has changed and an element can't be found. It's covered in the [article on Copilot and AI]({{ '/en/features/pad-features-copilot/' | relative_url }}).
+
+## Related errors
+
+- [Failed to get UI element]({{ '/en/errors/ui-element-not-found/' | relative_url }})
+- [Element with the selector not found]({{ '/en/errors/web-element-not-found/' | relative_url }})
+- [Failed to get window]({{ '/en/errors/window-not-found/' | relative_url }})
+- [Can't capture the elements of a Java app]({{ '/en/errors/java-elements/' | relative_url }})
+- [Image or text not found on screen]({{ '/en/errors/image-text-not-found/' | relative_url }})

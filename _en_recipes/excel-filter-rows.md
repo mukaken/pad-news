@@ -62,3 +62,9 @@ These articles show and explain the settings of the actions used here.
 - [Add up a total for each person]({{ '/en/recipes/excel-sum-group/' | relative_url }})
 - [Match up two tables (instead of VLOOKUP)]({{ '/en/recipes/excel-lookup/' | relative_url }})
 - [Process Excel one row at a time]({{ '/en/recipes/excel-loop-rows/' | relative_url }})
+
+## Related errors
+
+- [The types don't match, or an operator can't be applied]({{ '/en/errors/type-mismatch/' | relative_url }})
+- [Can't find, add, or rename a worksheet]({{ '/en/errors/excel-worksheet-error/' | relative_url }})
+- [Column or property not found]({{ '/en/errors/column-not-found/' | relative_url }})

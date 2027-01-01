@@ -62,3 +62,7 @@ sources:
 - [ファイルができるまで待つ]({{ '/recipes/file-wait/' | relative_url }})
 - [Web からファイルをダウンロードして決まった場所に保存する]({{ '/recipes/web-download-file/' | relative_url }})
 - [CSV を文字化けさせずに Excel に入れる]({{ '/recipes/csv-to-excel/' | relative_url }})
+
+## 関連するエラー
+
+- [インデックスは範囲外です]({{ '/errors/index-out-of-range/' | relative_url }})

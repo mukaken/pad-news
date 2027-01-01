@@ -114,3 +114,8 @@ sources:
 - 人のアカウントの代わりに、サービスプリンシパルで接続を作る方法もあります。ポータルからは作れず、Web API を使います。
 
 デスクトップフローの共有や権限は、[コンソールの記事]({{ '/features/pad-features-console/' | relative_url }})もご覧ください。
+
+## 関連するエラー
+
+- [ポリシーによってブロックされています]({{ '/errors/policy-blocked/' | relative_url }})
+- [フローを保存できない、作れない、一覧に出ない]({{ '/errors/save-create-error/' | relative_url }})

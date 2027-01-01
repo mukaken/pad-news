@@ -72,3 +72,7 @@ These articles show and explain the settings of the actions used here.
 - [Get the first and last day of this month]({{ '/en/recipes/date-month-range/' | relative_url }})
 - [Add a row below the last row in Excel]({{ '/en/recipes/excel-append-row/' | relative_url }})
 - [Carry on with the rest when one item fails]({{ '/en/recipes/flow-skip-error/' | relative_url }})
+
+## Related errors
+
+- [Can't find, add, or rename a worksheet]({{ '/en/errors/excel-worksheet-error/' | relative_url }})

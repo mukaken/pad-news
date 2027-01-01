@@ -61,3 +61,7 @@ These articles show and explain the settings of the actions used here.
 - [Process Excel one row at a time]({{ '/en/recipes/excel-loop-rows/' | relative_url }})
 - [Pad numbers with zeros and add thousands separators]({{ '/en/recipes/text-number-format/' | relative_url }})
 - [Download a file from the web to a set folder]({{ '/en/recipes/web-download-file/' | relative_url }})
+
+## Related errors
+
+- [Can't read a CSV file, or the text is garbled]({{ '/en/errors/csv-read-failed/' | relative_url }})

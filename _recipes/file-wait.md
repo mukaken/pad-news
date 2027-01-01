@@ -73,3 +73,8 @@ sources:
 - [Web からファイルをダウンロードして決まった場所に保存する]({{ '/recipes/web-download-file/' | relative_url }})
 - [いちばん新しいファイルを1つだけ使う]({{ '/recipes/file-latest/' | relative_url }})
 - [うまくいくまで何回かやり直す]({{ '/recipes/flow-retry/' | relative_url }})
+
+## 関連するエラー
+
+- [ファイルやフォルダーが見つからない]({{ '/errors/file-not-found/' | relative_url }})
+- [ファイルの移動、コピー、削除ができない]({{ '/errors/file-operation-failed/' | relative_url }})

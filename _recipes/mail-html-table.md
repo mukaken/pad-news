@@ -77,3 +77,8 @@ sources:
 - [Excel の宛先一覧に1通ずつメールを送る]({{ '/recipes/mail-send-list/' | relative_url }})
 - [条件に合う行だけを取り出して別のシートに書く]({{ '/recipes/excel-filter-rows/' | relative_url }})
 - [エラーのときに画面の画像を付けてメールで知らせる]({{ '/recipes/flow-notify-error/' | relative_url }})
+
+## 関連するエラー
+
+- [Outlook を起動できませんでした]({{ '/errors/outlook-launch-failed/' | relative_url }})
+- [構文エラーです]({{ '/errors/syntax-error/' | relative_url }})

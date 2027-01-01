@@ -72,3 +72,9 @@ sources:
 - [アプリを起動して、画面が出てから操作する]({{ '/recipes/app-launch-wait/' | relative_url }})
 - [画面や画像の文字を OCR で読み取る]({{ '/recipes/app-ocr-read/' | relative_url }})
 - [ときどき出る確認画面を閉じる]({{ '/recipes/app-popup-close/' | relative_url }})
+
+## 関連するエラー
+
+- [エラーは出ないのに、クリックや入力が効かない]({{ '/errors/ui-click-no-effect/' | relative_url }})
+- [アプリの権限が違うとき、画面がロックされているとき（UIPI）]({{ '/errors/app-elevated/' | relative_url }})
+- [Java のアプリの部品を取れない]({{ '/errors/java-elements/' | relative_url }})

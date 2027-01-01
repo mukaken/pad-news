@@ -80,3 +80,8 @@ These articles show and explain the settings of the actions used here.
 - [Email yourself a screenshot when the flow fails]({{ '/en/recipes/flow-notify-error/' | relative_url }})
 - [Add a row below the last row in Excel]({{ '/en/recipes/excel-append-row/' | relative_url }})
 - [Clear out files older than 30 days]({{ '/en/recipes/file-delete-old/' | relative_url }})
+
+## Related errors
+
+- [How to read an error message and get the details]({{ '/en/errors/how-to-read/' | relative_url }})
+- [Can't move, copy, or delete a file]({{ '/en/errors/file-operation-failed/' | relative_url }})

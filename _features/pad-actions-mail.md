@@ -70,3 +70,18 @@ sources:
   {% include shot.html file="features/exchange-server/03-send-exchange-email-message.webp" alt="「Exchange メール メッセージを送信」の設定画面" w="582" h="675" %}
 - **Exchange メール メッセージを処理**（Process Exchange email messages）：メールを移動、削除、未読に戻します。
   {% include shot.html file="features/exchange-server/04-process-exchange-email-messages.webp" alt="「Exchange メール メッセージを処理」の設定画面" w="582" h="487" %}
+
+## 関連するレシピ
+
+- [Outlook の添付ファイルをまとめて保存する]({{ '/recipes/mail-save-attachments/' | relative_url }})
+- [未読メールだけを処理して、終わったらフォルダーに移す]({{ '/recipes/mail-unread-move/' | relative_url }})
+- [Excel の宛先一覧に1通ずつメールを送る]({{ '/recipes/mail-send-list/' | relative_url }})
+- [Excel の表をメールの本文に入れて送る]({{ '/recipes/mail-html-table/' | relative_url }})
+
+## 関連するエラー
+
+- [Outlook を起動できませんでした]({{ '/errors/outlook-launch-failed/' | relative_url }})
+- [Outlook のアカウントやメール フォルダーが見つからない]({{ '/errors/outlook-folder-not-found/' | relative_url }})
+- [メールがあるのに 0 件になる]({{ '/errors/outlook-no-mail/' | relative_url }})
+- [IMAP サーバーで認証できない、接続できない]({{ '/errors/mail-auth-failed/' | relative_url }})
+- [メール メッセージを送信できませんでした]({{ '/errors/mail-send-failed/' | relative_url }})

@@ -82,3 +82,13 @@ All you specify is the service name. Always make sure that a service is safe to 
   {% include shot.html file="features/windows-services/05-pause-service.webp" alt="Settings dialog of the Pause service action, in Japanese" w="582" h="393" %}
 - **Resume service**: Resumes a paused service.
   {% include shot.html file="features/windows-services/06-resume-service.webp" alt="Settings dialog of the Resume service action, in Japanese" w="582" h="393" %}
+
+## Related recipes
+
+- [Start an app and wait for its window before you act]({{ '/en/recipes/app-launch-wait/' | relative_url }})
+
+## Related errors
+
+- [Can't run an application or open a file]({{ '/en/errors/run-application-failed/' | relative_url }})
+- [Can't print document]({{ '/en/errors/print-failed/' | relative_url }})
+- [Failed to take screenshot]({{ '/en/errors/screenshot-failed/' | relative_url }})

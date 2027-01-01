@@ -80,3 +80,11 @@ Power Automate for desktop（PAD）でできることを、公式ドキュメン
 ## やりたいことから探す
 
 公式のハウツー記事を目的別に並べた[リンク集]({{ '/features/pad-howto-links/' | relative_url }})もあります。
+
+## 関連するレシピ
+
+- [逆引きレシピの一覧]({{ '/recipes/' | relative_url }})
+
+## 関連するエラー
+
+- [エラー逆引き集の一覧]({{ '/errors/' | relative_url }})

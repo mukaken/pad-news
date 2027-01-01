@@ -67,3 +67,8 @@ These articles show and explain the settings of the actions used here.
 - [Pick phone numbers and invoice numbers out of text]({{ '/en/recipes/text-regex-extract/' | relative_url }})
 - [Read text from the screen or an image with OCR]({{ '/en/recipes/app-ocr-read/' | relative_url }})
 - [Save Outlook attachments in bulk]({{ '/en/recipes/mail-save-attachments/' | relative_url }})
+
+## Related errors
+
+- [Can't extract text or tables from a PDF]({{ '/en/errors/pdf-extract-failed/' | relative_url }})
+- [Can't convert text into a valid number]({{ '/en/errors/number-convert/' | relative_url }})

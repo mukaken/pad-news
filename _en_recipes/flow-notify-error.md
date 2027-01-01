@@ -85,3 +85,9 @@ These articles show and explain the settings of the actions used here.
 - [Carry on with the rest when one item fails]({{ '/en/recipes/flow-skip-error/' | relative_url }})
 - [Keep a text log of what the flow did and when]({{ '/en/recipes/flow-log-file/' | relative_url }})
 - [Send an Excel table in the body of an email]({{ '/en/recipes/mail-html-table/' | relative_url }})
+
+## Related errors
+
+- [Build a flow that doesn't stop (error handling basics)]({{ '/en/errors/error-handling/' | relative_url }})
+- [Failed to take screenshot]({{ '/en/errors/screenshot-failed/' | relative_url }})
+- [Failed to launch Outlook]({{ '/en/errors/outlook-launch-failed/' | relative_url }})

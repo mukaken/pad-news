@@ -76,3 +76,8 @@ These articles show and explain the settings of the actions used here.
 - [Keep folders and recipients in a file outside the flow]({{ '/en/recipes/flow-settings-file/' | relative_url }})
 - [Close a confirmation box that only appears sometimes]({{ '/en/recipes/app-popup-close/' | relative_url }})
 - [Keep a text log of what the flow did and when]({{ '/en/recipes/flow-log-file/' | relative_url }})
+
+## Related errors
+
+- [Errors from a flow called with "Run desktop flow"]({{ '/en/errors/child-flow-failed/' | relative_url }})
+- [Build a flow that doesn't stop (error handling basics)]({{ '/en/errors/error-handling/' | relative_url }})

@@ -59,3 +59,8 @@ These articles show and explain the settings of the actions used here.
 - [Sign in to a website without writing the password in the flow]({{ '/en/recipes/web-login/' | relative_url }})
 - [Wait for a web page to appear before you act]({{ '/en/recipes/web-wait-load/' | relative_url }})
 - [Start an app and wait for its window before you act]({{ '/en/recipes/app-launch-wait/' | relative_url }})
+
+## Related errors
+
+- [Failed to assume control of the browser]({{ '/en/errors/browser-control-failed/' | relative_url }})
+- [Communication with the browser failed (browser extension errors)]({{ '/en/errors/browser-extension/' | relative_url }})

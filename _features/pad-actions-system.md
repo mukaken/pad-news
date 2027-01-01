@@ -108,3 +108,13 @@ Windows そのものを操作するアクションです。サービスの操作
   {% include shot.html file="features/windows-services/05-pause-service.webp" alt="「サービスを一時停止」の設定画面" w="582" h="393" %}
 - **サービスを再開**（Resume service）：一時停止したサービスを再開します。
   {% include shot.html file="features/windows-services/06-resume-service.webp" alt="「サービスを再開」の設定画面" w="582" h="393" %}
+
+## 関連するレシピ
+
+- [アプリを起動して、画面が出てから操作する]({{ '/recipes/app-launch-wait/' | relative_url }})
+
+## 関連するエラー
+
+- [アプリケーションを実行できない、ファイルを開けない]({{ '/errors/run-application-failed/' | relative_url }})
+- [ドキュメントを印刷できません]({{ '/errors/print-failed/' | relative_url }})
+- [スクリーンショットを取得できませんでした]({{ '/errors/screenshot-failed/' | relative_url }})

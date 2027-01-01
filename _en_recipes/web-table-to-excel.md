@@ -60,3 +60,8 @@ These articles show and explain the settings of the actions used here.
 - [Wait for a web page to appear before you act]({{ '/en/recipes/web-wait-load/' | relative_url }})
 - [Add a row below the last row in Excel]({{ '/en/recipes/excel-append-row/' | relative_url }})
 - [Call a web API and read values from the JSON]({{ '/en/recipes/web-api-json/' | relative_url }})
+
+## Related errors
+
+- [Can't select from a drop-down list, or extract web data]({{ '/en/errors/web-dropdown-extract/' | relative_url }})
+- [Communication with the browser failed (browser extension errors)]({{ '/en/errors/browser-extension/' | relative_url }})

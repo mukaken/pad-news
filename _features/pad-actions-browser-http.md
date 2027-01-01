@@ -112,3 +112,23 @@ sources:
 
 - **Web コントロールを取得**（Get web control）：実行時の値で対象が変わる Web 要素を変数に入れます。2606 で追加されました。
   {% include shot.html file="features/browser-automation-web-data-extraction/05-get-web-control.webp" alt="「Web コントロールを取得」の設定画面" w="620" h="295" %}
+
+## 関連するレシピ
+
+- [Web ページの表示を待ってから操作する]({{ '/recipes/web-wait-load/' | relative_url }})
+- [Excel の一覧を Web の入力フォームに1件ずつ入れる]({{ '/recipes/web-form-from-excel/' | relative_url }})
+- [Web ページの表を Excel に書き出す]({{ '/recipes/web-table-to-excel/' | relative_url }})
+- [パスワードをフローに書かずに Web にサインインする]({{ '/recipes/web-login/' | relative_url }})
+- [すでに開いているブラウザーのタブを操作する]({{ '/recipes/web-attach-tab/' | relative_url }})
+- [Web からファイルをダウンロードして決まった場所に保存する]({{ '/recipes/web-download-file/' | relative_url }})
+- [Web API を呼び出して JSON から値を取り出す]({{ '/recipes/web-api-json/' | relative_url }})
+
+## 関連するエラー
+
+- [セレクターを含む要素が見つかりません]({{ '/errors/web-element-not-found/' | relative_url }})
+- [Web ページのリンクやボタンを押せない]({{ '/errors/web-click-failed/' | relative_url }})
+- [ブラウザーを制御することができませんでした]({{ '/errors/browser-control-failed/' | relative_url }})
+- [ブラウザーとの通信が失敗しました（拡張機能のエラー）]({{ '/errors/browser-extension/' | relative_url }})
+- [ドロップダウンを選べない、Web のデータを抽出できない]({{ '/errors/web-dropdown-extract/' | relative_url }})
+- [Web サービスを呼び出すことができませんでした]({{ '/errors/web-service-failed/' | relative_url }})
+- [ブラウザーと Web のエラーをすべて見る]({{ '/errors/#web' | relative_url }})

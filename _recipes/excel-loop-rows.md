@@ -58,3 +58,9 @@ sources:
 - [処理の結果を Excel の同じ行に書き戻す]({{ '/recipes/excel-write-status/' | relative_url }})
 - [1件失敗しても、残りの処理を続ける]({{ '/recipes/flow-skip-error/' | relative_url }})
 - [Excel の一覧を Web の入力フォームに1件ずつ入れる]({{ '/recipes/web-form-from-excel/' | relative_url }})
+
+## 関連するエラー
+
+- [列またはプロパティが見つかりません]({{ '/errors/column-not-found/' | relative_url }})
+- [式は list、datatable、または datarow である必要があります]({{ '/errors/foreach-type/' | relative_url }})
+- [Excel ドキュメントを開くことができませんでした]({{ '/errors/excel-file-open-error/' | relative_url }})

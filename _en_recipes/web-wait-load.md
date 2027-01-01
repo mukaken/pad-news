@@ -62,3 +62,7 @@ These articles show and explain the settings of the actions used here.
 - [Fill in a web form from an Excel list, one row at a time]({{ '/en/recipes/web-form-from-excel/' | relative_url }})
 - [Try again a few times until it works]({{ '/en/recipes/flow-retry/' | relative_url }})
 - [Start an app and wait for its window before you act]({{ '/en/recipes/app-launch-wait/' | relative_url }})
+
+## Related errors
+
+- [Element with the selector not found]({{ '/en/errors/web-element-not-found/' | relative_url }})

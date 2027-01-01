@@ -134,3 +134,19 @@ sources:
   <span class="tested"><b>試した設定：</b>拡張子が .zip ではない ZIP、パスワードなし</span>
   <span class="tested"><b>結果：</b>宛先のフォルダーに、元と同じ120バイトのファイルができた。拡張子が .zip でなくても解凍できた。</span>
   {% include shot.html file="features/compression/02-unzip-files.webp" alt="「ファイルの解凍」の設定画面" w="582" h="440" %}
+
+## 関連するレシピ
+
+- [フォルダーの中のファイルを順に処理する]({{ '/recipes/file-loop-folder/' | relative_url }})
+- [いちばん新しいファイルを1つだけ使う]({{ '/recipes/file-latest/' | relative_url }})
+- [ファイル名に今日の日付を付ける]({{ '/recipes/file-add-date/' | relative_url }})
+- [ファイル名を見てフォルダーに振り分ける]({{ '/recipes/file-sort-folder/' | relative_url }})
+- [ファイルができるまで待つ]({{ '/recipes/file-wait/' | relative_url }})
+- [30日より古いファイルを片付ける]({{ '/recipes/file-delete-old/' | relative_url }})
+- [CSV を文字化けさせずに Excel に入れる]({{ '/recipes/csv-to-excel/' | relative_url }})
+
+## 関連するエラー
+
+- [ファイルやフォルダーが見つからない]({{ '/errors/file-not-found/' | relative_url }})
+- [ファイルの移動、コピー、削除ができない]({{ '/errors/file-operation-failed/' | relative_url }})
+- [CSV を読み取れない、文字化けする]({{ '/errors/csv-read-failed/' | relative_url }})

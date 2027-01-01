@@ -115,3 +115,21 @@ The release notes announced these actions as new, but they don't appear in the l
   {% include shot.html file="features/variables/20-evaluate-power-fx-expression.webp" alt="Settings dialog of the Evaluate Power Fx expression action, in Japanese" w="658" h="402" %}
 
 For the types of variables and how to write expressions enclosed in %, see [the article on variables and expressions]({{ '/en/features/pad-features-variables/' | relative_url }}).
+
+## Related recipes
+
+- [Copy only the rows that match a condition to another sheet]({{ '/en/recipes/excel-filter-rows/' | relative_url }})
+- [Match up two tables (instead of VLOOKUP)]({{ '/en/recipes/excel-lookup/' | relative_url }})
+- [Remove duplicate rows from Excel]({{ '/en/recipes/excel-remove-duplicates/' | relative_url }})
+- [Add up a total for each person]({{ '/en/recipes/excel-sum-group/' | relative_url }})
+- [Call a web API and read values from the JSON]({{ '/en/recipes/web-api-json/' | relative_url }})
+
+## Related errors
+
+- [A variable doesn't exist or isn't initialized]({{ '/en/errors/variable-not-found/' | relative_url }})
+- [The types don't match, or an operator can't be applied]({{ '/en/errors/type-mismatch/' | relative_url }})
+- [Index is out of range]({{ '/en/errors/index-out-of-range/' | relative_url }})
+- [Column or property not found]({{ '/en/errors/column-not-found/' | relative_url }})
+- [Can't add a row or a value to a data table]({{ '/en/errors/datatable-error/' | relative_url }})
+- [Error parsing the JSON]({{ '/en/errors/json-error/' | relative_url }})
+- [See all expression and variable errors]({{ '/en/errors/#design' | relative_url }})

@@ -72,3 +72,7 @@ sources:
 - [PDF の請求書から番号と金額を取り出す]({{ '/recipes/pdf-extract-fields/' | relative_url }})
 - [Excel の最後の行の下に1行追記する]({{ '/recipes/excel-append-row/' | relative_url }})
 - [Web ページの表を Excel に書き出す]({{ '/recipes/web-table-to-excel/' | relative_url }})
+
+## 関連するエラー
+
+- [PDF からテキストやテーブルを抽出できない]({{ '/errors/pdf-extract-failed/' | relative_url }})

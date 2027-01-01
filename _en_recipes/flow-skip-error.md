@@ -72,3 +72,9 @@ These articles show and explain the settings of the actions used here.
 - [Write each result back to the same row in Excel]({{ '/en/recipes/excel-write-status/' | relative_url }})
 - [Try again a few times until it works]({{ '/en/recipes/flow-retry/' | relative_url }})
 - [Email yourself a screenshot when the flow fails]({{ '/en/recipes/flow-notify-error/' | relative_url }})
+
+## Related errors
+
+- [Build a flow that doesn't stop (error handling basics)]({{ '/en/errors/error-handling/' | relative_url }})
+- [Index is out of range]({{ '/en/errors/index-out-of-range/' | relative_url }})
+- [Expression couldn't be evaluated, or division by 0]({{ '/en/errors/expression-failed/' | relative_url }})

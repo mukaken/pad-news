@@ -143,3 +143,12 @@ Access 2013 以降が必要です。表、クエリ、マクロの名前は、�
   {% include shot.html file="features/powerpoint/04-close-powerpoint.webp" alt="「Close PowerPoint」の設定画面" w="582" h="393" %}
 
 PowerPoint のアクションは、日本語の画面でも英語の名前で表示されます。
+
+## 関連するレシピ
+
+- [Word のひな形に名前や金額を差し込む]({{ '/recipes/word-template/' | relative_url }})
+
+## 関連するエラー
+
+- [データ ソースに接続できません]({{ '/errors/db-connect-failed/' | relative_url }})
+- [SQL ステートメントでエラーが発生しました]({{ '/errors/sql-statement-error/' | relative_url }})

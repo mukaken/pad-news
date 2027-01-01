@@ -61,3 +61,7 @@ sources:
 - [Excel を1行ずつ処理する]({{ '/recipes/excel-loop-rows/' | relative_url }})
 - [番号を0で埋める・金額をコンマ区切りにする]({{ '/recipes/text-number-format/' | relative_url }})
 - [Web からファイルをダウンロードして決まった場所に保存する]({{ '/recipes/web-download-file/' | relative_url }})
+
+## 関連するエラー
+
+- [CSV を読み取れない、文字化けする]({{ '/errors/csv-read-failed/' | relative_url }})

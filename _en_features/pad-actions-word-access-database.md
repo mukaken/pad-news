@@ -97,3 +97,12 @@ This group was added in 2607. The list of actions on Learn doesn't have a page f
   {% include shot.html file="features/powerpoint/04-close-powerpoint.webp" alt="Settings dialog of the Close PowerPoint action, in Japanese" w="582" h="393" %}
 
 The PowerPoint actions appear under these English names even in the Japanese version of the app.
+
+## Related recipes
+
+- [Fill in names and amounts in a Word template]({{ '/en/recipes/word-template/' | relative_url }})
+
+## Related errors
+
+- [Can't connect to data source]({{ '/en/errors/db-connect-failed/' | relative_url }})
+- [Error in SQL statement]({{ '/en/errors/sql-statement-error/' | relative_url }})

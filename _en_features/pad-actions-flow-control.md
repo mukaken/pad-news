@@ -82,3 +82,19 @@ In If, Else if, and Case, you can choose from 16 comparison operators, such as "
   {% include shot.html file="features/run-flow/01-run-desktop-flow.webp" alt="Settings dialog of the Run desktop flow action, in Japanese" w="618" h="418" %}
 
 If you turn off the "Wait for flow to complete" setting, which is on by default, the child flow can run at the same time as the parent flow. In that case, you can't receive the child flow's output variables. Up to 6 flows can run alongside the parent flow, including flows called from child flows. When the parent flow ends, any child flows still running stop too. You can't set up flows so that they call each other. In organization tenants, the flows must be in the same environment.
+
+## Related recipes
+
+- [Carry on with the rest when one item fails]({{ '/en/recipes/flow-skip-error/' | relative_url }})
+- [Try again a few times until it works]({{ '/en/recipes/flow-retry/' | relative_url }})
+- [Move repeated steps into another flow and pass values to it]({{ '/en/recipes/flow-child/' | relative_url }})
+- [Process Excel one row at a time]({{ '/en/recipes/excel-loop-rows/' | relative_url }})
+- [Process the files in a folder one by one]({{ '/en/recipes/file-loop-folder/' | relative_url }})
+
+## Related errors
+
+- [Build a flow that doesn't stop (error handling basics)]({{ '/en/errors/error-handling/' | relative_url }})
+- [Expression must be a list, datatable, or datarow]({{ '/en/errors/foreach-type/' | relative_url }})
+- [Index is out of range]({{ '/en/errors/index-out-of-range/' | relative_url }})
+- [The End statement is missing]({{ '/en/errors/block-end-missing/' | relative_url }})
+- [Errors from a flow called with "Run desktop flow"]({{ '/en/errors/child-flow-failed/' | relative_url }})

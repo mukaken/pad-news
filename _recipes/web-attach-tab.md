@@ -59,3 +59,8 @@ sources:
 - [パスワードをフローに書かずに Web にサインインする]({{ '/recipes/web-login/' | relative_url }})
 - [Web ページの表示を待ってから操作する]({{ '/recipes/web-wait-load/' | relative_url }})
 - [アプリを起動して、画面が出てから操作する]({{ '/recipes/app-launch-wait/' | relative_url }})
+
+## 関連するエラー
+
+- [ブラウザーを制御することができませんでした]({{ '/errors/browser-control-failed/' | relative_url }})
+- [ブラウザーとの通信が失敗しました（拡張機能のエラー）]({{ '/errors/browser-extension/' | relative_url }})

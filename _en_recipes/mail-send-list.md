@@ -75,3 +75,8 @@ These articles show and explain the settings of the actions used here.
 - [Process Excel one row at a time]({{ '/en/recipes/excel-loop-rows/' | relative_url }})
 - [Send an Excel table in the body of an email]({{ '/en/recipes/mail-html-table/' | relative_url }})
 - [Write each result back to the same row in Excel]({{ '/en/recipes/excel-write-status/' | relative_url }})
+
+## Related errors
+
+- [Failed to launch Outlook]({{ '/en/errors/outlook-launch-failed/' | relative_url }})
+- [Failed to find an Outlook account or mail folder]({{ '/en/errors/outlook-folder-not-found/' | relative_url }})

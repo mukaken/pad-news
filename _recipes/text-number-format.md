@@ -66,3 +66,7 @@ sources:
 - [Excel の日付や金額を思ったとおりの形で読み取る]({{ '/recipes/excel-date-format/' | relative_url }})
 - [CSV を文字化けさせずに Excel に入れる]({{ '/recipes/csv-to-excel/' | relative_url }})
 - [余分な空白や改行を取り除く]({{ '/recipes/text-cleanup/' | relative_url }})
+
+## 関連するエラー
+
+- [テキストを有効な数値に変換できません]({{ '/errors/number-convert/' | relative_url }})

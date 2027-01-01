@@ -86,3 +86,9 @@ sources:
 - 2.62 以降と、v2 スキーマという形式で保存する環境が必要です。機能は環境ごとに順に届き、管理者は Power Platform 管理センターの環境の設定で確認できます。
 - 古い版は12か月で消えます。最後に公開した版は残ります。
 - 公式の説明では、環境に機能が届いたあとはオフにできません。一方、2606 のリリースノートには、組織単位で使わない設定が加わったとあります。
+
+## 関連するエラー
+
+- [Power Automate が起動しない、通信エラーになる]({{ '/errors/app-communication-error/' | relative_url }})
+- [フローの開始に失敗しました]({{ '/errors/flow-not-start/' | relative_url }})
+- [フローを保存できない、作れない、一覧に出ない]({{ '/errors/save-create-error/' | relative_url }})

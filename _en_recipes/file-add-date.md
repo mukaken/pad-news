@@ -68,3 +68,8 @@ These articles show and explain the settings of the actions used here.
 - [Copy a template sheet to make this month's sheet]({{ '/en/recipes/excel-month-sheet/' | relative_url }})
 - [Clear out files older than 30 days]({{ '/en/recipes/file-delete-old/' | relative_url }})
 - [Use only the newest file]({{ '/en/recipes/file-latest/' | relative_url }})
+
+## Related errors
+
+- [Can't move, copy, or delete a file]({{ '/en/errors/file-operation-failed/' | relative_url }})
+- [File or folder not found]({{ '/en/errors/file-not-found/' | relative_url }})

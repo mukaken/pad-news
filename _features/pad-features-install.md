@@ -68,3 +68,11 @@ Edge、Chrome、Firefox を操作するには、Power Automate の拡張機能�
 - **プロキシ**：何もしなければ、Windows のプロキシの設定に従います。別のプロキシを使う、プロキシを使わない、といった設定は、4つの設定ファイルかレジストリで決めます。レジストリにプロキシの設定が1つでもあると、設定ファイルは無視されます。
 - **ファイアウォール**：許可が必要なドメインは、[PAD の通信先まとめ]({{ '/2027/01/01/pad-network-endpoints/' | relative_url }})にあります。
 - **管理者としての実行**：管理者権限で動くアプリや、守られたフォルダーを扱うときは、Power Automate も管理者として起動します。ただし、この方法はクラウドフローから動かすときには効きません。2.68 からは、レジストリの設定（UI アクセス）で、管理者として起動しなくても、管理者権限で動くアプリを操作できます。この設定のときは、そうしたアプリの部品を Ctrl と左クリックではうまく取り込めないので、「ツール」の「UI 要素を調査する」から取り込みます。2.72 からは、フローを管理者の権限で動かす設定もあります。どちらも既定ではオフです。
+
+## 関連するエラー
+
+- [インストールや更新ができない]({{ '/errors/install-update-error/' | relative_url }})
+- [Power Automate が起動しない、通信エラーになる]({{ '/errors/app-communication-error/' | relative_url }})
+- [ブラウザーとの通信が失敗しました（拡張機能のエラー）]({{ '/errors/browser-extension/' | relative_url }})
+- [ブラウザーを制御することができませんでした]({{ '/errors/browser-control-failed/' | relative_url }})
+- [より新しい Power Automate で生成されたフローです]({{ '/errors/newer-version-flow/' | relative_url }})

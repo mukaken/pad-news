@@ -61,3 +61,8 @@ These articles show and explain the settings of the actions used here.
 - [Remove extra spaces and line breaks]({{ '/en/recipes/text-cleanup/' | relative_url }})
 - [Get the invoice number and amount from a PDF]({{ '/en/recipes/pdf-extract-fields/' | relative_url }})
 - [Work an app with the keyboard when you can't select its buttons]({{ '/en/recipes/app-keyboard/' | relative_url }})
+
+## Related errors
+
+- [OCR language isn't installed, or failed to create the OCR engine]({{ '/en/errors/ocr-language/' | relative_url }})
+- [Image or text not found on screen]({{ '/en/errors/image-text-not-found/' | relative_url }})

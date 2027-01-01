@@ -112,3 +112,14 @@ sources:
   <span class="tested"><b>試した設定：</b>設定なし</span>
   <span class="tested"><b>結果：</b>直後に取得すると、中身は空だった。</span>
   {% include shot.html file="features/clipboard/03-clear-clipboard-contents.webp" alt="「クリップボードの内容をクリア」の設定画面" w="582" h="231" %}
+
+## 関連するレシピ
+
+- [動かす前に、使う人に選んでもらう]({{ '/recipes/flow-ask-user/' | relative_url }})
+- [ボタンを選べないアプリをキーボードで操作する]({{ '/recipes/app-keyboard/' | relative_url }})
+
+## 関連するエラー
+
+- [非インタラクティブ モードで…できません]({{ '/errors/non-interactive/' | relative_url }})
+- [エラーは出ないのに、クリックや入力が効かない]({{ '/errors/ui-click-no-effect/' | relative_url }})
+- [画像が見つかりません、画面でテキストが見つかりません]({{ '/errors/image-text-not-found/' | relative_url }})

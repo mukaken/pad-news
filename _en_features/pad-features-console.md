@@ -86,3 +86,9 @@ You can keep drafts and published versions separately. The published version is 
 - You need 2.62 or later and an environment that stores flows in the format called the v2 schema. The feature reaches environments gradually, and admins can check for it in the environment settings in the Power Platform admin center.
 - Old versions are deleted after 12 months. The last published version is kept.
 - According to the official documentation, you can't turn the feature off once it reaches your environment. On the other hand, the 2606 release notes say that an organization-level opt-out was added.
+
+## Related errors
+
+- [Power Automate won't start, or shows a communication error]({{ '/en/errors/app-communication-error/' | relative_url }})
+- [Failed to start the flow]({{ '/en/errors/flow-not-start/' | relative_url }})
+- [Can't save or create a flow, or the flow isn't listed]({{ '/en/errors/save-create-error/' | relative_url }})

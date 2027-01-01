@@ -114,3 +114,8 @@ You package flows in a solution and move them through the development, test, and
 - You can also create connections with a service principal instead of a person's account. You can't do this in the portal, so you use the Web API.
 
 For more about sharing desktop flows and permissions, see also [the console article]({{ '/en/features/pad-features-console/' | relative_url }}).
+
+## Related errors
+
+- [Blocked by a policy]({{ '/en/errors/policy-blocked/' | relative_url }})
+- [Can't save or create a flow, or the flow isn't listed]({{ '/en/errors/save-create-error/' | relative_url }})

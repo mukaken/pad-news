@@ -82,3 +82,19 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/compression/01-zip-files.webp" alt="Settings dialog of the ZIP files action, in Japanese" w="582" h="476" %}
 - **Unzip files**: Extracts a ZIP file. You can specify which files to extract or exclude with a pattern such as `*.txt`. Files with the same name are overwritten.
   {% include shot.html file="features/compression/02-unzip-files.webp" alt="Settings dialog of the Unzip files action, in Japanese" w="582" h="440" %}
+
+## Related recipes
+
+- [Process the files in a folder one by one]({{ '/en/recipes/file-loop-folder/' | relative_url }})
+- [Use only the newest file]({{ '/en/recipes/file-latest/' | relative_url }})
+- [Add today's date to a file name]({{ '/en/recipes/file-add-date/' | relative_url }})
+- [Sort files into folders by name]({{ '/en/recipes/file-sort-folder/' | relative_url }})
+- [Wait until a file is ready]({{ '/en/recipes/file-wait/' | relative_url }})
+- [Clear out files older than 30 days]({{ '/en/recipes/file-delete-old/' | relative_url }})
+- [Bring a CSV file into Excel without garbled text]({{ '/en/recipes/csv-to-excel/' | relative_url }})
+
+## Related errors
+
+- [File or folder not found]({{ '/en/errors/file-not-found/' | relative_url }})
+- [Can't move, copy, or delete a file]({{ '/en/errors/file-operation-failed/' | relative_url }})
+- [Can't read a CSV file, or the text is garbled]({{ '/en/errors/csv-read-failed/' | relative_url }})

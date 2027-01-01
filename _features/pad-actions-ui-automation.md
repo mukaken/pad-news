@@ -139,3 +139,19 @@ sources:
   {% include shot.html file="features/ui-automation/04-wait-for-virtual-desktop.webp" alt="「仮想デスクトップを待機する」の設定画面" w="582" h="393" %}
 
 UI 要素の取り込み方は[UI 要素とセレクターの記事]({{ '/features/pad-features-ui-elements/' | relative_url }})をご覧ください。
+
+## 関連するレシピ
+
+- [アプリを起動して、画面が出てから操作する]({{ '/recipes/app-launch-wait/' | relative_url }})
+- [ときどき出る確認画面を閉じる]({{ '/recipes/app-popup-close/' | relative_url }})
+- [ボタンを選べないアプリをキーボードで操作する]({{ '/recipes/app-keyboard/' | relative_url }})
+
+## 関連するエラー
+
+- [UI 要素を取得できません]({{ '/errors/ui-element-not-found/' | relative_url }})
+- [ウィンドウを取得できません]({{ '/errors/window-not-found/' | relative_url }})
+- [エラーは出ないのに、クリックや入力が効かない]({{ '/errors/ui-click-no-effect/' | relative_url }})
+- [アクションはタイムアウトの秒数以内に完了しませんでした]({{ '/errors/ui-timeout/' | relative_url }})
+- [クリックや入力のシミュレーションに失敗しました]({{ '/errors/ui-simulate-failed/' | relative_url }})
+- [アプリの権限が違うとき、画面がロックされているとき（UIPI）]({{ '/errors/app-elevated/' | relative_url }})
+- [アプリの画面操作のエラーをすべて見る]({{ '/errors/#ui' | relative_url }})

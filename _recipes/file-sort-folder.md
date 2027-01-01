@@ -72,3 +72,8 @@ sources:
 - [フォルダーの中のファイルを順に処理する]({{ '/recipes/file-loop-folder/' | relative_url }})
 - [文章の中から電話番号や請求番号を抜き出す]({{ '/recipes/text-regex-extract/' | relative_url }})
 - [ファイル名に今日の日付を付ける]({{ '/recipes/file-add-date/' | relative_url }})
+
+## 関連するエラー
+
+- [ファイルやフォルダーが見つからない]({{ '/errors/file-not-found/' | relative_url }})
+- [ファイルの移動、コピー、削除ができない]({{ '/errors/file-operation-failed/' | relative_url }})

@@ -69,3 +69,8 @@ These articles show and explain the settings of the actions used here.
 - [Combine the Excel files in a folder into one sheet]({{ '/en/recipes/excel-merge-files/' | relative_url }})
 - [Sort files into folders by name]({{ '/en/recipes/file-sort-folder/' | relative_url }})
 - [Carry on with the rest when one item fails]({{ '/en/recipes/flow-skip-error/' | relative_url }})
+
+## Related errors
+
+- [File or folder not found]({{ '/en/errors/file-not-found/' | relative_url }})
+- [Can't move, copy, or delete a file]({{ '/en/errors/file-operation-failed/' | relative_url }})

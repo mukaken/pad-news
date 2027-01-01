@@ -122,3 +122,10 @@ Excel の数式に似た、Power Platform 共通の式です。フローを作�
 ACTION、AND、AS、BLOCK、CALL、CASE、DEFAULT、DISABLE、ELSE、END、ERROR、EXIT、FALSE、FOR、FOREACH、FROM、FUNCTION、GLOBAL、GOTO、IF、IMPORT、IN、INPUT、LABEL、LOOP、MAIN、MOD、NEXT、NO、NOT、ON、OR、OUTPUT、REPEAT、SET、STEP、SWITCH、THEN、THROW、TIMES、TO、TRUE、WAIT、WHILE、XOR、YES
 
 変数を扱うアクションは[変数のアクション一覧]({{ '/features/pad-actions-variables/' | relative_url }})にあります。
+
+## 関連するエラー
+
+- [構文エラーです]({{ '/errors/syntax-error/' | relative_url }})
+- [変数が存在しません、初期化されていません]({{ '/errors/variable-not-found/' | relative_url }})
+- [型が合わない、演算子を適用できない]({{ '/errors/type-mismatch/' | relative_url }})
+- [式を評価できません、0 で割る演算は許可されません]({{ '/errors/expression-failed/' | relative_url }})

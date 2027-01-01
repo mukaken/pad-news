@@ -66,3 +66,9 @@ These articles show and explain the settings of the actions used here.
 - [Close a confirmation box that only appears sometimes]({{ '/en/recipes/app-popup-close/' | relative_url }})
 - [Work an app with the keyboard when you can't select its buttons]({{ '/en/recipes/app-keyboard/' | relative_url }})
 - [Wait for a web page to appear before you act]({{ '/en/recipes/web-wait-load/' | relative_url }})
+
+## Related errors
+
+- [Failed to get window]({{ '/en/errors/window-not-found/' | relative_url }})
+- [Can't run an application or open a file]({{ '/en/errors/run-application-failed/' | relative_url }})
+- [The action didn't complete within the timeout]({{ '/en/errors/ui-timeout/' | relative_url }})

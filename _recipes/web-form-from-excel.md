@@ -69,3 +69,9 @@ sources:
 - [処理の結果を Excel の同じ行に書き戻す]({{ '/recipes/excel-write-status/' | relative_url }})
 - [Web ページの表示を待ってから操作する]({{ '/recipes/web-wait-load/' | relative_url }})
 - [1件失敗しても、残りの処理を続ける]({{ '/recipes/flow-skip-error/' | relative_url }})
+
+## 関連するエラー
+
+- [ドロップダウンを選べない、Web のデータを抽出できない]({{ '/errors/web-dropdown-extract/' | relative_url }})
+- [セレクターを含む要素が見つかりません]({{ '/errors/web-element-not-found/' | relative_url }})
+- [Web ページのリンクやボタンを押せない]({{ '/errors/web-click-failed/' | relative_url }})

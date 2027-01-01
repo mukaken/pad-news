@@ -106,3 +106,11 @@ sources:
   {% include shot.html file="features/power-automate-environment/02-get-flow-metadata.webp" alt="「Get flow metadata」の設定画面" w="582" h="425" %}
 
 Windows の環境変数を扱うアクションは、[システムの記事]({{ '/features/pad-actions-system/' | relative_url }})にあります。名前が似ているので、取り違えに注意してください。
+
+## 関連するレシピ
+
+- [パスワードをフローに書かずに Web にサインインする]({{ '/recipes/web-login/' | relative_url }})
+
+## 関連するエラー
+
+- [資格情報の取得に失敗しました]({{ '/errors/credential-get-failed/' | relative_url }})

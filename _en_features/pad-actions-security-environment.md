@@ -80,3 +80,11 @@ This is a new group, so check which version you need. The action that reads a si
   {% include shot.html file="features/power-automate-environment/02-get-flow-metadata.webp" alt="Settings dialog of the Get flow metadata action, in Japanese" w="582" h="425" %}
 
 The actions that handle Windows environment variables are covered in [the System article]({{ '/en/features/pad-actions-system/' | relative_url }}). The names are similar, so be careful not to mix them up.
+
+## Related recipes
+
+- [Sign in to a website without writing the password in the flow]({{ '/en/recipes/web-login/' | relative_url }})
+
+## Related errors
+
+- [Failed to get credential]({{ '/en/errors/credential-get-failed/' | relative_url }})

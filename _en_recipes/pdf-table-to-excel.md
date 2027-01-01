@@ -72,3 +72,7 @@ These articles show and explain the settings of the actions used here.
 - [Get the invoice number and amount from a PDF]({{ '/en/recipes/pdf-extract-fields/' | relative_url }})
 - [Add a row below the last row in Excel]({{ '/en/recipes/excel-append-row/' | relative_url }})
 - [Export a table on a web page to Excel]({{ '/en/recipes/web-table-to-excel/' | relative_url }})
+
+## Related errors
+
+- [Can't extract text or tables from a PDF]({{ '/en/errors/pdf-extract-failed/' | relative_url }})

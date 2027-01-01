@@ -71,3 +71,8 @@ sources:
 - [2つの表を突き合わせる（VLOOKUP の代わり）]({{ '/recipes/excel-lookup/' | relative_url }})
 - [フォルダーの中の Excel を1つのシートにまとめる]({{ '/recipes/excel-merge-files/' | relative_url }})
 - [担当者ごとに合計を出す]({{ '/recipes/excel-sum-group/' | relative_url }})
+
+## 関連するエラー
+
+- [型が合わない、演算子を適用できない]({{ '/errors/type-mismatch/' | relative_url }})
+- [列またはプロパティが見つかりません]({{ '/errors/column-not-found/' | relative_url }})

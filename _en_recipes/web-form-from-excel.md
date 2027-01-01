@@ -69,3 +69,9 @@ These articles show and explain the settings of the actions used here.
 - [Write each result back to the same row in Excel]({{ '/en/recipes/excel-write-status/' | relative_url }})
 - [Wait for a web page to appear before you act]({{ '/en/recipes/web-wait-load/' | relative_url }})
 - [Carry on with the rest when one item fails]({{ '/en/recipes/flow-skip-error/' | relative_url }})
+
+## Related errors
+
+- [Can't select from a drop-down list, or extract web data]({{ '/en/errors/web-dropdown-extract/' | relative_url }})
+- [Element with the selector not found]({{ '/en/errors/web-element-not-found/' | relative_url }})
+- [Can't click a link or press a button on a web page]({{ '/en/errors/web-click-failed/' | relative_url }})

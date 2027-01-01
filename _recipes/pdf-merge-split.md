@@ -69,3 +69,7 @@ sources:
 - [フォルダーの中のファイルを順に処理する]({{ '/recipes/file-loop-folder/' | relative_url }})
 - [Excel を PDF にする]({{ '/recipes/excel-to-pdf/' | relative_url }})
 - [ファイル名に今日の日付を付ける]({{ '/recipes/file-add-date/' | relative_url }})
+
+## 関連するエラー
+
+- [PDF からテキストやテーブルを抽出できない]({{ '/errors/pdf-extract-failed/' | relative_url }})

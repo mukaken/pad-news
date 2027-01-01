@@ -72,3 +72,8 @@ sources:
 - [アプリを起動して、画面が出てから操作する]({{ '/recipes/app-launch-wait/' | relative_url }})
 - [同じ処理を別のフローに分けて、値を渡して呼び出す]({{ '/recipes/flow-child/' | relative_url }})
 - [1件失敗しても、残りの処理を続ける]({{ '/recipes/flow-skip-error/' | relative_url }})
+
+## 関連するエラー
+
+- [ウィンドウを取得できません]({{ '/errors/window-not-found/' | relative_url }})
+- [「Desktop フローを実行」で呼び出したフローのエラー]({{ '/errors/child-flow-failed/' | relative_url }})

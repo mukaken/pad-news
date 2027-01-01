@@ -65,3 +65,8 @@ These articles show and explain the settings of the actions used here.
 - [Get the first and last day of this month]({{ '/en/recipes/date-month-range/' | relative_url }})
 - [Read Excel dates and amounts in the form you want]({{ '/en/recipes/excel-date-format/' | relative_url }})
 - [Pick phone numbers and invoice numbers out of text]({{ '/en/recipes/text-regex-extract/' | relative_url }})
+
+## Related errors
+
+- [Provided text value can't be converted into a valid datetime]({{ '/en/errors/datetime-convert/' | relative_url }})
+- [The types don't match, or an operator can't be applied]({{ '/en/errors/type-mismatch/' | relative_url }})

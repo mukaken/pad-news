@@ -72,3 +72,7 @@ sources:
 - [今月の月初と月末の日付を求める]({{ '/recipes/date-month-range/' | relative_url }})
 - [Excel の最後の行の下に1行追記する]({{ '/recipes/excel-append-row/' | relative_url }})
 - [1件失敗しても、残りの処理を続ける]({{ '/recipes/flow-skip-error/' | relative_url }})
+
+## 関連するエラー
+
+- [ワークシートが見つからない、追加や名前の変更ができない]({{ '/errors/excel-worksheet-error/' | relative_url }})

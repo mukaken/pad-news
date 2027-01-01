@@ -63,3 +63,8 @@ These articles show and explain the settings of the actions used here.
 - [Work in a browser tab that's already open]({{ '/en/recipes/web-attach-tab/' | relative_url }})
 - [Wait for a web page to appear before you act]({{ '/en/recipes/web-wait-load/' | relative_url }})
 - [Ask the user to choose before the flow runs]({{ '/en/recipes/flow-ask-user/' | relative_url }})
+
+## Related errors
+
+- [Failed to get credential]({{ '/en/errors/credential-get-failed/' | relative_url }})
+- [Element with the selector not found]({{ '/en/errors/web-element-not-found/' | relative_url }})

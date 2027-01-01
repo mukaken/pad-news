@@ -62,3 +62,7 @@ sources:
 - [Excel の一覧を Web の入力フォームに1件ずつ入れる]({{ '/recipes/web-form-from-excel/' | relative_url }})
 - [うまくいくまで何回かやり直す]({{ '/recipes/flow-retry/' | relative_url }})
 - [アプリを起動して、画面が出てから操作する]({{ '/recipes/app-launch-wait/' | relative_url }})
+
+## 関連するエラー
+
+- [セレクターを含む要素が見つかりません]({{ '/errors/web-element-not-found/' | relative_url }})

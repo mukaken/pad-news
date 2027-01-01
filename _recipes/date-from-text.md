@@ -65,3 +65,8 @@ sources:
 - [今月の月初と月末の日付を求める]({{ '/recipes/date-month-range/' | relative_url }})
 - [Excel の日付や金額を思ったとおりの形で読み取る]({{ '/recipes/excel-date-format/' | relative_url }})
 - [文章の中から電話番号や請求番号を抜き出す]({{ '/recipes/text-regex-extract/' | relative_url }})
+
+## 関連するエラー
+
+- [指定されたテキスト値を有効な datetime に変換できません]({{ '/errors/datetime-convert/' | relative_url }})
+- [型が合わない、演算子を適用できない]({{ '/errors/type-mismatch/' | relative_url }})

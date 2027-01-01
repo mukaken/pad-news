@@ -84,3 +84,9 @@ You can use a dedicated designer to create the form that the "Display custom for
 Starting with 2605, icons on the screen show other people who have the same flow open. Changes aren't merged automatically. The version from the last person to save overwrites the others.
 
 To see what the actions do, go to the article for each group from [the feature index]({{ '/en/features/pad-features-index/' | relative_url }}). The features for finding out why a flow stops are in [the debugging and testing article]({{ '/en/features/pad-features-debug-test/' | relative_url }}).
+
+## Related errors
+
+- [Syntax error]({{ '/en/errors/syntax-error/' | relative_url }})
+- [The End statement is missing]({{ '/en/errors/block-end-missing/' | relative_url }})
+- [Can't save or create a flow, or the flow isn't listed]({{ '/en/errors/save-create-error/' | relative_url }})

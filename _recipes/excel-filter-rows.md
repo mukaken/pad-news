@@ -62,3 +62,9 @@ sources:
 - [担当者ごとに合計を出す]({{ '/recipes/excel-sum-group/' | relative_url }})
 - [2つの表を突き合わせる（VLOOKUP の代わり）]({{ '/recipes/excel-lookup/' | relative_url }})
 - [Excel を1行ずつ処理する]({{ '/recipes/excel-loop-rows/' | relative_url }})
+
+## 関連するエラー
+
+- [型が合わない、演算子を適用できない]({{ '/errors/type-mismatch/' | relative_url }})
+- [ワークシートが見つからない、追加や名前の変更ができない]({{ '/errors/excel-worksheet-error/' | relative_url }})
+- [列またはプロパティが見つかりません]({{ '/errors/column-not-found/' | relative_url }})

@@ -57,3 +57,8 @@ These articles show and explain the settings of the actions used here.
 - [Write each result back to the same row in Excel]({{ '/en/recipes/excel-write-status/' | relative_url }})
 - [Combine the Excel files in a folder into one sheet]({{ '/en/recipes/excel-merge-files/' | relative_url }})
 - [Keep a text log of what the flow did and when]({{ '/en/recipes/flow-log-file/' | relative_url }})
+
+## Related errors
+
+- [Failed to read from or write to Excel]({{ '/en/errors/excel-busy/' | relative_url }})
+- [Can't save the Excel file, or it's read-only]({{ '/en/errors/excel-file-in-use/' | relative_url }})

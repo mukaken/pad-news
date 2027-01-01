@@ -67,3 +67,8 @@ These articles show and explain the settings of the actions used here.
 - [Process Excel one row at a time]({{ '/en/recipes/excel-loop-rows/' | relative_url }})
 - [Carry on with the rest when one item fails]({{ '/en/recipes/flow-skip-error/' | relative_url }})
 - [Add a row below the last row in Excel]({{ '/en/recipes/excel-append-row/' | relative_url }})
+
+## Related errors
+
+- [Failed to read from or write to Excel]({{ '/en/errors/excel-busy/' | relative_url }})
+- [Can't save the Excel file, or it's read-only]({{ '/en/errors/excel-file-in-use/' | relative_url }})

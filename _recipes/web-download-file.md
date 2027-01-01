@@ -69,3 +69,8 @@ sources:
 - [ファイルができるまで待つ]({{ '/recipes/file-wait/' | relative_url }})
 - [いちばん新しいファイルを1つだけ使う]({{ '/recipes/file-latest/' | relative_url }})
 - [パスワードをフローに書かずに Web にサインインする]({{ '/recipes/web-login/' | relative_url }})
+
+## 関連するエラー
+
+- [Web からダウンロードできませんでした]({{ '/errors/web-download-failed/' | relative_url }})
+- [Web ページのリンクやボタンを押せない]({{ '/errors/web-click-failed/' | relative_url }})

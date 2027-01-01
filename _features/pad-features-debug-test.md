@@ -106,3 +106,17 @@ PAD がうまく動かないときに、原因を調べる道具です。「ヘ�
 - Windows のサインインにかかる時間（2608 から）
 
 くわしいログ（詳細ログ）を取る機能もあります。動きが遅くなるので、問題を再現する間だけオンにします。クラウドから動かすときの問題は、マシンランタイムのアプリにある診断でも調べられます。
+
+## 関連するレシピ
+
+- [1件失敗しても、残りの処理を続ける]({{ '/recipes/flow-skip-error/' | relative_url }})
+- [うまくいくまで何回かやり直す]({{ '/recipes/flow-retry/' | relative_url }})
+- [エラーのときに画面の画像を付けてメールで知らせる]({{ '/recipes/flow-notify-error/' | relative_url }})
+- [いつ何をしたかをテキスト ファイルに残す]({{ '/recipes/flow-log-file/' | relative_url }})
+
+## 関連するエラー
+
+- [エラーの文の読み方と、詳しい内容の取り出し方]({{ '/errors/how-to-read/' | relative_url }})
+- [止まらないフローにする（エラー処理の基本）]({{ '/errors/error-handling/' | relative_url }})
+- [構文エラーです]({{ '/errors/syntax-error/' | relative_url }})
+- [End ステートメントがありません]({{ '/errors/block-end-missing/' | relative_url }})

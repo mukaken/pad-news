@@ -64,3 +64,9 @@ These articles show and explain the settings of the actions used here.
 - [Process only unread email, then move it to a folder]({{ '/en/recipes/mail-unread-move/' | relative_url }})
 - [Sort files into folders by name]({{ '/en/recipes/file-sort-folder/' | relative_url }})
 - [Get the invoice number and amount from a PDF]({{ '/en/recipes/pdf-extract-fields/' | relative_url }})
+
+## Related errors
+
+- [There are emails, but the result is 0]({{ '/en/errors/outlook-no-mail/' | relative_url }})
+- [Failed to find an Outlook account or mail folder]({{ '/en/errors/outlook-folder-not-found/' | relative_url }})
+- [Failed to launch Outlook]({{ '/en/errors/outlook-launch-failed/' | relative_url }})

@@ -58,3 +58,9 @@ These articles show and explain the settings of the actions used here.
 - [Write each result back to the same row in Excel]({{ '/en/recipes/excel-write-status/' | relative_url }})
 - [Carry on with the rest when one item fails]({{ '/en/recipes/flow-skip-error/' | relative_url }})
 - [Fill in a web form from an Excel list, one row at a time]({{ '/en/recipes/web-form-from-excel/' | relative_url }})
+
+## Related errors
+
+- [Column or property not found]({{ '/en/errors/column-not-found/' | relative_url }})
+- [Expression must be a list, datatable, or datarow]({{ '/en/errors/foreach-type/' | relative_url }})
+- [Failed to open Excel document]({{ '/en/errors/excel-file-open-error/' | relative_url }})

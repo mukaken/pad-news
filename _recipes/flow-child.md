@@ -76,3 +76,8 @@ sources:
 - [フォルダーや宛先をフローの外のファイルに書いておく]({{ '/recipes/flow-settings-file/' | relative_url }})
 - [ときどき出る確認画面を閉じる]({{ '/recipes/app-popup-close/' | relative_url }})
 - [いつ何をしたかをテキスト ファイルに残す]({{ '/recipes/flow-log-file/' | relative_url }})
+
+## 関連するエラー
+
+- [「Desktop フローを実行」で呼び出したフローのエラー]({{ '/errors/child-flow-failed/' | relative_url }})
+- [止まらないフローにする（エラー処理の基本）]({{ '/errors/error-handling/' | relative_url }})

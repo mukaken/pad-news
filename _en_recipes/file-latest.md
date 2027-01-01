@@ -62,3 +62,7 @@ These articles show and explain the settings of the actions used here.
 - [Wait until a file is ready]({{ '/en/recipes/file-wait/' | relative_url }})
 - [Download a file from the web to a set folder]({{ '/en/recipes/web-download-file/' | relative_url }})
 - [Bring a CSV file into Excel without garbled text]({{ '/en/recipes/csv-to-excel/' | relative_url }})
+
+## Related errors
+
+- [Index is out of range]({{ '/en/errors/index-out-of-range/' | relative_url }})

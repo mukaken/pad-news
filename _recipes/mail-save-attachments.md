@@ -64,3 +64,9 @@ sources:
 - [未読メールだけを処理して、終わったらフォルダーに移す]({{ '/recipes/mail-unread-move/' | relative_url }})
 - [ファイル名を見てフォルダーに振り分ける]({{ '/recipes/file-sort-folder/' | relative_url }})
 - [PDF の請求書から番号と金額を取り出す]({{ '/recipes/pdf-extract-fields/' | relative_url }})
+
+## 関連するエラー
+
+- [メールがあるのに 0 件になる]({{ '/errors/outlook-no-mail/' | relative_url }})
+- [Outlook のアカウントやメール フォルダーが見つからない]({{ '/errors/outlook-folder-not-found/' | relative_url }})
+- [Outlook を起動できませんでした]({{ '/errors/outlook-launch-failed/' | relative_url }})

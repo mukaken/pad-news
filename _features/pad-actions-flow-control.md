@@ -128,3 +128,19 @@ If、Else if、Case の比べ方は、「と等しい」「より大きい」「
   {% include shot.html file="features/run-flow/01-run-desktop-flow.webp" alt="「Desktop フローを実行」の設定画面" w="618" h="418" %}
 
 既定でオンの「フローが完了するまで待機する」を切ると、親フローと同時に動かせます。このとき、子フローの出力変数は受け取れません。同時に動かせるのは、子フローから呼んだものも合わせて6つまでで、親フローが終わると、動いている子フローも止まります。フローどうしが互いを呼び合う形は作れません。組織のテナントでは、呼び出すフローも同じ環境にある必要があります。
+
+## 関連するレシピ
+
+- [1件失敗しても、残りの処理を続ける]({{ '/recipes/flow-skip-error/' | relative_url }})
+- [うまくいくまで何回かやり直す]({{ '/recipes/flow-retry/' | relative_url }})
+- [同じ処理を別のフローに分けて、値を渡して呼び出す]({{ '/recipes/flow-child/' | relative_url }})
+- [Excel を1行ずつ処理する]({{ '/recipes/excel-loop-rows/' | relative_url }})
+- [フォルダーの中のファイルを順に処理する]({{ '/recipes/file-loop-folder/' | relative_url }})
+
+## 関連するエラー
+
+- [止まらないフローにする（エラー処理の基本）]({{ '/errors/error-handling/' | relative_url }})
+- [式は list、datatable、または datarow である必要があります]({{ '/errors/foreach-type/' | relative_url }})
+- [インデックスは範囲外です]({{ '/errors/index-out-of-range/' | relative_url }})
+- [End ステートメントがありません]({{ '/errors/block-end-missing/' | relative_url }})
+- [「Desktop フローを実行」で呼び出したフローのエラー]({{ '/errors/child-flow-failed/' | relative_url }})

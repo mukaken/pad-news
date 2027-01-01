@@ -67,3 +67,8 @@ sources:
 - [文章の中から電話番号や請求番号を抜き出す]({{ '/recipes/text-regex-extract/' | relative_url }})
 - [画面や画像の文字を OCR で読み取る]({{ '/recipes/app-ocr-read/' | relative_url }})
 - [Outlook の添付ファイルをまとめて保存する]({{ '/recipes/mail-save-attachments/' | relative_url }})
+
+## 関連するエラー
+
+- [PDF からテキストやテーブルを抽出できない]({{ '/errors/pdf-extract-failed/' | relative_url }})
+- [テキストを有効な数値に変換できません]({{ '/errors/number-convert/' | relative_url }})

@@ -68,3 +68,7 @@ These articles show and explain the settings of the actions used here.
 - [Save Outlook attachments in bulk]({{ '/en/recipes/mail-save-attachments/' | relative_url }})
 - [Get the invoice number and amount from a PDF]({{ '/en/recipes/pdf-extract-fields/' | relative_url }})
 - [Remove extra spaces and line breaks]({{ '/en/recipes/text-cleanup/' | relative_url }})
+
+## Related errors
+
+- [The regular expression isn't valid]({{ '/en/errors/regex-invalid/' | relative_url }})

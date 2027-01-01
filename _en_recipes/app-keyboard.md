@@ -72,3 +72,9 @@ These articles show and explain the settings of the actions used here.
 - [Start an app and wait for its window before you act]({{ '/en/recipes/app-launch-wait/' | relative_url }})
 - [Read text from the screen or an image with OCR]({{ '/en/recipes/app-ocr-read/' | relative_url }})
 - [Close a confirmation box that only appears sometimes]({{ '/en/recipes/app-popup-close/' | relative_url }})
+
+## Related errors
+
+- [No error, but a click or text input does nothing]({{ '/en/errors/ui-click-no-effect/' | relative_url }})
+- [The app runs with different permissions, or the screen is locked (UIPI)]({{ '/en/errors/app-elevated/' | relative_url }})
+- [Can't capture the elements of a Java app]({{ '/en/errors/java-elements/' | relative_url }})

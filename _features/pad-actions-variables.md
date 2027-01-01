@@ -189,3 +189,21 @@ sources:
   {% include shot.html file="features/variables/20-evaluate-power-fx-expression.webp" alt="「Power Fx 式を実行する」の設定画面" w="658" h="402" %}
 
 変数の種類や、%で囲む式の書き方は[変数と式の記事]({{ '/features/pad-features-variables/' | relative_url }})にまとめています。
+
+## 関連するレシピ
+
+- [条件に合う行だけを取り出して別のシートに書く]({{ '/recipes/excel-filter-rows/' | relative_url }})
+- [2つの表を突き合わせる（VLOOKUP の代わり）]({{ '/recipes/excel-lookup/' | relative_url }})
+- [Excel の重複した行を取り除く]({{ '/recipes/excel-remove-duplicates/' | relative_url }})
+- [担当者ごとに合計を出す]({{ '/recipes/excel-sum-group/' | relative_url }})
+- [Web API を呼び出して JSON から値を取り出す]({{ '/recipes/web-api-json/' | relative_url }})
+
+## 関連するエラー
+
+- [変数が存在しません、初期化されていません]({{ '/errors/variable-not-found/' | relative_url }})
+- [型が合わない、演算子を適用できない]({{ '/errors/type-mismatch/' | relative_url }})
+- [インデックスは範囲外です]({{ '/errors/index-out-of-range/' | relative_url }})
+- [列またはプロパティが見つかりません]({{ '/errors/column-not-found/' | relative_url }})
+- [データ テーブルに行や値を追加できない]({{ '/errors/datatable-error/' | relative_url }})
+- [JSON の解析エラー]({{ '/errors/json-error/' | relative_url }})
+- [式と変数のエラーをすべて見る]({{ '/errors/#design' | relative_url }})

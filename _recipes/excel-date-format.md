@@ -61,3 +61,8 @@ sources:
 - [「2026年12月25日」のような文字を日付に変える]({{ '/recipes/date-from-text/' | relative_url }})
 - [番号を0で埋める・金額をコンマ区切りにする]({{ '/recipes/text-number-format/' | relative_url }})
 - [Excel を1行ずつ処理する]({{ '/recipes/excel-loop-rows/' | relative_url }})
+
+## 関連するエラー
+
+- [型が合わない、演算子を適用できない]({{ '/errors/type-mismatch/' | relative_url }})
+- [テキストを有効な数値に変換できません]({{ '/errors/number-convert/' | relative_url }})

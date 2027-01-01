@@ -72,3 +72,8 @@ These articles show and explain the settings of the actions used here.
 - [Process the files in a folder one by one]({{ '/en/recipes/file-loop-folder/' | relative_url }})
 - [Pick phone numbers and invoice numbers out of text]({{ '/en/recipes/text-regex-extract/' | relative_url }})
 - [Add today's date to a file name]({{ '/en/recipes/file-add-date/' | relative_url }})
+
+## Related errors
+
+- [File or folder not found]({{ '/en/errors/file-not-found/' | relative_url }})
+- [Can't move, copy, or delete a file]({{ '/en/errors/file-operation-failed/' | relative_url }})

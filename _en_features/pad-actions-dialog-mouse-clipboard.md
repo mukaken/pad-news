@@ -78,3 +78,14 @@ To use "Send mouse click" or "Send keys" with an app that runs as an administrat
   {% include shot.html file="features/clipboard/02-set-clipboard-text.webp" alt="Settings dialog of the Set clipboard Text action, in Japanese" w="582" h="393" %}
 - **Clear clipboard contents**: Empties the clipboard.
   {% include shot.html file="features/clipboard/03-clear-clipboard-contents.webp" alt="Settings dialog of the Clear clipboard contents action, in Japanese" w="582" h="231" %}
+
+## Related recipes
+
+- [Ask the user to choose before the flow runs]({{ '/en/recipes/flow-ask-user/' | relative_url }})
+- [Work an app with the keyboard when you can't select its buttons]({{ '/en/recipes/app-keyboard/' | relative_url }})
+
+## Related errors
+
+- [Can't do something in noninteractive mode]({{ '/en/errors/non-interactive/' | relative_url }})
+- [No error, but a click or text input does nothing]({{ '/en/errors/ui-click-no-effect/' | relative_url }})
+- [Image or text not found on screen]({{ '/en/errors/image-text-not-found/' | relative_url }})

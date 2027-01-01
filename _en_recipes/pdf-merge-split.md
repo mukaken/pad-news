@@ -69,3 +69,7 @@ These articles show and explain the settings of the actions used here.
 - [Process the files in a folder one by one]({{ '/en/recipes/file-loop-folder/' | relative_url }})
 - [Save an Excel workbook as a PDF]({{ '/en/recipes/excel-to-pdf/' | relative_url }})
 - [Add today's date to a file name]({{ '/en/recipes/file-add-date/' | relative_url }})
+
+## Related errors
+
+- [Can't extract text or tables from a PDF]({{ '/en/errors/pdf-extract-failed/' | relative_url }})

@@ -118,3 +118,23 @@ The screenshots show each action's settings dialog just after you open the actio
   {% include shot.html file="features/excel/40-get-table-range.webp" alt="Settings dialog of the Get table range from Excel worksheet action, in Japanese" w="618" h="418" %}
 - **Get column name on Excel worksheet**: Converts a column number to a column name such as "A" or "B".
   {% include shot.html file="features/excel/41-get-column-name.webp" alt="Settings dialog of the Get column name on Excel worksheet action, in Japanese" w="658" h="314" %}
+
+## Related recipes
+
+- [Process Excel one row at a time]({{ '/en/recipes/excel-loop-rows/' | relative_url }})
+- [Add a row below the last row in Excel]({{ '/en/recipes/excel-append-row/' | relative_url }})
+- [Write each result back to the same row in Excel]({{ '/en/recipes/excel-write-status/' | relative_url }})
+- [Read Excel dates and amounts in the form you want]({{ '/en/recipes/excel-date-format/' | relative_url }})
+- [Copy a template sheet to make this month's sheet]({{ '/en/recipes/excel-month-sheet/' | relative_url }})
+- [Combine the Excel files in a folder into one sheet]({{ '/en/recipes/excel-merge-files/' | relative_url }})
+- [See all Excel recipes]({{ '/en/recipes/#excel' | relative_url }})
+
+## Related errors
+
+- [Failed to open Excel document]({{ '/en/errors/excel-file-open-error/' | relative_url }})
+- [Can't save the Excel file, or it's read-only]({{ '/en/errors/excel-file-in-use/' | relative_url }})
+- [Failed to read from or write to Excel]({{ '/en/errors/excel-busy/' | relative_url }})
+- [Can't find, add, or rename a worksheet]({{ '/en/errors/excel-worksheet-error/' | relative_url }})
+- [Failed to launch Excel]({{ '/en/errors/excel-launch-failed/' | relative_url }})
+- [Excel errors with workbooks in OneDrive or SharePoint]({{ '/en/errors/excel-onedrive/' | relative_url }})
+- [See all Excel errors]({{ '/en/errors/#excel' | relative_url }})

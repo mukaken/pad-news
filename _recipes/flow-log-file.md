@@ -80,3 +80,8 @@ sources:
 - [エラーのときに画面の画像を付けてメールで知らせる]({{ '/recipes/flow-notify-error/' | relative_url }})
 - [Excel の最後の行の下に1行追記する]({{ '/recipes/excel-append-row/' | relative_url }})
 - [30日より古いファイルを片付ける]({{ '/recipes/file-delete-old/' | relative_url }})
+
+## 関連するエラー
+
+- [エラーの文の読み方と、詳しい内容の取り出し方]({{ '/errors/how-to-read/' | relative_url }})
+- [ファイルの移動、コピー、削除ができない]({{ '/errors/file-operation-failed/' | relative_url }})

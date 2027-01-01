@@ -64,3 +64,9 @@ These articles show and explain the settings of the actions used here.
 - [Save Outlook attachments in bulk]({{ '/en/recipes/mail-save-attachments/' | relative_url }})
 - [Carry on with the rest when one item fails]({{ '/en/recipes/flow-skip-error/' | relative_url }})
 - [Pick phone numbers and invoice numbers out of text]({{ '/en/recipes/text-regex-extract/' | relative_url }})
+
+## Related errors
+
+- [There are emails, but the result is 0]({{ '/en/errors/outlook-no-mail/' | relative_url }})
+- [Failed to find an Outlook account or mail folder]({{ '/en/errors/outlook-folder-not-found/' | relative_url }})
+- [Failed to launch Outlook]({{ '/en/errors/outlook-launch-failed/' | relative_url }})

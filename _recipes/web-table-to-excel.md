@@ -60,3 +60,8 @@ sources:
 - [Web ページの表示を待ってから操作する]({{ '/recipes/web-wait-load/' | relative_url }})
 - [Excel の最後の行の下に1行追記する]({{ '/recipes/excel-append-row/' | relative_url }})
 - [Web API を呼び出して JSON から値を取り出す]({{ '/recipes/web-api-json/' | relative_url }})
+
+## 関連するエラー
+
+- [ドロップダウンを選べない、Web のデータを抽出できない]({{ '/errors/web-dropdown-extract/' | relative_url }})
+- [ブラウザーとの通信が失敗しました（拡張機能のエラー）]({{ '/errors/browser-extension/' | relative_url }})

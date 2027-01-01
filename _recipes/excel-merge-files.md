@@ -73,3 +73,8 @@ sources:
 - [フォルダーの中のファイルを順に処理する]({{ '/recipes/file-loop-folder/' | relative_url }})
 - [Excel の最後の行の下に1行追記する]({{ '/recipes/excel-append-row/' | relative_url }})
 - [Excel の重複した行を取り除く]({{ '/recipes/excel-remove-duplicates/' | relative_url }})
+
+## 関連するエラー
+
+- [Excel ドキュメントを開くことができませんでした]({{ '/errors/excel-file-open-error/' | relative_url }})
+- [Excel インスタンスが初期化されていません]({{ '/errors/excel-instance-lost/' | relative_url }})

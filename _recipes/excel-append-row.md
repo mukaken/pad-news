@@ -57,3 +57,8 @@ sources:
 - [処理の結果を Excel の同じ行に書き戻す]({{ '/recipes/excel-write-status/' | relative_url }})
 - [フォルダーの中の Excel を1つのシートにまとめる]({{ '/recipes/excel-merge-files/' | relative_url }})
 - [いつ何をしたかをテキスト ファイルに残す]({{ '/recipes/flow-log-file/' | relative_url }})
+
+## 関連するエラー
+
+- [Excel の読み書きに失敗する]({{ '/errors/excel-busy/' | relative_url }})
+- [Excel を保存できない、読み取り専用と言われる]({{ '/errors/excel-file-in-use/' | relative_url }})

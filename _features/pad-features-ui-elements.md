@@ -81,3 +81,11 @@ UI 要素の中身は「セレクター」という指定です。たとえば�
 ## AI による修復
 
 画面が変わって部品が見つからないときに、AI が助ける機能もあります。[Copilot と AI の記事]({{ '/features/pad-features-copilot/' | relative_url }})で紹介しています。
+
+## 関連するエラー
+
+- [UI 要素を取得できません]({{ '/errors/ui-element-not-found/' | relative_url }})
+- [セレクターを含む要素が見つかりません]({{ '/errors/web-element-not-found/' | relative_url }})
+- [ウィンドウを取得できません]({{ '/errors/window-not-found/' | relative_url }})
+- [Java のアプリの部品を取れない]({{ '/errors/java-elements/' | relative_url }})
+- [画像が見つかりません、画面でテキストが見つかりません]({{ '/errors/image-text-not-found/' | relative_url }})

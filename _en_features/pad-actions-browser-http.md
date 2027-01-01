@@ -88,3 +88,23 @@ These actions exchange data with the web and with APIs without using a browser. 
 
 - **Get web control**: Stores in a variable a web element whose target changes based on runtime values. Added in 2606.
   {% include shot.html file="features/browser-automation-web-data-extraction/05-get-web-control.webp" alt="Settings dialog of the Get web control action, in Japanese" w="620" h="295" %}
+
+## Related recipes
+
+- [Wait for a web page to appear before you act]({{ '/en/recipes/web-wait-load/' | relative_url }})
+- [Fill in a web form from an Excel list, one row at a time]({{ '/en/recipes/web-form-from-excel/' | relative_url }})
+- [Export a table on a web page to Excel]({{ '/en/recipes/web-table-to-excel/' | relative_url }})
+- [Sign in to a website without writing the password in the flow]({{ '/en/recipes/web-login/' | relative_url }})
+- [Work in a browser tab that's already open]({{ '/en/recipes/web-attach-tab/' | relative_url }})
+- [Download a file from the web to a set folder]({{ '/en/recipes/web-download-file/' | relative_url }})
+- [Call a web API and read values from the JSON]({{ '/en/recipes/web-api-json/' | relative_url }})
+
+## Related errors
+
+- [Element with the selector not found]({{ '/en/errors/web-element-not-found/' | relative_url }})
+- [Can't click a link or press a button on a web page]({{ '/en/errors/web-click-failed/' | relative_url }})
+- [Failed to assume control of the browser]({{ '/en/errors/browser-control-failed/' | relative_url }})
+- [Communication with the browser failed (browser extension errors)]({{ '/en/errors/browser-extension/' | relative_url }})
+- [Can't select from a drop-down list, or extract web data]({{ '/en/errors/web-dropdown-extract/' | relative_url }})
+- [Failed to invoke web service]({{ '/en/errors/web-service-failed/' | relative_url }})
+- [See all browser and web errors]({{ '/en/errors/#web' | relative_url }})

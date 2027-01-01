@@ -62,3 +62,16 @@ sources:
 
 - **Windows OCR**：既定のエンジンです。読みたい言語の Windows の言語パックが必要です。読む言語は「OCR エンジンの設定」で選びます。公式の説明では既定は英語なので、日本語を読むときは確かめてください。
 - **Tesseract**：英語、ドイツ語、スペイン語、フランス語、イタリア語が最初から入っています。日本語など別の言語は、言語データのファイルを用意して指定します。AVX2 に対応した CPU が必要です。
+
+## 関連するレシピ
+
+- [PDF の請求書から番号と金額を取り出す]({{ '/recipes/pdf-extract-fields/' | relative_url }})
+- [PDF の中の表を Excel に入れる]({{ '/recipes/pdf-table-to-excel/' | relative_url }})
+- [PDF を1つにまとめる・必要なページだけ取り出す]({{ '/recipes/pdf-merge-split/' | relative_url }})
+- [画面や画像の文字を OCR で読み取る]({{ '/recipes/app-ocr-read/' | relative_url }})
+
+## 関連するエラー
+
+- [PDF からテキストやテーブルを抽出できない]({{ '/errors/pdf-extract-failed/' | relative_url }})
+- [OCR の言語がインストールされていない、OCR エンジンを作成できない]({{ '/errors/ocr-language/' | relative_url }})
+- [画像が見つかりません、画面でテキストが見つかりません]({{ '/errors/image-text-not-found/' | relative_url }})

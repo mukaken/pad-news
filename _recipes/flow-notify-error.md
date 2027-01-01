@@ -85,3 +85,9 @@ sources:
 - [1件失敗しても、残りの処理を続ける]({{ '/recipes/flow-skip-error/' | relative_url }})
 - [いつ何をしたかをテキスト ファイルに残す]({{ '/recipes/flow-log-file/' | relative_url }})
 - [Excel の表をメールの本文に入れて送る]({{ '/recipes/mail-html-table/' | relative_url }})
+
+## 関連するエラー
+
+- [止まらないフローにする（エラー処理の基本）]({{ '/errors/error-handling/' | relative_url }})
+- [スクリーンショットを取得できませんでした]({{ '/errors/screenshot-failed/' | relative_url }})
+- [Outlook を起動できませんでした]({{ '/errors/outlook-launch-failed/' | relative_url }})

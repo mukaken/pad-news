@@ -113,3 +113,7 @@ VBScript is set to be retired from Windows. It will be off by default in Windows
 - [Update Power Automate (going back to an earlier version isn't supported)](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/update_power_automate)
 - [Configure a proxy](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/proxy-settings)
 - [Allow the tenants used for "connect with sign-in" connections](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/allowlist-tenant-for-connect-with-sign-in-and-registration)
+
+## Related recipes
+
+- [All PAD recipes]({{ '/en/recipes/' | relative_url }})

@@ -89,3 +89,15 @@ There are also "video logs", which keep a video of what happened just before an 
 - **Machine groups**: Distribute work across several PCs. For details, see the [article on machines]({{ '/en/features/pad-features-machines/' | relative_url }}).
 
 For long flows, such as ones that take more than 24 hours, extend the timeout of the action in the cloud flow.
+
+## Related recipes
+
+- [Don't run the flow on weekends and holidays]({{ '/en/recipes/date-skip-holiday/' | relative_url }})
+
+## Related errors
+
+- [Failed to start the flow]({{ '/en/errors/flow-not-start/' | relative_url }})
+- [Can't create a session for an unattended run]({{ '/en/errors/unattended-session/' | relative_url }})
+- [Can't do something in noninteractive mode]({{ '/en/errors/non-interactive/' | relative_url }})
+- [No machine is available (NoCandidateMachine)]({{ '/en/errors/queue-no-machine/' | relative_url }})
+- [Error codes you see when a cloud flow runs a desktop flow]({{ '/en/errors/desktop-flow-codes/' | relative_url }})

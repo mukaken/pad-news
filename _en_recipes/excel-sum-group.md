@@ -85,3 +85,9 @@ These articles show and explain the settings of the actions used here.
 - [Copy only the rows that match a condition to another sheet]({{ '/en/recipes/excel-filter-rows/' | relative_url }})
 - [Remove duplicate rows from Excel]({{ '/en/recipes/excel-remove-duplicates/' | relative_url }})
 - [Add a row below the last row in Excel]({{ '/en/recipes/excel-append-row/' | relative_url }})
+
+## Related errors
+
+- [The types don't match, or an operator can't be applied]({{ '/en/errors/type-mismatch/' | relative_url }})
+- [Error in SQL statement]({{ '/en/errors/sql-statement-error/' | relative_url }})
+- [Can't connect to data source]({{ '/en/errors/db-connect-failed/' | relative_url }})

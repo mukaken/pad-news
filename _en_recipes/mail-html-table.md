@@ -77,3 +77,8 @@ These articles show and explain the settings of the actions used here.
 - [Send one email to each address in an Excel list]({{ '/en/recipes/mail-send-list/' | relative_url }})
 - [Copy only the rows that match a condition to another sheet]({{ '/en/recipes/excel-filter-rows/' | relative_url }})
 - [Email yourself a screenshot when the flow fails]({{ '/en/recipes/flow-notify-error/' | relative_url }})
+
+## Related errors
+
+- [Failed to launch Outlook]({{ '/en/errors/outlook-launch-failed/' | relative_url }})
+- [Syntax error]({{ '/en/errors/syntax-error/' | relative_url }})

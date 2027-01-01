@@ -61,3 +61,8 @@ sources:
 - [余分な空白や改行を取り除く]({{ '/recipes/text-cleanup/' | relative_url }})
 - [PDF の請求書から番号と金額を取り出す]({{ '/recipes/pdf-extract-fields/' | relative_url }})
 - [ボタンを選べないアプリをキーボードで操作する]({{ '/recipes/app-keyboard/' | relative_url }})
+
+## 関連するエラー
+
+- [OCR の言語がインストールされていない、OCR エンジンを作成できない]({{ '/errors/ocr-language/' | relative_url }})
+- [画像が見つかりません、画面でテキストが見つかりません]({{ '/errors/image-text-not-found/' | relative_url }})

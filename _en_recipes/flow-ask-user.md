@@ -72,3 +72,8 @@ These articles show and explain the settings of the actions used here.
 - [Keep folders and recipients in a file outside the flow]({{ '/en/recipes/flow-settings-file/' | relative_url }})
 - [Get the first and last day of this month]({{ '/en/recipes/date-month-range/' | relative_url }})
 - [Move repeated steps into another flow and pass values to it]({{ '/en/recipes/flow-child/' | relative_url }})
+
+## Related errors
+
+- [Can't do something in noninteractive mode]({{ '/en/errors/non-interactive/' | relative_url }})
+- [The types don't match, or an operator can't be applied]({{ '/en/errors/type-mismatch/' | relative_url }})

@@ -119,3 +119,19 @@ In "Click UI element in window", "Press button in window", and "Populate text fi
   {% include shot.html file="features/ui-automation/04-wait-for-virtual-desktop.webp" alt="Settings dialog of the Wait for virtual desktop action, in Japanese" w="582" h="393" %}
 
 To learn how to capture UI elements, see [the article on UI elements and selectors]({{ '/en/features/pad-features-ui-elements/' | relative_url }}).
+
+## Related recipes
+
+- [Start an app and wait for its window before you act]({{ '/en/recipes/app-launch-wait/' | relative_url }})
+- [Close a confirmation box that only appears sometimes]({{ '/en/recipes/app-popup-close/' | relative_url }})
+- [Work an app with the keyboard when you can't select its buttons]({{ '/en/recipes/app-keyboard/' | relative_url }})
+
+## Related errors
+
+- [Failed to get UI element]({{ '/en/errors/ui-element-not-found/' | relative_url }})
+- [Failed to get window]({{ '/en/errors/window-not-found/' | relative_url }})
+- [No error, but a click or text input does nothing]({{ '/en/errors/ui-click-no-effect/' | relative_url }})
+- [The action didn't complete within the timeout]({{ '/en/errors/ui-timeout/' | relative_url }})
+- [Failed to simulate a click or text input]({{ '/en/errors/ui-simulate-failed/' | relative_url }})
+- [The app runs with different permissions, or the screen is locked (UIPI)]({{ '/en/errors/app-elevated/' | relative_url }})
+- [See all app screen errors]({{ '/en/errors/#ui' | relative_url }})
