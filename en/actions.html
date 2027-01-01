@@ -1,0 +1,19 @@
+---
+layout: default
+title: PAD action dictionary
+description: Look up any of the 483 actions in Power Automate for desktop, by name or by what you want to do, such as "rename files".
+permalink: /en/actions/
+---
+<link rel="stylesheet" href="{{ '/assets/css/actions.css' | relative_url }}">
+{% assign total = 0 %}{% assign con = 0 %}{% assign un = 0 %}{% for g in site.data.actions.groups %}{% for a in g.actions %}{% if a.connector %}{% assign con = con | plus: 1 %}{% else %}{% assign total = total | plus: 1 %}{% if a.unlisted %}{% assign un = un | plus: 1 %}{% endif %}{% endif %}{% endfor %}{% endfor %}<section class="hero">
+  <h1>PAD action dictionary</h1>
+  <p>Enter what you want to do, or part of a name, to find the right action. The dictionary covers the {{ total }} actions in Power Automate for desktop {{ site.data.actions.version }} and {{ con }} connector operations.</p>
+</section>
+{% include action-dict.html %}
+<h2 class="group-title" id="notes">About this dictionary</h2>
+<ul class="muted">
+<li>Of the {{ total }} actions, {{ total | minus: un }} are in Microsoft's official list. That's the number you see in the feature guide. The other {{ un }} aren't in the official list yet, or are old and have been dropped from it.</li>
+<li>Actions with no mark work with the free version of PAD (connector operations need a work or school account). {% include plan-chip.html plan="paid" %} marks the ones that need a Power Automate Premium plan, and <span class="plan plan-unclear">Price not stated</span> means that we couldn't confirm the terms on the official pages. Products and services that you connect to, such as Excel, are separate. <a href="{{ '/en/features/pad-features-overview/' | relative_url }}#plan-marks">About the marks</a> (checked {{ site.data.plans.checked | date: "%B %-d, %Y" }})</li>
+<li>The gray name next to each action is the one shown in the Japanese version of the app.</li>
+</ul>
+<script src="{{ '/assets/js/action-search.js' | relative_url }}"></script>

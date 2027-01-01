@@ -1,0 +1,20 @@
+---
+layout: default
+title: PADのアクション辞典
+description: Power Automate for desktop のアクション483個を、名前でも「ファイル名を変える」のようなやりたいことでも探せる辞典です。
+permalink: /actions/
+---
+<link rel="stylesheet" href="{{ '/assets/css/actions.css' | relative_url }}">
+{% assign total = 0 %}{% assign con = 0 %}{% assign un = 0 %}{% for g in site.data.actions.groups %}{% for a in g.actions %}{% if a.connector %}{% assign con = con | plus: 1 %}{% else %}{% assign total = total | plus: 1 %}{% if a.unlisted %}{% assign un = un | plus: 1 %}{% endif %}{% endif %}{% endfor %}{% endfor %}<section class="hero">
+  <h1>PADのアクション辞典</h1>
+  <p>やりたいことや名前を入れると、使うアクションが見つかります。Power Automate for desktop {{ site.data.actions.version }} 版のアクション{{ total }}個と、コネクタの操作{{ con }}個を載せています。</p>
+</section>
+{% include action-dict.html %}
+<h2 class="group-title" id="notes">この辞典について</h2>
+<ul class="muted">
+<li>{{ total }}個のうち{{ total | minus: un }}個が、Microsoft の公式のアクション一覧にあるものです。機能一覧の記事にある「{{ total | minus: un }}個」は、この数です。残りの{{ un }}個は、公式の一覧にまだ載っていないか、古くて外れたものです。</li>
+<li>印がないものは、無料版の PAD で使えます（コネクタの操作には、職場または学校アカウントが必要です）。{% include plan-chip.html plan="paid" %} は Power Automate Premium のプランが必要なもの、<span class="plan plan-unclear">料金の記載なし</span> は条件が公式ページで確かめられなかったものです。Excel など、つなぐ先の製品やサービスは別に必要です。<a href="{{ '/features/pad-features-overview/' | relative_url }}#plan-marks">印の見方</a>（{{ site.data.plans.checked | date: "%Y年%-m月%-d日" }}に確認）</li>
+<li>アクションの名前と設定の名前は、2612 版の日本語の画面に合わせています。日本語の画面でも英語のまま出るものは、英語で載せています。コネクタの操作の日本語は、画面の名前ではなく、このサイトで付けた呼び方です。</li>
+<li>公式の説明（Microsoft Learn）の日本語は機械翻訳が多く、アクションの名前が画面と違うことがあります。</li>
+</ul>
+<script src="{{ '/assets/js/action-search.js' | relative_url }}"></script>

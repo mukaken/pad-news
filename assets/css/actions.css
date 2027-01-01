@@ -1,0 +1,37 @@
+/* アクション辞典（/actions/ と /en/actions/）だけで使います。 */
+.ad-search { display: grid; gap: 6px; margin: 0 0 12px; }
+.ad-search label { font-weight: 700; margin-top: 6px; }
+.ad-search input, .ad-search select { width: 100%; min-height: 48px; font: inherit; font-size: 16px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 0 14px; }
+.ad-search :focus-visible, .ad-list :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.ad-tries { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 4px 0; }
+.ad-tries span { color: var(--muted); font-size: .9rem; }
+.ad-tries .chip { min-height: 36px; text-align: left; }
+#ad-status { min-height: 1.8em; margin: 0 0 8px; font-size: .95rem; }
+.ad-list { list-style: none; margin: 0 0 8px; padding: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.ad-list[hidden], #ad-all[hidden], .ad-group[hidden] { display: none; }
+.ad-list:empty { border: 0; }
+.ad-list > li { padding: 14px 20px; overflow-wrap: break-word; scroll-margin-top: 12px; }
+.ad-list > li + li { border-top: 1px solid var(--line); }
+.ad-list > li:target { background: var(--accent-soft); }
+.ad-list h3 { margin: 0; font-size: 1.05rem; line-height: 1.5; }
+.ad-list h3 a { text-decoration: none; }
+.ad-list h3 a:hover { text-decoration: underline; }
+.ad-list h3 span { color: var(--muted); font-weight: normal; font-size: .88rem; margin-left: 6px; }
+.ad-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 2px 0 0; }
+.ad-meta:empty { display: none; }
+#ad-all .ad-g { display: none; }
+.ad-g { color: var(--muted); font-size: .85rem; }
+.ad-tag { font-size: .78rem; line-height: 1; padding: 5px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--ink); }
+.ad-d { margin: 4px 0 0; }
+.ad-list code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+.ad-list details { margin-top: 4px; font-size: .93rem; }
+.ad-list summary { display: inline-block; cursor: pointer; color: var(--accent); padding: 6px 0; }
+.ad-list summary::before { content: "＋ "; }
+.ad-list details[open] summary::before { content: "－ "; }
+.ad-list details p { margin: 4px 0 8px; }
+.ad-list dl { margin: 0; }
+.ad-list dt { font-weight: 700; margin-top: 6px; }
+.ad-list dd { margin: 0; }
+.ad-list dd ul { margin: 0; padding-left: 1.3em; }
+.ad-list .ad-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 10px 0 4px; }
+.ad-group { content-visibility: auto; contain-intrinsic-size: auto 1200px; }

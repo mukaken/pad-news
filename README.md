@@ -18,6 +18,7 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `_start/` `_en_start/` | 入門の記事（日本語と英語、同じファイル名）。ニュースとは別で、トップや過去の記事には出ません |
 | `_data/plans.yml` `_includes/plan-*.html` | 機能の記事とレシピに付ける、必要なプランの印 |
 | `start.html` `en/start.html` `_layouts/start.html` | 入門の目次（`/start/` `/en/start/`）と、各回のページの枠 |
+| `actions.html` `en/actions.html` `_includes/action-dict.html` `_data/actions.yml` | アクション辞典（`/actions/` `/en/actions/`）。中身は全部 `_data/actions.yml` にあります |
 | `_errors/` | エラー逆引き集の記事。ニュースとは別で、トップや過去の記事には出ません |
 | `errors.html` `assets/js/error-search.js` | エラー逆引き集の一覧と、エラーの文で探す欄（`/errors/`） |
 | `_recipes/` | 逆引きレシピの記事。ニュースとは別で、トップや過去の記事には出ません |
@@ -75,6 +76,18 @@ GitHub のサイト上で「Add file → Create new file」を使えば、ブラ
 2. 記事の中の見出しに付けるときは、見出しの下に `{% include plan-line.html plan="paid" text="短い説明" %}` を置きます。`plan` は `free`、`mixed`、`paid`、`unclear`（公式ページに記載なし）のどれかです。
 3. 公式ページに書かれていないものは「無料版でOK」にしません。Premium のほかのライセンス（Process、Hosted Process、クレジットなど）が要るときは、`note` か `text` に書きます。「有料記事」と読まれないように、印や説明には「有料」と書かず、プランの名前を書きます。Excel など、ほかの製品が要るときは `needs` と `needs_en` に書きます。
 4. 全部を公式ページで確かめ直したら、`checked` の日付を変えます。
+
+## アクション辞典を直す
+
+`/actions/` と `/en/actions/` は、`_data/actions.yml` から自動で作られます。ページの個数の表示も自動で変わります（トップページと、ページの説明文にある「483個」は手で直します）。
+
+1. アクションの名前や説明が変わったら、`id` で探して `ja`（日本語の名前）、`en`（英語の名前）、`d` と `d_en`（一覧に出す説明）、`more` と `more_en`（開くと出る続き）を直します。機能の記事の説明とは別のファイルなので、両方を直します。
+2. 探しても出てこない言葉があれば、`k`（日本語、「、」で区切る）と `k_en`（英語、「,」で区切る）に足します。この言葉は画面には出ません。「コピー」と「複製」のように、どのアクションにも共通する言い換えは、`assets/js/action-search.js` の `SAME` に足します。
+3. アクションを足すときは、同じグループの中に1つ分を写して書き換えます。`id` はアドレスの `#` のうしろに使うので、ほかと重ならない英小文字にし、あとから変えません。
+4. `plan` は `free`、`paid`、`unclear` のどれかです。`unlisted` は公式の一覧にないもの、`hidden` はアプリの一覧に出ないもの、`retired` はつなぐ先のサービスが終わったもの、`connector` はコネクタの操作に付けます。
+5. レシピを足したら、使うアクションの `recipes` にファイル名（`.md` なし）を足します。
+
+Microsoft の説明文は写さず、自分の言葉で書きます。
 
 ## サイト内検索と、検索サイト向けの情報
 
