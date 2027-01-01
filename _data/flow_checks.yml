@@ -1,0 +1,97 @@
+# PAD に貼り付けて、エラーが出ないことを確かめたフロー。動かした確認ではない
+date_ja: "2027年1月1日"
+date_en: "January 1, 2027"
+app-keyboard:
+  ja: true
+app-launch-wait:
+  ja: true
+app-ocr-read:
+  ja: true
+app-popup-close:
+  ja: true
+csv-to-excel:
+  ja: true
+date-from-text:
+  ja: true
+date-month-range:
+  ja: true
+date-skip-holiday:
+  ja: true
+excel-append-row:
+  ja: true
+excel-date-format:
+  ja: true
+excel-filter-rows:
+  ja: true
+excel-lookup:
+  ja: true
+excel-loop-rows:
+  ja: true
+excel-merge-files:
+  ja: true
+excel-month-sheet:
+  ja: true
+excel-remove-duplicates:
+  ja: true
+excel-sum-group:
+  ja: true
+excel-to-pdf:
+  ja: true
+excel-write-status:
+  ja: true
+file-add-date:
+  ja: true
+file-delete-old:
+  ja: true
+file-latest:
+  ja: true
+file-loop-folder:
+  ja: true
+file-sort-folder:
+  ja: true
+file-wait:
+  ja: true
+flow-ask-user:
+  ja: true
+flow-log-file:
+  ja: true
+  ja_extra: "（サブフローを呼び出す行は、まだ確かめていません）"
+flow-notify-error:
+  ja: true
+  ja_extra: "（サブフローを呼び出す行は、まだ確かめていません）"
+flow-retry:
+  ja: true
+flow-settings-file:
+  ja: true
+flow-skip-error:
+  ja: true
+mail-html-table:
+  ja: true
+mail-save-attachments:
+  ja: true
+mail-send-list:
+  ja: true
+mail-unread-move:
+  ja: true
+pdf-extract-fields:
+  ja: true
+pdf-merge-split:
+  ja: true
+pdf-table-to-excel:
+  ja: true
+text-cleanup:
+  ja: true
+text-number-format:
+  ja: true
+text-regex-extract:
+  ja: true
+web-api-json:
+  ja: true
+web-attach-tab:
+  ja: true
+web-download-file:
+  ja: true
+web-wait-load:
+  ja: true
+word-template:
+  ja: true
