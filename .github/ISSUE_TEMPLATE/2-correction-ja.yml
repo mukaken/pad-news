@@ -1,0 +1,33 @@
+name: 間違いの指摘
+description: 記事の誤り、古くなった内容、リンク切れ、誤字など
+title: "[間違い] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        お知らせありがとうございます。**ここに書いた内容は、あなたの GitHub のユーザー名と一緒に公開され、誰でも読めます。**
+        お名前、メールアドレス、会社の中だけの情報は書かないでください。画面の画像を付けるときは、写り込みにもご注意ください。
+  - type: input
+    id: page
+    attributes:
+      label: ページのアドレス
+      placeholder: https://mukaken.github.io/pad-news/
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: 間違っているところ
+      description: 記事の文をそのまま写していただけると、すぐに見つけられます。
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: 正しい内容（わかれば）
+      description: 参考になる公式ページがあれば、アドレスもお書きください。
+  - type: input
+    id: version
+    attributes:
+      label: お使いの PAD のバージョン（わかれば）
+      placeholder: 例：2612

@@ -1,0 +1,9 @@
+# 「New issue」を押したときに出る選ぶ画面の設定です。白紙のイシューは出しません。
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub を使わずに送る（Google フォーム）
+    url: https://mukaken.github.io/pad-news/contact/
+    about: 内容は公開されません。アカウントも要りません。
+  - name: Send a message without GitHub (Google Form)
+    url: https://mukaken.github.io/pad-news/en/contact/
+    about: Your message isn't made public, and you don't need an account.

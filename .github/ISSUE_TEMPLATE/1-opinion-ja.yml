@@ -1,0 +1,32 @@
+name: 意見・要望
+description: サイトの感想、読みたい記事、使いにくいところなど
+title: "[意見] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ご意見ありがとうございます。**ここに書いた内容は、あなたの GitHub のユーザー名と一緒に公開され、誰でも読めます。**
+        お名前、メールアドレス、会社の中だけの情報は書かないでください。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options:
+        - 感想・意見
+        - 読みたい記事や情報
+        - サイトの使いにくいところ
+        - そのほか
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: 内容
+      placeholder: 例：Excel のマクロを置きかえる手順の記事が読みたいです。
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 関係するページのアドレス（あれば）
+      placeholder: https://mukaken.github.io/pad-news/

@@ -1,0 +1,32 @@
+name: Comment or request (English)
+description: Thoughts on the site, articles you'd like to read, or anything that's hard to use
+title: "[Comment] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your feedback. **What you write here is public, together with your GitHub username, and anyone can read it.**
+        Please don't include names, email addresses, or information that's internal to your company.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Comment
+        - Article or information I'd like to read
+        - Something that's hard to use on the site
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Message
+      placeholder: "Example: I'd like to read an article on replacing an Excel macro."
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Address of the related page (if any)
+      placeholder: https://mukaken.github.io/pad-news/en/

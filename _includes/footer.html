@@ -1,10 +1,12 @@
 {% if page.lang == 'en' %}<footer class="site-footer">
   <div class="wrap">
+    <p class="footer-contact"><a href="{{ '/en/contact/' | relative_url }}{% unless page.url contains '/contact/' or page.url contains '404' %}#from={{ page.url | relative_url }}{% endunless %}">Contact: comments, requests, and corrections</a></p>
     <p>PAD News is an unofficial site run by an individual. It isn't affiliated with Microsoft. Product names are trademarks of their respective companies.</p>
     <p>Always check the sources listed in each article.</p>
   </div>
 </footer>{% else %}<footer class="site-footer">
   <div class="wrap">
+    <p class="footer-contact"><a href="{{ '/contact/' | relative_url }}{% unless page.url contains '/contact/' or page.url contains '404' %}#from={{ page.url | relative_url }}{% endunless %}">お問い合わせ（ご意見・リクエスト・間違いの指摘）</a></p>
     <p>{{ site.title }} は個人が運営する非公式サイトです。Microsoft とは関係ありません。製品名は各社の商標です。</p>
     <p>内容は各記事の出典で必ずご確認ください。</p>
   </div>

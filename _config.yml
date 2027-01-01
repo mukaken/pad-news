@@ -36,6 +36,11 @@ webmaster_verifications:
 feed:
   path: feed.xml
 
+# お問い合わせのページから開く Google フォーム。作り直したら、ここの2つを直します（README の「お問い合わせのページ」）。
+contact_form:
+  url: "https://docs.google.com/forms/d/e/1FAIpQLScjJFNNyKlQtHuwAdPX6wY7BP6dos9UvqLRGQGKn5uBKm2IQg/viewform"
+  page_entry: "195663212"
+
 # 記事の分類（カテゴリー）。記事の categories にはここにある名前を使います。
 category_labels:
   release: リリース

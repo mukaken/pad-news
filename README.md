@@ -79,6 +79,12 @@ GitHub のサイト上で「Add file → Create new file」を使えば、ブラ
 
 検索はブラウザーの中だけで動き、入れた言葉をどこにも送りません。外部のサービスも使っていません。検索ページのアドレスの `#q=` のうしろに言葉が入るので、そのアドレスを人に送ると同じ結果を見せられます。
 
+## お問い合わせのページ
+
+- ページは `contact.md` と `en/contact.md`、送り方の2つの枠は `_includes/contact-ways.html` です。どのページの下からも行けます（`_includes/footer.html`）。
+- **Google フォーム**：日本語と英語で1つのフォームです。内容は公開されず、フォームの「回答」で読めます。フォームを作り直したら、`_config.yml` の `contact_form` の `url` と `page_entry`（「ページのアドレス」の質問の番号）を直します。番号は、フォームのメニューの「事前入力したリンクを取得」で作ったアドレスの `entry.` のうしろの数字です。
+- **GitHub の Issues**：入力フォームは `.github/ISSUE_TEMPLATE/` の4つ（日本語2つ、英語2つ）です。`main` に入ると使えるようになります。ファイル名を変えたら、`_includes/contact-ways.html` のリンクも直します。
+
 ## 検索サイトに登録する（公開したあとに1回だけ）
 
 登録しなくても、ほかのサイトからリンクされれば見つかることがありますが、登録すると早く確実に伝わります。
@@ -104,7 +110,7 @@ GitHub のサイト上で「Add file → Create new file」を使えば、ブラ
 
 - サイトのファイルにはメールアドレスを書いていません。`_config.yml` の `author` も表示名だけです。
 - 公開リポジトリでは、コミットの記録に作者のメールアドレスが残ります。GitHub の Settings → Emails で「Keep my email addresses private」をオンにし、コミットには GitHub が用意する `ユーザーID+ユーザー名@users.noreply.github.com` のアドレスを使ってください。「Block command line pushes that expose my email」もオンにしておくと安心です。
-- お問い合わせ先は、メールではなくリポジトリの Issues にしています（`about.md`）。
+- お問い合わせ先は、メールではなく、お問い合わせのページ（`/contact/`）の Google フォームと Issues にしています。
 
 ## 手元で表示を確かめたいとき（任意）
 

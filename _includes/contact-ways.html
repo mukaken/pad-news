@@ -1,0 +1,48 @@
+{% comment %}お問い合わせのページの、2つの送り方。フォームのアドレスは _config.yml の contact_form に書く。全ページの下のリンクは /contact/#from=ページのアドレス で、下のスクリプトがそれを各フォームの「ページのアドレス」に入れる。{% endcomment %}{% assign cf = site.contact_form %}{% assign new = 'https://github.com/mukaken/pad-news/issues/new?template=' %}{% if page.lang == 'en' %}<p class="contact-from" id="contact-from" hidden>The address of the page you came from will be filled in for you: <span></span></p>
+<div class="contact-ways">
+<section>
+<h2 id="form">Send the form</h2>
+<p class="contact-who">You don't need an account. Your message isn't made public; only the people who run this site can read it.</p>
+<p><a class="contact-btn" href="{{ cf.url }}" data-page="entry.{{ cf.page_entry }}" rel="noopener">Open the form (Google Forms)</a></p>
+</section>
+<section>
+<h2 id="issue">Write on GitHub</h2>
+<p class="contact-who">You need a GitHub account. Anyone can read what you write, together with your username.</p>
+<p><a class="contact-btn" href="{{ new }}3-feedback-en.yml" data-page="page" rel="noopener">Send a comment or request</a></p>
+<p><a class="contact-btn" href="{{ new }}4-correction-en.yml" data-page="page" rel="noopener">Report a mistake</a></p>
+<p><a href="https://github.com/mukaken/pad-news/issues" rel="noopener">See what others have written</a></p>
+</section>
+</div>{% else %}<p class="contact-from" id="contact-from" hidden>見ていたページのアドレスを、フォームに入れておきます：<span></span></p>
+<div class="contact-ways">
+<section>
+<h2 id="form">フォームで送る</h2>
+<p class="contact-who">アカウントは要りません。内容は公開されず、サイトの運営者だけが読みます。</p>
+<p><a class="contact-btn" href="{{ cf.url }}" data-page="entry.{{ cf.page_entry }}" rel="noopener">フォームを開く（Google フォーム）</a></p>
+</section>
+<section>
+<h2 id="issue">GitHub に書く</h2>
+<p class="contact-who">GitHub のアカウントが必要です。書いた内容は、ユーザー名と一緒に誰でも読めます。</p>
+<p><a class="contact-btn" href="{{ new }}1-opinion-ja.yml" data-page="page" rel="noopener">意見・要望を書く</a></p>
+<p><a class="contact-btn" href="{{ new }}2-correction-ja.yml" data-page="page" rel="noopener">間違いを知らせる</a></p>
+<p><a href="https://github.com/mukaken/pad-news/issues" rel="noopener">これまでに届いたものを見る</a></p>
+</section>
+</div>{% endif %}
+<script>
+(function () {
+  // #from= のうしろが、このサイトの中のページのときだけ使う
+  function fill() {
+    var m = /^#from=(\/[\w\-.\/%]*)$/.exec(location.hash), box = document.getElementById('contact-from');
+    if (!m || m[1].indexOf('{{ site.baseurl }}/') !== 0) return;
+    var page = location.origin + m[1];
+    box.querySelector('span').textContent = page;
+    box.hidden = false;
+    document.querySelectorAll('a[data-page]').forEach(function (a) {
+      var u = new URL(a.href);
+      u.searchParams.set(a.dataset.page, page);
+      a.href = u.href;
+    });
+  }
+  fill();
+  addEventListener('hashchange', fill);
+})();
+</script>

@@ -1,0 +1,33 @@
+name: Correction (English)
+description: Mistakes, outdated information, broken links, or typos in an article
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for letting us know. **What you write here is public, together with your GitHub username, and anyone can read it.**
+        Please don't include names, email addresses, or information that's internal to your company. If you attach a screenshot, check what else it shows.
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+      placeholder: https://mukaken.github.io/pad-news/en/
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What's wrong
+      description: Copying the sentence from the article helps us find it quickly.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say (if you know)
+      description: If an official page covers it, please add its address too.
+  - type: input
+    id: version
+    attributes:
+      label: Your PAD version (if you know it)
+      placeholder: "Example: 2612"

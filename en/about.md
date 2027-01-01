@@ -24,4 +24,4 @@ PAD News is a site with short articles, in English, about new versions of Power 
 
 ## Contact
 
-Send your comments and corrections through Issues in this site's GitHub repository.
+You can send comments, article requests, and corrections from the [contact page]({{ '/en/contact/' | relative_url }}). You don't need a GitHub account.

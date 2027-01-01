@@ -24,4 +24,4 @@ PAD News は、Power Automate for desktop（PAD）の新しいバージョンや
 
 ## お問い合わせ
 
-ご意見やご指摘は、このサイトの GitHub リポジトリの Issues からお寄せください。
+ご意見、読みたい記事のリクエスト、間違いの指摘は、[お問い合わせのページ]({{ '/contact/' | relative_url }})から送れます。GitHub のアカウントがなくても送れます。
