@@ -3,95 +3,143 @@ date_ja: "2027年1月1日"
 date_en: "January 1, 2027"
 app-keyboard:
   ja: true
+  en: true
 app-launch-wait:
   ja: true
+  en: true
 app-ocr-read:
   ja: true
+  en: true
 app-popup-close:
   ja: true
+  en: true
 csv-to-excel:
   ja: true
+  en: true
 date-from-text:
   ja: true
+  en: true
 date-month-range:
   ja: true
+  en: true
 date-skip-holiday:
   ja: true
+  en: true
 excel-append-row:
   ja: true
+  en: true
 excel-date-format:
   ja: true
+  en: true
 excel-filter-rows:
   ja: true
+  en: true
 excel-lookup:
   ja: true
+  en: true
 excel-loop-rows:
   ja: true
+  en: true
 excel-merge-files:
   ja: true
+  en: true
 excel-month-sheet:
   ja: true
+  en: true
 excel-remove-duplicates:
   ja: true
+  en: true
 excel-sum-group:
   ja: true
+  en: true
 excel-to-pdf:
   ja: true
+  en: true
 excel-write-status:
   ja: true
+  en: true
 file-add-date:
   ja: true
+  en: true
 file-delete-old:
   ja: true
+  en: true
 file-latest:
   ja: true
+  en: true
 file-loop-folder:
   ja: true
+  en: true
 file-sort-folder:
   ja: true
+  en: true
 file-wait:
   ja: true
+  en: true
 flow-ask-user:
   ja: true
+  en: true
 flow-log-file:
   ja: true
+  en: true
   ja_extra: "（サブフローを呼び出す行は、まだ確かめていません）"
+  en_extra: " (except the line that calls the subflow)"
 flow-notify-error:
   ja: true
+  en: true
   ja_extra: "（サブフローを呼び出す行は、まだ確かめていません）"
+  en_extra: " (except the line that calls the subflow)"
 flow-retry:
   ja: true
+  en: true
 flow-settings-file:
   ja: true
+  en: true
 flow-skip-error:
   ja: true
+  en: true
 mail-html-table:
   ja: true
+  en: true
 mail-save-attachments:
   ja: true
+  en: true
 mail-send-list:
   ja: true
+  en: true
 mail-unread-move:
   ja: true
+  en: true
 pdf-extract-fields:
   ja: true
+  en: true
 pdf-merge-split:
   ja: true
+  en: true
 pdf-table-to-excel:
   ja: true
+  en: true
 text-cleanup:
   ja: true
+  en: true
 text-number-format:
   ja: true
+  en: true
 text-regex-extract:
   ja: true
+  en: true
 web-api-json:
   ja: true
+  en: true
 web-attach-tab:
   ja: true
+  en: true
 web-download-file:
   ja: true
+  en: true
 web-wait-load:
   ja: true
+  en: true
 word-template:
   ja: true
+  en: true
