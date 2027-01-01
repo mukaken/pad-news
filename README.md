@@ -25,7 +25,8 @@ Power Automate for desktop のニュースを日本語でまとめる静的サ�
 | `search.html` `en/search.html` `assets/js/site-search.js` | サイト内検索のページ（`/search/` `/en/search/`）と、その動き |
 | `search.json` `en/search.json` `_includes/search-index.html` | 検索の索引。全部の記事から自動で作られます |
 | `sitemap.xml` | 検索サイトに渡すページの一覧。自動で作られます |
-| `_includes/seo.html` | 検索サイト向けの題名、説明、正規のアドレス、構造化データ |
+| `_includes/seo.html` | 検索サイト向けの題名、説明、正規のアドレス、構造化データと、リンクを共有したときの画像の指定 |
+| `assets/img/share/` | リンクを X などで共有したときに出る画像（1200×630）。`og-ja.png` が日本語のページ、`og-en.png` が英語のページ用です |
 | `categories.html` `about.md` `404.html` | 分類ページ、このサイトについて、404 |
 | `_en_news/` `_en_features/` `_en_recipes/` `_en_errors/` | 英語版の記事。日本語の記事と同じファイル名です |
 | `assets/quiz/questions.en.json` | 練習問題の英語版。`questions.json` と同じ `id`、同じ順番、同じ答えの位置です。片方を直したら、もう片方も直します |
