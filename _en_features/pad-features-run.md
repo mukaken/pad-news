@@ -35,6 +35,7 @@ sources:
 ## Run flows on your own PC
 
 - **Console**: Run a flow with the run button in its row. You can run only one flow directly on your own PC at a time.
+- **Designer**: Select "Run" at the top. Use it to try a flow while you build it. The arrow next to it also lets you [run with AI-assisted repair]({{ '/en/features/pad-features-copilot/' | relative_url }}).
 - **Keyboard shortcuts**: Assign keys in the flow's properties, and you can run it from anywhere. There are also keys to pause, resume, and stop.
 - **Desktop shortcut**: Right-click a flow to create one.
 - **URL**: Run a flow from a browser, the Windows "Run" dialog, the command prompt, Task Scheduler, and so on. The format is as follows.
@@ -51,7 +52,11 @@ When you run a flow from the console, you can follow its progress in Windows not
 
 ### Picture-in-picture
 
-This feature runs a flow on a separate screen while you carry on with your own work.
+This feature runs a flow on a separate screen while you carry on with your own work. In the designer, open the "Debug" menu, point to the picture-in-picture item at the bottom, and choose one of the two modes below.
+
+{% include shot.html file="features/screens/picture-in-picture-menu.webp" alt="The picture-in-picture item in the Debug menu, with the child session mode and the virtual desktop mode" w="620" h="400" %}
+
+The screenshots come from version 2612 in the Japanese version of the app. Select an image to enlarge it.
 
 - **Child session**: Opens another Windows screen. Mouse and keyboard operations also work.
 - **Virtual desktop**: Runs each flow in its own isolated space. It became generally available in 2607. Physical mouse and key operations, actions that use images, and screenshots aren't supported.

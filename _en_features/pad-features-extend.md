@@ -50,11 +50,17 @@ Upload from "Data" > "Custom actions" in the Power Automate portal. The person w
 
 ### Use
 
-When you add custom actions in the designer's "Assets library", they appear in the actions pane. Install the certificate under "Trusted Root Certification Authorities" both on the PCs where you build flows and on the PCs that run them. You need a premium license and 2.32 or later. Moving flows that use custom actions to another environment with solutions (ALM) isn't fully supported.
+Open "Assets library" at the upper right of the designer and add custom actions on the "Custom actions" tab. They then appear in the actions pane. Install the certificate under "Trusted Root Certification Authorities" both on the PCs where you build flows and on the PCs that run them. You need a premium license and 2.32 or later. Moving flows that use custom actions to another environment with solutions (ALM) isn't fully supported.
+
+{% include shot.html file="features/screens/assets-custom-actions.webp" alt="The custom actions tab of the assets library before any custom actions are available" w="783" h="500" max="783" %}
+
+The screenshots come from version 2612 in the Japanese version of the app. Select an image to enlarge it. This environment doesn't have any custom actions yet.
 
 ## Add connectors
 
-From "Connectors" in the assets library, you can add actions for cloud services. When you share a flow that uses connectors, the connections themselves aren't shared. Run-only users run the flow from the console with their own connections. They can't run it from a cloud flow. You can also embed your connection in the flow so that co-owners can use it. For details, see [the cloud connectors article]({{ '/en/features/pad-actions-cloud-custom/' | relative_url }}).
+From "Connectors" in the assets library, you can add actions for cloud services. Choose one from the list and select "Add". When you share a flow that uses connectors, the connections themselves aren't shared. Run-only users run the flow from the console with their own connections. They can't run it from a cloud flow. You can also embed your connection in the flow so that co-owners can use it. For details, see [the cloud connectors article]({{ '/en/features/pad-actions-cloud-custom/' | relative_url }}).
+
+{% include shot.html file="features/screens/assets-connectors.webp" alt="The connectors tab of the assets library, with the list and the Add button on the left and a description on the right" w="783" h="500" max="783" %}
 
 ## Templates for Dynamics 365
 
