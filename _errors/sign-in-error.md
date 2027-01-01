@@ -41,7 +41,7 @@ PAD を開いたあとの、サインインで止まるときの記事です。
 3. **リージョンが違う。** サインインの画面の、地域を変える項目を見ます。ふつうの会社や個人なら、最初の設定のままで使います。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/cannot-sign-in-to-power-automate-for-desktop)・補足〕
 4. **Cookie が止められている。** Cookie（クッキー）という言葉の入った、英語の文のときです。コントロール パネルの「インターネット オプション」で、`login.microsoftonline.com` などのサインインのアドレスを信頼済みサイトに入れます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/cannot-sign-in-to-power-automate-for-desktop)〕
 5. **会社のプロキシやファイアウォールで止められている。** 「トラブルシューティング」の診断を動かし、結果を管理者に渡します。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/cannot-sign-in-to-power-automate-for-desktop)・アプリの案内〕
-6. **サインインの画面が、閉じても何度も出る。** ほかのソフトが、PAD と同じ通信の口（名前付きパイプ）を使っていることがあります。[Power Automate が起動しないとき]({{ '/errors/app-communication-error/' | relative_url }})を見てください。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/cannot-sign-in-to-power-automate-for-desktop)〕
+6. **資格情報を入れても、サインインの画面が何度も出る。** ほかのソフトが、PAD と同じ通信の口（名前付きパイプ）を使っていることがあります。[Power Automate が起動しないとき]({{ '/errors/app-communication-error/' | relative_url }})を見てください。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/cannot-sign-in-to-power-automate-for-desktop)〕
 
 ## 関連するエラー
 

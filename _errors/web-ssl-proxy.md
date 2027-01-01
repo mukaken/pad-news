@@ -46,7 +46,7 @@ sources:
 
 ## 407（プロキシ）のエラーのとき
 
-1. **プロキシの設定が PAD に入っていない。** 公式ページに、アプリごとのプロキシの設定方法があります。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/proxy-settings)〕
+1. **プロキシの設定が PAD に入っていない。** 公式ページに、PAD のプロキシを設定する方法があります。設定ファイルは、画面、フローを動かすサービスなどの部品ごとに4つあり、同じ内容を4つとも入れます。レジストリでまとめて設定することもできます。〔[公式](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/proxy-settings)〕
 2. **ユーザー エージェントで止められている。** 「Web サービスを呼び出します」の「ユーザー エージェント」には、とても古い Firefox の名前が最初から入っています。これを嫌うプロキシがあります。管理者の了解をとったうえで、今の値を控えてから、この欄を空にして試します。それでも407が返るなら、控えた値に戻し、プロキシの設定を調べます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/invoke-web-service-proxy-authentication-error)〕
 
 ## 関連するエラー

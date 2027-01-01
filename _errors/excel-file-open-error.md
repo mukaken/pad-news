@@ -39,7 +39,7 @@ Excel は動いたものの、指定したブックを開けなかったとき�
 ## 考えられる原因と直し方
 
 1. **ブックがない、またはパスが違う。** 変数でパスを組み立てているなら、実行を止めて変数の中身を見ます。フォルダーから拡張子まで全部入っているか、余分な空白がないかを確かめます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/office-automation/excel/troubleshoot-excel-errors)・アプリの案内〕
-2. **パスや名前が長すぎる。** パス全体は 255 文字以下、ファイル名は 207 文字以下にします。`Open method of Workbooks class failed` は、公式ページではパスの長さを確かめるように書かれています。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/office-automation/excel/troubleshoot-excel-errors)・アプリの案内〕
+2. **パスや名前が長すぎる。** パス全体は 255 文字以下、ファイル名は 207 文字未満にします。`Open method of Workbooks class failed` は、公式ページではパスの長さを確かめるように書かれています。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/office-automation/excel/troubleshoot-excel-errors)・アプリの案内〕
 3. **パスワードが付いている。** 「Excel の起動」の「詳細」にある「読み取り保護パスワード」と「書き込み保護パスワード」に、正しい値を入れます。〔アプリの案内〕
 4. **ファイルが壊れている、拡張子と中身が合わない。** そのブックを手で開けるかを試します。Web からダウンロードしたものは、中身が CSV や HTML なのに拡張子だけ `.xls` のことがあります。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/office-automation/excel/troubleshoot-excel-errors)・補足〕
 5. **読む権限がない。** 共有フォルダーのブックなら、フローを動かすユーザーで開けるかを確かめます。〔[公式](https://learn.microsoft.com/en-us/troubleshoot/power-platform/power-automate/desktop-flows/office-automation/excel/troubleshoot-excel-errors)〕
