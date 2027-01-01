@@ -19,12 +19,18 @@ You read the whole table just once, and then take out one row at a time inside P
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Launch Excel**: Change "Launch Excel" to "and open the following document", and specify the workbook in "Document path".
+   {% include shot.html file="features/excel/01-launch-excel.webp" alt="Settings dialog of the Launch Excel action, in Japanese" w="618" h="418" %}
 2. **Read from Excel worksheet**: Change "Retrieve" to "All available values from worksheet". Open "Advanced", and turn on "First line of range contains column names".
+   {% include shot.html file="features/excel/13-read-from-excel-worksheet.webp" alt="Settings dialog of the Read from Excel worksheet action, in Japanese" w="618" h="494" %}
 3. **Close Excel**: The values you read stay in the variable `%ExcelData%`, so you can close the workbook here.
 4. **For each**: Enter `%ExcelData%` in "Value to iterate". Each row goes into `%CurrentItem%`.
+   {% include shot.html file="features/loops/01-for-each.webp" alt="Settings dialog of the For each action, in Japanese" w="658" h="314" %}
    - Inside the loop, get a value by its heading, as in `%CurrentItem['Name']%`.
 
 ## Settings that matter

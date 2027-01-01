@@ -21,13 +21,19 @@ sources:
 項目の名前は 2612 版の日本語の画面に合わせています。この手順は公式の説明をもとに組み立てたもので、通しで動かした確認はまだしていません。コピーしたファイルやテスト用のデータで試してから使ってください。
 {: .muted}
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。手順の値はまだ入っていません。選ぶものによって、欄が変わることがあります。押すと大きく表示できます。
+{: .muted}
+
 ## 作り方
 
 1. **PDF からテーブルを抽出する**：「PDF ファイル」を指定します。結果は `%ExtractedPDFTables%` に入ります。
+   {% include shot.html file="features/pdf/02-extract-tables-from-pdf.webp" alt="「PDF からテーブルを抽出する」の設定画面" w="582" h="394" %}
 2. **Excel の起動**：書き込むブックを開きます。
 3. **For each**：`%ExtractedPDFTables%` を1つずつ処理します。
    1. **Excel ワークシートから最初の空の列や行を取得**：空いている行を調べます。
+      {% include shot.html file="features/excel/37-get-first-free-column-or-row.webp" alt="「Excel ワークシートから最初の空の列や行を取得」の設定画面" w="618" h="418" %}
    2. **Excel ワークシートに書き込む**：「書き込む値」に `%CurrentItem.DataTable%`、「列」に `A`、「行」に `%FirstFreeRow%` を入れます。
+      {% include shot.html file="features/excel/14-write-to-excel-worksheet.webp" alt="「Excel ワークシートに書き込む」の設定画面" w="618" h="468" %}
 4. **Excel を閉じる**：「ドキュメントを保存」で閉じます。
 
 ## 表についての情報

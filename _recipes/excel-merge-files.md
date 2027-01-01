@@ -25,6 +25,9 @@ sources:
 項目の名前は 2612 版の日本語の画面に合わせています。この手順は公式の説明をもとに組み立てたもので、通しで動かした確認はまだしていません。コピーしたファイルやテスト用のデータで試してから使ってください。
 {: .muted}
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。手順の値はまだ入っていません。選ぶものによって、欄が変わることがあります。押すと大きく表示できます。
+{: .muted}
+
 ## 準備
 
 まとめ用のブックを作り、1行目に見出しを入れておきます。元のブックとは別のフォルダーに置きます。
@@ -33,13 +36,17 @@ sources:
 
 1. **Excel の起動**：まとめ用のブックを開きます。「生成された変数」の名前を `SummaryExcel` に変えます。
 2. **フォルダー内のファイルを取得**：「フォルダー」に元のブックがある場所、「ファイル フィルター」に `*.xlsx` を入れます。
+   {% include shot.html file="features/folder/03-get-files-in-folder.webp" alt="「フォルダー内のファイルを取得」の設定画面" w="582" h="417" %}
 3. **For each**：「反復処理を行う値」に `%Files%` を入れます。
    1. **If**：「最初のオペランド」に `%StartsWith(CurrentItem.Name, '~$', False)%`、「演算子」は「と等しい (=)」、「2 番目のオペランド」に `%True%` を入れ、中に **次のループ** を置きます。
+      {% include shot.html file="features/conditionals/05-if.webp" alt="「If」の設定画面" w="658" h="388" %}
    2. **Excel の起動**：「次のドキュメントを開く」で `%CurrentItem.FullName%` を開きます。「読み取り専用として開く」をオンにし、変数名を `SourceExcel` に変えます。
    3. **Excel ワークシートから読み取る**：`%SourceExcel%` から「ワークシートに含まれる使用可能なすべての値」を読み取ります。「範囲の最初の行に列名が含まれています」をオンにします。
    4. **Excel を閉じる**：`%SourceExcel%` を閉じます。
    5. **Excel ワークシートから最初の空の列や行を取得**：「Excel インスタンス」は `%SummaryExcel%` です。
+      {% include shot.html file="features/excel/37-get-first-free-column-or-row.webp" alt="「Excel ワークシートから最初の空の列や行を取得」の設定画面" w="618" h="418" %}
    6. **Excel ワークシートに書き込む**：`%SummaryExcel%` の「列」`A`、「行」`%FirstFreeRow%` に、`%ExcelData%` を書き込みます。
+      {% include shot.html file="features/excel/14-write-to-excel-worksheet.webp" alt="「Excel ワークシートに書き込む」の設定画面" w="618" h="468" %}
 4. **Excel を閉じる**：`%SummaryExcel%` を「ドキュメントを保存」で閉じます。
 
 ## 設定のポイント

@@ -17,9 +17,13 @@ A date you get from a screen or a PDF looks like a date, but it's really text. O
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Convert text to datetime**: Enter the variable that holds the text in "Text to convert".
+   {% include shot.html file="features/text/10-convert-text-to-datetime.webp" alt="Settings dialog of the Convert text to datetime action, in Japanese" w="582" h="393" %}
 2. If the text is in an ordinary form such as `2026/12/25`, it converts as it is.
 3. For any other form, turn on "Date is represented in custom format", and describe how the text is arranged in "Custom format". The result goes into `%TextAsDateTime%`.
 
@@ -37,6 +41,7 @@ Action and setting names follow Microsoft's English documentation for the action
 If you work with Japanese text, you might see dates that use an era name instead of the Western year. The official documentation doesn't say whether text with an era name can be converted as it is. This method calculates only the year, so it doesn't depend on the PC's settings. The example is `令和8年12月25日` (December 25 of Reiwa 8, which is 2026). If the numbers are full-width characters, change them to half-width first.
 
 1. **Parse text**: Enter `[0-9]+` in "Text to Find", and turn on "Is regular expression". Turn off "First occurrence only". `%Matches%` then holds `8`, `12`, and `25`.
+   {% include shot.html file="features/text/15-parse-text.webp" alt="Settings dialog of the Parse text action, in Japanese" w="582" h="523" %}
 2. **Convert text to number**: Pass in `%Matches[0]%`.
 3. **Convert text to datetime**: Enter `%TextAsNumber + 2018%/%Matches[1]%/%Matches[2]%` in "Text to convert".
 

@@ -25,12 +25,17 @@ Use this when a file is exported under a different name every day and you want t
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Get files in folder**: Specify the "Folder" and a "File filter" such as `Sales*.csv`.
+   {% include shot.html file="features/folder/03-get-files-in-folder.webp" alt="Settings dialog of the Get files in folder action, in Japanese" w="582" h="417" %}
    - Open "Advanced" and set "Sort by" to "Last modified".
    - Turn on "Descending" right below it.
 2. **If**: Enter `%Files.Count%` in "First operand", set "Operator" to "Equal to (=)", and enter `0` in "Second operand". Inside it, add **Stop flow** or an action that notifies someone.
+   {% include shot.html file="features/conditionals/05-if.webp" alt="Settings dialog of the If action, in Japanese" w="658" h="388" %}
 3. In the actions that follow, use `%Files[0]%`. This is the newest file. When you need its path as text, use `%Files[0].FullName%`.
 
 ## Settings that matter

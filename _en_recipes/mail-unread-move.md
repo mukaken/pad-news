@@ -21,15 +21,21 @@ If unread status is your only marker, emails that failed partway through are mar
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. Create a folder named `Processed` inside your Outlook inbox.
 2. Add **Launch Outlook**.
 3. **Retrieve email messages from Outlook**: Set "Retrieve" to "Unread email messages only", and filter by subject or other criteria. Turn off "Mark as read".
+   {% include shot.html file="features/outlook/02-retrieve-email-messages-from-outlook.webp" alt="Settings dialog of the Retrieve email messages from Outlook action, in Japanese" w="582" h="758" %}
 4. **For each**: Process `%RetrievedEmails%` one email at a time.
    1. Wrap steps 4.2 and 4.3 in **On block error**. Select "Continue flow run", and then choose "Go to end of block". Also turn on "Handle flow terminating errors". With "Go to next action", step 4.3 would move emails that failed too.
+      {% include shot.html file="features/flow-control/08-on-block-error.webp" alt="Settings dialog of the On block error action, in Japanese" w="668" h="539" %}
    2. Do the processing you need, using the body `%CurrentItem.Body%` and so on.
    3. **Process email messages in Outlook**: Enter `%CurrentItem%` in "Email messages to process". Leave "Operation" set to "Move email messages to mail folder", and enter `Inbox\Processed` in "Mail folder".
+      {% include shot.html file="features/outlook/04-process-email-messages-in-outlook.webp" alt="Settings dialog of the Process email messages in Outlook action, in Japanese" w="582" h="440" %}
 5. Add **Close Outlook**.
 
 ## Settings that matter

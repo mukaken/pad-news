@@ -23,14 +23,19 @@ If a service offers an API (a way for other programs to get its data), using it 
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Invoke web service**:
+   {% include shot.html file="features/http/03-invoke-web-service.webp" alt="Settings dialog of the Invoke web service action, in Japanese" w="582" h="689" %}
    - Enter the address of the API in "URL". If you're only reading data, leave "Method" set to "GET".
    - Change both "Accept" and "Content type" to `application/json`.
    - If the API needs a key, enter a name and value separated by a colon in "Custom headers", such as `Authorization: Bearer %ApiKey%`.
 2. **If**: When `%StatusCode%` is "Not equal to (<>)" `200`, log it and stop the flow.
 3. **Convert JSON to custom object**: Enter `%WebServiceResponse%` in "JSON". The result goes into `%JsonAsCustomObject%`.
+   {% include shot.html file="features/variables/13-convert-json-to-custom-object.webp" alt="Settings dialog of the Convert JSON to custom object action, in Japanese" w="618" h="418" %}
 4. From here, get each value by its name.
 
 ## How to get the values

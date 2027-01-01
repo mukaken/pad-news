@@ -19,6 +19,9 @@ A cell has both "the value it holds" and "the form you see on the screen". The s
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Read from Excel worksheet**: Open "Advanced" and choose a value for "Get cell(s) contents as".
@@ -30,7 +33,9 @@ Action and setting names follow Microsoft's English documentation for the action
    | Formatted text values | The value turned into text. A range gives you text, but a single cell keeps its original type | Use only after you check how it behaves |
 
 2. When you want dates in a set format, read them with "Typed values" and use **Convert datetime to text**. Set "Format to use" to "Custom" and "Custom Format" to `yyyy/MM/dd`.
+   {% include shot.html file="features/text/11-convert-datetime-to-text.webp" alt="Settings dialog of the Convert datetime to text action, in Japanese" w="620" h="401" %}
 3. When you want commas in amounts, use **Convert number to text**. Set "Decimal places" to `0`, and leave "Use thousands separator" on.
+   {% include shot.html file="features/text/09-convert-number-to-text.webp" alt="Settings dialog of the Convert number to text action, in Japanese" w="620" h="382" %}
 
 ## Settings that matter
 

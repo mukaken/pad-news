@@ -23,11 +23,15 @@ sources:
 項目の名前は 2612 版の日本語の画面に合わせています。この手順は公式の説明をもとに組み立てたもので、通しで動かした確認はまだしていません。コピーしたファイルやテスト用のデータで試してから使ってください。
 {: .muted}
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。手順の値はまだ入っていません。選ぶものによって、欄が変わることがあります。押すと大きく表示できます。
+{: .muted}
+
 ## 作り方
 
 1. **変数の設定**：変数 `ExcelFile` に、元のブックのフル パスを入れます。例：`C:\報告\月報.xlsx`
 2. **変数の設定**：変数 `PdfFile` に、作る PDF のフル パスを入れます。例：`C:\報告\月報.pdf`
 3. **PowerShell スクリプトの実行**：「実行する PowerShell コード」に、次のコードを入れます。
+   {% include shot.html file="features/scripting/04-run-powershell-script.webp" alt="「PowerShell スクリプトの実行」の設定画面" w="618" h="518" %}
 
    ```powershell
    $excel = New-Object -ComObject Excel.Application
@@ -44,6 +48,7 @@ sources:
    ```
 
 4. **ファイルが存在する場合**：「ファイル パス」に `%PdfFile%` を入れ、PDF ができたかを確かめます。
+   {% include shot.html file="features/file/01-if-file-exists.webp" alt="「ファイルが存在する場合」の設定画面" w="658" h="318" %}
 
 ## 設定のポイント
 

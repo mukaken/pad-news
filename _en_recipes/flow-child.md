@@ -25,6 +25,9 @@ If you paste the same steps into many flows, you have to fix every one of them w
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Create the child flow
 
 1. Create a new flow. Give it a name that says what it does, such as `Common_SignIn`.
@@ -33,12 +36,14 @@ Action and setting names follow Microsoft's English documentation for the action
    - Output examples: `IsSuccess` (whether it worked) and `ErrorText` (why it didn't)
 3. Use **Set variable** to set `IsSuccess` to `%False%`.
 4. Wrap all the steps in **On block error**. Select "Continue flow run", and then choose "Go to end of block". Also turn on "Handle flow terminating errors". As the last step inside the block, change `IsSuccess` to `%True%`.
+   {% include shot.html file="features/flow-control/08-on-block-error.webp" alt="Settings dialog of the On block error action, in Japanese" w="668" h="539" %}
 5. Place **If** below the block's End. When `%IsSuccess%` is `%False%`, run **Get last error** and set `ErrorText` to `%LastError.Message%`.
 6. Save the flow.
 
 ## Call it from the parent flow
 
 1. **Run desktop flow**: Select the child flow in "Desktop flow". Boxes for the input variables appear, so enter the values.
+   {% include shot.html file="features/run-flow/01-run-desktop-flow.webp" alt="Settings dialog of the Run desktop flow action, in Japanese" w="618" h="418" %}
 2. Leave "Wait for flow to complete" on.
 3. **If**: Check `%IsSuccess%`, and run different steps when the child flow didn't work.
 

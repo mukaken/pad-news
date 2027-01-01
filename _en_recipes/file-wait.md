@@ -27,9 +27,13 @@ This recipe waits for a file that another system exports, or for a file that's s
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Wait for file**: Leave "Wait for file to be" set to "Created" and enter the full path of the file in "File path".
+   {% include shot.html file="features/file/02-wait-for-file.webp" alt="Settings dialog of the Wait for file action, in Japanese" w="618" h="418" %}
 2. Turn on "Fail with timeout error" and decide how many seconds to wait.
 3. Open "On error" and decide what happens when time runs out. If you want to notify someone and then stop, use "New rule" to run a subflow.
 
@@ -39,6 +43,7 @@ A large file might still be in the middle of being written right after it appear
 
 1. **Set variable**: Set the variable `LastSize` to `-1`.
 2. **Loop**: Set "Start from" to `1`, "End to" to `30`, and "Increment by" to `1`.
+   {% include shot.html file="features/loops/02-loop.webp" alt="Settings dialog of the Loop action, in Japanese" w="658" h="378" %}
    1. **Get files in folder**: Enter the name of the file you're waiting for in "File filter".
    2. **If**: When `%Files[0].Size%` is "Equal to (=)" `%LastSize%`, run **Exit loop**.
    3. **Set variable**: Set `LastSize` to `%Files[0].Size%`.

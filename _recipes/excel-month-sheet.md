@@ -27,17 +27,23 @@ sources:
 項目の名前は 2612 版の日本語の画面に合わせています。この手順は公式の説明をもとに組み立てたもので、通しで動かした確認はまだしていません。コピーしたファイルやテスト用のデータで試してから使ってください。
 {: .muted}
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。手順の値はまだ入っていません。選ぶものによって、欄が変わることがあります。押すと大きく表示できます。
+{: .muted}
+
 ## 作り方
 
 1. **現在の日時を取得**：既定のまま使います。
 2. **日時の値をテキスト値に変換**：「変換する datetime」に `%CurrentDateTime%` を入れます。「使用する形式」を「カスタム」、「カスタム形式」を `yyyy年MM月` にします。結果は `%FormattedDateTime%` に入ります。
+   {% include shot.html file="features/text/11-convert-datetime-to-text.webp" alt="「日時の値をテキスト値に変換」の設定画面" w="620" h="401" %}
 3. **Excel の起動**：対象のブックを開きます。
 4. **すべての Excel ワークシートの取得**：シート名の一覧が `%SheetNames%` に入ります。
+   {% include shot.html file="features/excel/09-get-all-excel-worksheets.webp" alt="「すべての Excel ワークシートの取得」の設定画面" w="618" h="418" %}
 5. **変数の設定**：変数 `Found` に `%False%` を入れます。
 6. **For each**：`%SheetNames%` を1つずつ調べます。
    1. **If**：`%CurrentItem%` が「と等しい (=)」`%FormattedDateTime%` のとき、**変数の設定** で `Found` を `%True%` に変え、**ループを抜ける** を置きます。
 7. **If**：`%Found%` が「と等しい (=)」`%False%` のとき、次の2つを実行します。
    1. **Excel ワークシートをコピー**：「ワークシート名」に `ひな形`、「コピー先 Excel インスタンス」に同じ `%ExcelInstance%`、「ワークシートの新しい名前」に `%FormattedDateTime%` を入れます。「次の場所にワークシートを貼り付ける:」は「最後のワークシート」にします。
+      {% include shot.html file="features/excel/11-copy-excel-worksheet.webp" alt="「Excel ワークシートをコピー」の設定画面" w="618" h="518" %}
    2. **Excel ワークシートに書き込む**：先に **アクティブな Excel ワークシートの設定** で新しいシートに切り替え、`A1` などに月の名前を書き込みます。
 8. **Excel を閉じる**：「ドキュメントを保存」で閉じます。
 

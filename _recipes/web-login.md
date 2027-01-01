@@ -21,15 +21,21 @@ sources:
 項目の名前は 2612 版の日本語の画面に合わせています。この手順は公式の説明をもとに組み立てたもので、通しで動かした確認はまだしていません。コピーしたファイルやテスト用のデータで試してから使ってください。
 {: .muted}
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。手順の値はまだ入っていません。選ぶものによって、欄が変わることがあります。押すと大きく表示できます。
+{: .muted}
+
 ## 作り方
 
 1. Power Automate のポータルで、サイトのユーザー名とパスワードを資格情報として作っておきます。
 2. **認証情報の取得**：作った資格情報を選びます。結果は `%Credential%` に入ります。
 3. **新しい Microsoft Edge を起動**：「初期 URL」にサインイン画面のアドレスを入れます。
+   {% include shot.html file="features/browser-automation/06-launch-new-microsoft-edge.webp" alt="「新しい Microsoft Edge を起動」の設定画面" w="582" h="471" %}
 4. **Web ページ内のテキスト フィールドに入力する**：ユーザー名の欄に `%Credential.Username%` を入れます。
+   {% include shot.html file="features/browser-automation-web-form-filling/02-populate-text-field-on-web-page.webp" alt="「Web ページ内のテキスト フィールドに入力する」の設定画面" w="582" h="481" %}
 5. **Web ページ内のテキスト フィールドに入力する**：パスワードの欄に `%Credential.Password%` を入れます。
 6. **Web ページのボタンを押します**：サインインのボタンを押します。
 7. **Web ページのコンテンツを待機**：サインインした人だけに出る部品（名前やログアウトのボタン）が出るまで待ちます。
+   {% include shot.html file="features/browser-automation/02-wait-for-web-page-content.webp" alt="「Web ページのコンテンツを待機」の設定画面" w="582" h="442" %}
 
 ## 資格情報を使えないとき
 

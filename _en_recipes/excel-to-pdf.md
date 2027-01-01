@@ -23,11 +23,15 @@ PDF isn't one of the formats you can choose in "Save Excel". Instead, you call t
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Set variable**: Set the variable `ExcelFile` to the full path of the source workbook. Example: `C:\Reports\Monthly report.xlsx`
 2. **Set variable**: Set the variable `PdfFile` to the full path of the PDF to create. Example: `C:\Reports\Monthly report.pdf`
 3. **Run PowerShell script**: Enter the following code in "PowerShell code to run".
+   {% include shot.html file="features/scripting/04-run-powershell-script.webp" alt="Settings dialog of the Run PowerShell script action, in Japanese" w="618" h="518" %}
 
    ```powershell
    $excel = New-Object -ComObject Excel.Application
@@ -44,6 +48,7 @@ Action and setting names follow Microsoft's English documentation for the action
    ```
 
 4. **If file exists**: Enter `%PdfFile%` in "File path" to check that the PDF was created.
+   {% include shot.html file="features/file/01-if-file-exists.webp" alt="Settings dialog of the If file exists action, in Japanese" w="658" h="318" %}
 
 ## Settings that matter
 

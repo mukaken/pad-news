@@ -21,11 +21,15 @@ In old business apps and remote-control screens, you sometimes can't select butt
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. Try it by hand to see whether you can work the app without a mouse. Write down the keys you press, in order.
 2. **Focus window**: Bring the window you want to work with to the front.
 3. **Send keys**: Leave "Send keys to" set to "Foreground window", and enter the keys in "Text to send".
+   {% include shot.html file="features/mouse-and-keyboard/07-send-keys.webp" alt="Settings dialog of the Send keys action, in Japanese" w="582" h="503" %}
 4. After any step that switches to another screen, add **Wait for window**.
 
 ## How to write the keys
@@ -45,6 +49,7 @@ If you don't know how to write a key, you can choose it from "Insert special key
 If you work with Japanese text and type it with Send keys, the result can change depending on the state of the Japanese input method (IME). Pasting is more reliable.
 
 1. **Set clipboard Text**: Enter the variable that holds the text you want to type.
+   {% include shot.html file="features/clipboard/02-set-clipboard-text.webp" alt="Settings dialog of the Set clipboard Text action, in Japanese" w="582" h="393" %}
 2. **Send keys**: Send `{Control}({V})`.
 
 ## Watch out for

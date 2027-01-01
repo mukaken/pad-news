@@ -21,12 +21,18 @@ This is the basic pattern for jobs like "process every PDF that arrives in the i
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Get files in folder**: Enter the location in "Folder" and `*.pdf` in "File filter".
+   {% include shot.html file="features/folder/03-get-files-in-folder.webp" alt="Settings dialog of the Get files in folder action, in Japanese" w="582" h="417" %}
 2. **For each**: Enter `%Files%` in "Value to iterate".
+   {% include shot.html file="features/loops/01-for-each.webp" alt="Settings dialog of the For each action, in Japanese" w="658" h="314" %}
    1. Do the work for one file. Use `%CurrentItem.FullName%` to pass the location of the file.
    2. **Move file(s)**: Enter `%CurrentItem%` in "File(s) to move" and specify your folder for processed files in "Destination folder".
+      {% include shot.html file="features/file/04-move-file.webp" alt="Settings dialog of the Move file(s) action, in Japanese" w="582" h="393" %}
 
 ## Values you'll use often
 

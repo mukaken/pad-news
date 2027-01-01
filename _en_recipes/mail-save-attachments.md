@@ -21,10 +21,14 @@ Collect the PDF invoices you get from suppliers, without opening each email. A s
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Launch Outlook**: This creates `%OutlookInstance%`.
 2. **Retrieve email messages from Outlook**:
+   {% include shot.html file="features/outlook/02-retrieve-email-messages-from-outlook.webp" alt="Settings dialog of the Retrieve email messages from Outlook action, in Japanese" w="582" h="758" %}
    - In "Account", enter the Outlook account name (usually your email address). In "Mail folder", enter the folder name as it appears in Outlook.
    - Change "Retrieve" to "Unread email messages only".
    - Enter a word such as `Invoice` in "Subject contains" to filter the emails.

@@ -17,9 +17,13 @@ This covers two jobs: giving employee numbers the same number of digits, and mak
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Pad a number with zeros
 
 1. **Pad text**:
+   {% include shot.html file="features/text/03-pad-text.webp" alt="Settings dialog of the Pad text action, in Japanese" w="620" h="429" %}
    - Enter the original number in "Text to pad".
    - Leave "Pad" set to "Left".
    - Enter `0` in "Text for padding".
@@ -30,6 +34,7 @@ The result goes into `%PaddedText%`. `7` becomes `007`, and `42` becomes `042`.
 ## Add thousands separators to an amount
 
 1. **Convert number to text**: Enter the variable that holds the amount in "Number to convert".
+   {% include shot.html file="features/text/09-convert-number-to-text.webp" alt="Settings dialog of the Convert number to text action, in Japanese" w="620" h="382" %}
    - Change "Decimal places" to `0`.
    - Leave "Use thousands separator" on.
 
@@ -38,7 +43,9 @@ The result goes into `%FormattedNumber%`. To add "yen", write it after the varia
 ## Turn text with commas back into a number
 
 1. **Replace text**: Enter `,` in "Text to find" and `%""%` in "Replace with".
+   {% include shot.html file="features/text/16-replace-text.webp" alt="Settings dialog of the Replace text action, in Japanese" w="620" h="570" %}
 2. **Convert text to number**: Pass `%Replaced%` to it.
+   {% include shot.html file="features/text/08-convert-text-to-number.webp" alt="Settings dialog of the Convert text to number action, in Japanese" w="582" h="393" %}
 
 ## Watch out for
 

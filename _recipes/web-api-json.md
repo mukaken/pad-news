@@ -23,14 +23,19 @@ sources:
 項目の名前は 2612 版の日本語の画面に合わせています。この手順は公式の説明をもとに組み立てたもので、通しで動かした確認はまだしていません。コピーしたファイルやテスト用のデータで試してから使ってください。
 {: .muted}
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。手順の値はまだ入っていません。選ぶものによって、欄が変わることがあります。押すと大きく表示できます。
+{: .muted}
+
 ## 作り方
 
 1. **Web サービスを呼び出します**：
+   {% include shot.html file="features/http/03-invoke-web-service.webp" alt="「Web サービスを呼び出します」の設定画面" w="582" h="689" %}
    - 「URL」に API のアドレスを入れます。「メソッド」は、読み取るだけなら「GET」のままです。
    - 「受け入れる」と「コンテンツ タイプ」を、どちらも `application/json` に変えます。
    - キーが必要な API では、「カスタム ヘッダー」に `Authorization: Bearer %ApiKey%` のように、名前と値をコロンで区切って入れます。
 2. **If**：`%StatusCode%` が「と等しくない (<>)」`200` のとき、記録して止めます。
 3. **JSON をカスタム オブジェクトに変換**：「JSON」に `%WebServiceResponse%` を入れます。結果は `%JsonAsCustomObject%` に入ります。
+   {% include shot.html file="features/variables/13-convert-json-to-custom-object.webp" alt="「JSON をカスタム オブジェクトに変換」の設定画面" w="618" h="418" %}
 4. あとは名前で値を取り出します。
 
 ## 値の取り出し方

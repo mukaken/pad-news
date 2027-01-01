@@ -25,14 +25,19 @@ This prevents the situation where the flow stops at item 3 of 100 and none of th
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. Use **Launch Excel** and **Read from Excel worksheet** to read the list with column names. Keep the workbook open.
 2. **Set variable**: Set the variable `RowNumber` to `1`. 1 is the number of the heading row.
 3. **For each**: Process `%ExcelData%` one row at a time.
    1. **Increase variable**: Add `1` to `%RowNumber%`.
+      {% include shot.html file="features/variables/17-increase-variable.webp" alt="Settings dialog of the Increase variable action, in Japanese" w="658" h="318" %}
    2. **Set variable**: Set the variable `Result` to `Done`.
    3. **On block error**:
+      {% include shot.html file="features/flow-control/08-on-block-error.webp" alt="Settings dialog of the On block error action, in Japanese" w="668" h="539" %}
       - Under "New rule" for "All errors (default)", select "Set variable" and set `Result` to `Error`.
       - Select "Continue flow run", and then choose "Go to end of block".
       - Turn on "Handle flow terminating errors".

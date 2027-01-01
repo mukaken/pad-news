@@ -29,13 +29,18 @@ This is for the mornings when you come in, find that the flow has stopped, and h
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Create the notification subflow
 
 Create a new subflow named `NotifyError`, and add these actions in order.
 
 1. **Get last error**: The result goes into `%LastError%`.
+   {% include shot.html file="features/flow-control/12-get-last-error.webp" alt="Settings dialog of the Get last error action, in Japanese" w="658" h="314" %}
 2. Use **Get current date and time** and **Convert datetime to text** to create text in the format `yyyyMMdd_HHmmss`. Change "Format to use" to "Custom", and enter this format in "Custom Format".
 3. **Take screenshot**:
+   {% include shot.html file="features/workstation/08-take-screenshot.webp" alt="Settings dialog of the Take screenshot action, in Japanese" w="618" h="418" %}
    - Leave "Capture" set to "All screens".
    - Change "Save screenshot to" to "File", and enter `C:\Logs\error_%FormattedDateTime%.png` in "Image file".
    - Change "Image format" to "PNG".
@@ -48,10 +53,12 @@ Create a new subflow named `NotifyError`, and add these actions in order.
    ```
 
 5. **Stop flow**: Change "End flow" to "With error message", and enter `%LastError.Message%` in "Error message".
+   {% include shot.html file="features/flow-control/07-stop-flow.webp" alt="Settings dialog of the Stop flow action, in Japanese" w="658" h="314" %}
 
 ## Wrap the main flow
 
 1. Place **On block error** at the very top of Main, and put all the actions inside it.
+   {% include shot.html file="features/flow-control/08-on-block-error.webp" alt="Settings dialog of the On block error action, in Japanese" w="668" h="539" %}
 2. Under "New rule", select "Run subflow" and specify `NotifyError`.
 3. Turn on "Handle flow terminating errors".
 

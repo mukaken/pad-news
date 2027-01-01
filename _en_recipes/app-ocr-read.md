@@ -19,10 +19,14 @@ On screens where you can't copy the text, use OCR (a feature that reads text fro
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. When you read from the screen, use **Focus window** to bring the window you want to the front.
 2. **Extract text with OCR**:
+   {% include shot.html file="features/ocr/03-extract-text-with-ocr.webp" alt="Settings dialog of the Extract text with OCR action, in Japanese" w="582" h="417" %}
    - Leave "OCR engine" set to "Windows OCR engine".
    - Open "OCR engine settings" and set "Windows OCR language" to the language of the text, such as "Japanese".
    - In "OCR source", choose what to read. For the screen, choose "Screen" or "Foreground window". For an image file, choose "Image on disk".

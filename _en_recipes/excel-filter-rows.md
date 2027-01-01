@@ -19,15 +19,22 @@ You can filter for something like "only the rows whose status is Not processed" 
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Launch Excel**: Open the workbook you want to work with.
 2. **Read from Excel worksheet**: Set "Retrieve" to "All available values from worksheet", and turn on "First line of range contains column names".
+   {% include shot.html file="features/excel/13-read-from-excel-worksheet.webp" alt="Settings dialog of the Read from Excel worksheet action, in Japanese" w="618" h="494" %}
 3. **Filter data table**: Enter `%ExcelData%` in "Data table", and select "Edit" for "Filters to apply". Set the column name, operator, and value, and then save. The result goes into `%FilteredDataTable%`.
+   {% include shot.html file="features/variables-data-table/12-filter-data-table.webp" alt="Settings dialog of the Filter data table action, in Japanese" w="582" h="393" %}
 4. **Add new worksheet**: Enter a name in "New worksheet name", and set "Add worksheet as" to "Last worksheet".
+   {% include shot.html file="features/excel/06-add-new-worksheet.webp" alt="Settings dialog of the Add new worksheet action, in Japanese" w="618" h="418" %}
 5. **Set active Excel worksheet**: Specify the sheet you created in step 4 by name.
 6. **Write to Excel worksheet**: Write the headings to `A1`. You can pass them in "Value to write" as a one-row table, such as `%{['Date', 'Customer', 'Amount']}%`.
 7. **Write to Excel worksheet**: Write `%FilteredDataTable%` to "Column" `A`, "Row" `2`.
+   {% include shot.html file="features/excel/14-write-to-excel-worksheet.webp" alt="Settings dialog of the Write to Excel worksheet action, in Japanese" w="618" h="468" %}
 8. **Close Excel**: Close the workbook with "Save document".
 
 ## Settings that matter

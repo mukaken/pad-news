@@ -21,10 +21,14 @@ There's a dedicated action for each of these. What matters is how you decide the
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Merge into one file
 
 1. **Get files in folder**: Enter `*.pdf` in "File filter". Under "Advanced", set "Sort by" to "Name".
 2. **Merge PDF files**:
+   {% include shot.html file="features/pdf/05-merge-pdf-files.webp" alt="Settings dialog of the Merge PDF files action, in Japanese" w="582" h="417" %}
    - Enter `%Files%` in "PDF files".
    - In "Merged PDF path", enter a full path in a different folder from the original files.
 
@@ -33,6 +37,7 @@ The result goes into `%MergedPDF%`.
 ## Take out only the pages you need
 
 1. **Extract PDF file pages to new PDF file**:
+   {% include shot.html file="features/pdf/04-extract-pdf-file-pages-to-new-pdf-file.webp" alt="Settings dialog of the Extract PDF file pages to new PDF file action, in Japanese" w="582" h="465" %}
    - Specify the original file in "PDF file".
    - In "Page selection", enter the pages to keep. `1` keeps only the cover page, and `1,3,17-24` selects separate pages and a run of consecutive pages together.
    - In "Extracted PDF path", enter the full path of the new file.

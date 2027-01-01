@@ -25,14 +25,21 @@ sources:
 項目の名前は 2612 版の日本語の画面に合わせています。この手順は公式の説明をもとに組み立てたもので、通しで動かした確認はまだしていません。コピーしたファイルやテスト用のデータで試してから使ってください。
 {: .muted}
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。手順の値はまだ入っていません。選ぶものによって、欄が変わることがあります。押すと大きく表示できます。
+{: .muted}
+
 ## 作り方
 
 1. **現在の日時を取得**：既定のまま使います。
 2. **加算する日時**：「日時」に `%CurrentDateTime%`、「加算」に `-30`、「時間単位」に「日」を指定します。結果は `%ResultedDate%` に入ります。
+   {% include shot.html file="features/date-time/01-add-to-datetime.webp" alt="「加算する日時」の設定画面" w="582" h="393" %}
 3. **フォルダー内のファイルを取得**：「フォルダー」と、`*.log` などの「ファイル フィルター」を指定します。
+   {% include shot.html file="features/folder/03-get-files-in-folder.webp" alt="「フォルダー内のファイルを取得」の設定画面" w="582" h="417" %}
 4. **For each**：`%Files%` を1つずつ処理します。
    1. **If**：「最初のオペランド」に `%CurrentItem.LastModified%`、「演算子」に「より小さい (<)」、「2 番目のオペランド」に `%ResultedDate%` を入れます。
+      {% include shot.html file="features/conditionals/05-if.webp" alt="「If」の設定画面" w="658" h="388" %}
    2. If の中に **ファイルの移動** を置き、退避用のフォルダーを指定します。
+      {% include shot.html file="features/file/04-move-file.webp" alt="「ファイルの移動」の設定画面" w="582" h="393" %}
 
 動きを何日か見て問題がなければ、4-2 を **ファイルの削除** に変えます。
 

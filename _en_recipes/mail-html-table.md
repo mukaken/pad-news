@@ -23,6 +23,9 @@ Send a daily summary or a list of unprocessed items as a table in the body of an
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. Open the workbook with **Launch Excel**, and read the table with column names by using **Read from Excel worksheet**. Set "Get cell(s) contents as" to "Plain text", and add **Close Excel** once the data has been read.
@@ -34,6 +37,7 @@ Action and setting names follow Microsoft's English documentation for the action
    ```
 
 4. Add **Launch Outlook** and **Send email through Outlook**. Enter the following in "Body", and turn on "Body is HTML".
+   {% include shot.html file="features/outlook/03-send-email-message-through-outlook.webp" alt="Settings dialog of the Send email through Outlook action, in Japanese" w="582" h="785" %}
 
    ```html
    <p>Hello, here is today's list.</p>

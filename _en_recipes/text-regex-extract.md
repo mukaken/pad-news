@@ -19,12 +19,17 @@ To find things that follow a set pattern, such as ZIP codes, amounts, and invoic
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Parse text**: Enter the variable that holds the original text in "Text to Parse" and the pattern you're looking for in "Text to Find". Example: `[0-9]{3}-[0-9]{3}-[0-9]{4}`
+   {% include shot.html file="features/text/15-parse-text.webp" alt="Settings dialog of the Parse text action, in Japanese" w="582" h="523" %}
 2. Turn on "Is regular expression".
 3. If you need only one match, leave "First occurrence only" on. The result goes into `%Match%`. If you want all the matches, turn it off. The results go into the list `%Matches%`.
 4. **If**: Add a branch for when nothing is found. Enter `%Position%` in "First operand", set "Operator" to "Equal to (=)", and enter `-1` in "Second operand". When you turn off "First occurrence only", `%Position%` isn't created, so check whether `%Matches.Count%` is `0` instead.
+   {% include shot.html file="features/conditionals/05-if.webp" alt="Settings dialog of the If action, in Japanese" w="658" h="388" %}
 
 ## Common patterns
 

@@ -25,9 +25,13 @@ There are two ways to build this, depending on whether the file has a fixed addr
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## When you know the address
 
 1. **Download from web**: Enter the address of the file in "URL".
+   {% include shot.html file="features/http/02-download-from-web.webp" alt="Settings dialog of the Download from web action, in Japanese" w="582" h="417" %}
    - Change "Save response" to "Save to disk (for files)".
    - Specify where to save the file in "Destination folder". The result goes into `%DownloadedFile%`.
 
@@ -36,9 +40,12 @@ If you want to choose the name yourself too, change "File name" to "Specify full
 ## When you download by pressing a button
 
 1. **Get Windows environment variable**: Enter `USERPROFILE` in "Environment variable name". `%EnvironmentVariableValue%\Downloads` is the usual download location.
+   {% include shot.html file="features/system/07-get-windows-environment-variable.webp" alt="Settings dialog of the Get Windows environment variable action, in Japanese" w="618" h="418" %}
 2. **Press button on web page**: Press the download button.
 3. **Wait for file**: Wait until the file you want appears in the folder from step 1. Turn on "Fail with timeout error".
+   {% include shot.html file="features/file/02-wait-for-file.webp" alt="Settings dialog of the Wait for file action, in Japanese" w="618" h="418" %}
 4. **Move file(s)**: Move the file to where you want to keep it. If the name is the same every time, change "If file exists" to "Overwrite". With the default, "Do nothing", the file isn't moved from the second run on and stays where it is.
+   {% include shot.html file="features/file/04-move-file.webp" alt="Settings dialog of the Move file(s) action, in Japanese" w="582" h="393" %}
 
 If the file name changes every time, combine this with "Use only the newest file".
 

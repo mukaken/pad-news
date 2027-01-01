@@ -23,14 +23,21 @@ sources:
 項目の名前は 2612 版の日本語の画面に合わせています。この手順は公式の説明をもとに組み立てたもので、通しで動かした確認はまだしていません。コピーしたファイルやテスト用のデータで試してから使ってください。
 {: .muted}
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。手順の値はまだ入っていません。選ぶものによって、欄が変わることがあります。押すと大きく表示できます。
+{: .muted}
+
 ## 作り方
 
 1. **Excel の起動** と **Excel ワークシートから読み取る** で、見出しありで一覧を読み取ります。「詳細」の「セルの内容を取得する形式」は「プレーン テキスト」にします。
 2. **新しい Microsoft Edge を起動**：「初期 URL」に入力画面のアドレスを入れます。
+   {% include shot.html file="features/browser-automation/06-launch-new-microsoft-edge.webp" alt="「新しい Microsoft Edge を起動」の設定画面" w="582" h="471" %}
 3. **For each**：`%ExcelData%` を1行ずつ処理します。
    1. **Web ページのコンテンツを待機**：最初の入力欄が出るまで待ちます。
+      {% include shot.html file="features/browser-automation/02-wait-for-web-page-content.webp" alt="「Web ページのコンテンツを待機」の設定画面" w="582" h="442" %}
    2. **Web ページ内のテキスト フィールドに入力する**：「UI 要素」に入力欄、「テキスト」に `%CurrentItem['氏名']%` を入れます。入力欄の数だけ置きます。
+      {% include shot.html file="features/browser-automation-web-form-filling/02-populate-text-field-on-web-page.webp" alt="「Web ページ内のテキスト フィールドに入力する」の設定画面" w="582" h="481" %}
    3. **Web ページでドロップ ダウン リストの値を設定します**：「操作」を「名前を使ってオプションを選択します」に変え、「オプション名」に `%CurrentItem['部署']%` を入れます。
+      {% include shot.html file="features/browser-automation-web-form-filling/05-set-drop-down-list-value-on-web-page.webp" alt="「Web ページでドロップ ダウン リストの値を設定します」の設定画面" w="582" h="393" %}
    4. **Web ページのチェック ボックスの状態を設定します**：必要なときだけ、If と組み合わせます。
    5. **Web ページのボタンを押します**：登録のボタンを押します。
    6. **Web ページのコンテンツを待機**：「登録しました」などの文字が出るまで待ちます。

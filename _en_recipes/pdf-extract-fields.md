@@ -21,11 +21,16 @@ Use this when you receive many PDFs in the same layout. First extract the text f
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Extract text from PDF**: Specify the file in "PDF file". If you need only the first page, change "Page(s) to extract" to "Single" and enter `1` in "Single page number".
+   {% include shot.html file="features/pdf/01-extract-text-from-pdf.webp" alt="Settings dialog of the Extract text from PDF action, in Japanese" w="582" h="394" %}
 2. Run the flow once at this point, open the variable `%ExtractedPDFText%`, and check how the text is arranged.
 3. **Parse text**: Enter `%ExtractedPDFText%` in "Text to Parse" and a pattern like the following in "Text to Find", and turn on "Is regular expression". Add one action for each item, and rename the result variables for each item, for example `InvoiceNo` and `InvoiceNoPos`.
+   {% include shot.html file="features/text/15-parse-text.webp" alt="Settings dialog of the Parse text action, in Japanese" w="582" h="523" %}
 
    | What to get | Text to Find |
    |---|---|

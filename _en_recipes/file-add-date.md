@@ -21,9 +21,13 @@ This recipe keeps a report you create every day under a name like `Sales_2026122
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Add the date to an existing file
 
 1. **Rename file(s)**: In "File to rename", specify the file.
+   {% include shot.html file="features/file/06-rename-file.webp" alt="Settings dialog of the Rename file(s) action, in Japanese" w="582" h="476" %}
    - Change "Rename scheme" to "Add datetime".
    - Set "Datetime to add" to "Current datetime" and "Separator" to "Underscore".
    - Leave "Datetime format" as `yyyyMMdd`, which gives you `20261225`.
@@ -34,6 +38,7 @@ You can put the date before or after the original name. The choices are called "
 
 1. **Get current date and time**: Leave the default settings.
 2. **Convert datetime to text**: Enter `%CurrentDateTime%` in "Datetime to convert", set "Format to use" to "Custom", and set "Custom Format" to `yyyyMMdd`.
+   {% include shot.html file="features/text/11-convert-datetime-to-text.webp" alt="Settings dialog of the Convert datetime to text action, in Japanese" w="620" h="401" %}
 3. In the action that saves the file, enter something like `C:\Reports\Sales_%FormattedDateTime%.xlsx` in "Document path". In "Save Excel", this field appears when you change "Save mode" to "Save document as".
 
 ## How to write custom formats

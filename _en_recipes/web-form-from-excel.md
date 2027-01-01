@@ -23,14 +23,21 @@ This replaces typing dozens of entries into the same page by hand. It's easier t
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. Use **Launch Excel** and **Read from Excel worksheet** to read the list with column names. Under "Advanced", set "Get cell(s) contents as" to "Plain text".
 2. **Launch new Microsoft Edge**: Enter the address of the form page in "Initial URL".
+   {% include shot.html file="features/browser-automation/06-launch-new-microsoft-edge.webp" alt="Settings dialog of the Launch new Microsoft Edge action, in Japanese" w="582" h="471" %}
 3. **For each**: Process `%ExcelData%` one row at a time.
    1. **Wait for web page content**: Wait until the first text box appears.
+      {% include shot.html file="features/browser-automation/02-wait-for-web-page-content.webp" alt="Settings dialog of the Wait for web page content action, in Japanese" w="582" h="442" %}
    2. **Populate text field on web page**: Specify the text box in "UI element" and enter `%CurrentItem['Name']%` in "Text". Add one of these for each text box.
+      {% include shot.html file="features/browser-automation-web-form-filling/02-populate-text-field-on-web-page.webp" alt="Settings dialog of the Populate text field on web page action, in Japanese" w="582" h="481" %}
    3. **Set drop-down list value on web page**: Change "Operation" to "Select options by name" and enter `%CurrentItem['Department']%` in "Option names".
+      {% include shot.html file="features/browser-automation-web-form-filling/05-set-drop-down-list-value-on-web-page.webp" alt="Settings dialog of the Set drop-down list value on web page action, in Japanese" w="582" h="393" %}
    4. **Set check box state on web page**: Combine this with If so that it runs only when you need it.
    5. **Press button on web page**: Press the submit button.
    6. **Wait for web page content**: Wait until text such as "Your entry has been saved" appears.

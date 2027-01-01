@@ -21,12 +21,17 @@ The actions you use depend on whether you want to delete rows that are "the same
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Delete rows that are identical
 
 1. Open the workbook with **Launch Excel**, and then use **Read from Excel worksheet** to read "All available values from worksheet", with "First line of range contains column names" turned on.
 2. **Set variable**: Set the variable `LastRow` to `%ExcelData.RowsCount + 1%`. This is the number of the last row before you delete the duplicates (when the headings are in row 1).
 3. **Delete duplicate rows from data table**: Enter `%ExcelData%` in "Data table". This doesn't create a new variable. It changes what's in `%ExcelData%`.
+   {% include shot.html file="features/variables-data-table/09-delete-duplicate-rows-from-data-table.webp" alt="Settings dialog of the Delete duplicate rows from data table action, in Japanese" w="618" h="418" %}
 4. **Clear cells in Excel worksheet**: Set "Start column" to `A`, "Start row" to `2`, "End column" to the rightmost column of the table, and "End row" to `%LastRow%` to empty everything below the headings.
+   {% include shot.html file="features/excel/17-clear-cells.webp" alt="Settings dialog of the Clear cells in Excel worksheet action, in Japanese" w="618" h="518" %}
 5. **Write to Excel worksheet**: Write `%ExcelData%` to "Column" `A`, "Row" `2`.
 6. **Close Excel**: Close the workbook with "Save document".
 
@@ -35,7 +40,9 @@ Action and setting names follow Microsoft's English documentation for the action
 This example keeps only the first of the rows that have the same employee ID, and writes the result to a different sheet. First, read the table with "First line of range contains column names" turned on, as in step 1 above. Prepare the sheet you want to write to with the headings in row 1, and switch to it with **Set active Excel worksheet**.
 
 1. **Retrieve data table column into list**: Enter `Employee ID` in "Column name or index". The result goes into `%ColumnAsList%`.
+   {% include shot.html file="features/variables/12-retrieve-data-table-column-into-list.webp" alt="Settings dialog of the Retrieve data table column into list action, in Japanese" w="618" h="418" %}
 2. **Remove duplicate items from list**: Specify `%ColumnAsList%`. The list of IDs no longer has duplicates.
+   {% include shot.html file="features/variables/09-remove-duplicate-items-from-list.webp" alt="Settings dialog of the Remove duplicate items from list action, in Japanese" w="658" h="320" %}
 3. **Set variable**: Set the variable `OutRow` to `2`. This is the first row to write to.
 4. **For each**: Process `%ColumnAsList%` one item at a time.
    1. **Filter data table**: Filter for the rows where `Employee ID` is equal to `%CurrentItem%`.

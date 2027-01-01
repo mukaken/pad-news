@@ -23,16 +23,23 @@ If you record in the table how far you've got, you can pick up where you left of
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. Use **Launch Excel** and **Read from Excel worksheet** to read the table, with "First line of range contains column names" turned on. Leave the workbook open.
 2. **Set variable**: Set the variable `RowNumber` to `1`. 1 is the number of the heading row.
 3. **For each**: Enter `%ExcelData%` in "Value to iterate".
    1. **Increase variable**: Enter `%RowNumber%` in "Variable name" and `1` in "Increase by". This gives you the number of the current row.
+      {% include shot.html file="features/variables/17-increase-variable.webp" alt="Settings dialog of the Increase variable action, in Japanese" w="658" h="318" %}
    2. **If**: When `%CurrentItem['Status']%` is "Equal to (=)" `Done`, run **Next loop**.
+      {% include shot.html file="features/conditionals/05-if.webp" alt="Settings dialog of the If action, in Japanese" w="658" h="388" %}
    3. Do the work for that row.
    4. **Write to Excel worksheet**: Write `Done` to "Column" `F`, "Row" `%RowNumber%`. Change `F` to match your "Status" column.
+      {% include shot.html file="features/excel/14-write-to-excel-worksheet.webp" alt="Settings dialog of the Write to Excel worksheet action, in Japanese" w="618" h="468" %}
    5. **Save Excel**: Leave it set to "Save document".
+      {% include shot.html file="features/excel/03-save-excel.webp" alt="Settings dialog of the Save Excel action, in Japanese" w="618" h="418" %}
 4. **Close Excel**: Close the workbook with "Save document".
 
 ## Settings that matter

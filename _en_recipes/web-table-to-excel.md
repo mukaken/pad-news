@@ -19,10 +19,14 @@ This replaces copying a table from a web page and pasting it. You choose what to
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Launch new Microsoft Edge**: Enter the address of the page in "Initial URL".
 2. **Extract data from web page**: With the action's settings window still open, bring the browser window to the front. A window called "Live web helper" appears.
+   {% include shot.html file="features/browser-automation-web-data-extraction/01-extract-data-from-web-page.webp" alt="Settings dialog of the Extract data from web page action, in Japanese" w="582" h="408" %}
    1. Right-click the table and select "Extract entire HTML table".
    2. If there's a button that goes to the next page, right-click it and select "Set element as pager".
    3. Select "Finish" to go back to the settings window.

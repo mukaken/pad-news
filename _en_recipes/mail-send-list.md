@@ -23,6 +23,9 @@ Instead of one bulk email, send one email to each person with their name in it. 
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Before you start
 
 In Excel, create the headings `Company`, `Name`, `Email`, and `Attachment`. In `Attachment`, enter the full path of the file.
@@ -33,7 +36,9 @@ In Excel, create the headings `Company`, `Name`, `Email`, and `Attachment`. In `
 2. Add **Launch Outlook**.
 3. **For each**: Process `%ExcelData%` one row at a time.
    1. **If file exists**: Change "If file" to "Doesn't exist", and check `%CurrentItem['Attachment']%`. If the file isn't there, record it and skip to the next row with **Next loop**.
+      {% include shot.html file="features/file/01-if-file-exists.webp" alt="Settings dialog of the If file exists action, in Japanese" w="658" h="318" %}
    2. **Send email through Outlook**:
+      {% include shot.html file="features/outlook/03-send-email-message-through-outlook.webp" alt="Settings dialog of the Send email through Outlook action, in Japanese" w="582" h="785" %}
       - Enter your own address in "Account" and `%CurrentItem['Email']%` in "To".
       - Write the text in "Subject" and "Body", and put `%CurrentItem['Name']%` where the name goes.
       - Enter `%CurrentItem['Attachment']%` in "Attachment(s)".

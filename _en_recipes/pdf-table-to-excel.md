@@ -21,13 +21,19 @@ Use this for PDFs laid out as tables, such as itemized statements and price list
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Extract tables from PDF**: Specify the file in "PDF file". The result goes into `%ExtractedPDFTables%`.
+   {% include shot.html file="features/pdf/02-extract-tables-from-pdf.webp" alt="Settings dialog of the Extract tables from PDF action, in Japanese" w="582" h="394" %}
 2. **Launch Excel**: Open the workbook you want to write to.
 3. **For each**: Process `%ExtractedPDFTables%` one item at a time.
    1. **Get first free column or row from Excel worksheet**: Find the first empty row.
+      {% include shot.html file="features/excel/37-get-first-free-column-or-row.webp" alt="Settings dialog of the Get first free column or row from Excel worksheet action, in Japanese" w="618" h="418" %}
    2. **Write to Excel worksheet**: Enter `%CurrentItem.DataTable%` in "Value to write", `A` in "Column", and `%FirstFreeRow%` in "Row".
+      {% include shot.html file="features/excel/14-write-to-excel-worksheet.webp" alt="Settings dialog of the Write to Excel worksheet action, in Japanese" w="618" h="468" %}
 4. **Close Excel**: Close it with "Save document".
 
 ## Information about each table

@@ -23,6 +23,9 @@ If `C:\Reports` is written all over a flow, you have to find and fix every occur
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Keep the settings in Excel
 
 In `Settings.xlsx`, enter the names of the settings in row 1 and the values in row 2.
@@ -33,6 +36,7 @@ In `Settings.xlsx`, enter the names of the settings in row 1 and the values in r
 
 1. **Launch Excel**: Open `Settings.xlsx`. Turn on "Open as ReadOnly".
 2. **Read from Excel worksheet**: Read "All available values from worksheet", with column names. Change the variable name to `Settings`.
+   {% include shot.html file="features/excel/13-read-from-excel-worksheet.webp" alt="Settings dialog of the Read from Excel worksheet action, in Japanese" w="618" h="494" %}
 3. Add **Close Excel**.
 4. From then on, use the values like this: `%Settings[0]['Save folder']%`. `[0]` means the row right after the headings.
 
@@ -45,7 +49,9 @@ This is a little faster because you don't have to open Excel. Create `Settings.j
 ```
 
 1. **Read text from file**: Specify `Settings.json`.
+   {% include shot.html file="features/file/07-read-text-from-file.webp" alt="Settings dialog of the Read text from file action, in Japanese" w="618" h="418" %}
 2. **Convert JSON to custom object**: Pass `%FileContents%` to it.
+   {% include shot.html file="features/variables/13-convert-json-to-custom-object.webp" alt="Settings dialog of the Convert JSON to custom object action, in Japanese" w="618" h="418" %}
 3. Use the values like this: `%JsonAsCustomObject['Save folder']%`.
 
 ## Settings that matter

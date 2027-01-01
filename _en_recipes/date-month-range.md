@@ -19,13 +19,19 @@ The last day of the month can be anything from the 28th to the 31st, so you can'
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Get current date and time**: Change "Retrieve" to "Current date only". The time becomes 0:00 (midnight).
+   {% include shot.html file="features/date-time/03-get-current-date-and-time.webp" alt="Settings dialog of the Get current date and time action, in Japanese" w="582" h="393" %}
 2. **Add to datetime** (first day of the month): Specify `%CurrentDateTime%` in "Datetime", `%1 - CurrentDateTime.Day%` in "Add", and "Days" in "Time unit". Change the variable name to `FirstDay`.
+   {% include shot.html file="features/date-time/01-add-to-datetime.webp" alt="Settings dialog of the Add to datetime action, in Japanese" w="582" h="393" %}
 3. **Add to datetime** (first day of next month): Specify `%FirstDay%` in "Datetime", `1` in "Add", and "Months" in "Time unit". Change the variable name to `NextMonth`.
 4. **Add to datetime** (last day of the month): Specify `%NextMonth%` in "Datetime", `-1` in "Add", and "Days" in "Time unit". Change the variable name to `LastDay`.
 5. **Convert datetime to text**: Turn `%FirstDay%` and `%LastDay%` into text in a format such as `yyyy/MM/dd`.
+   {% include shot.html file="features/text/11-convert-datetime-to-text.webp" alt="Settings dialog of the Convert datetime to text action, in Japanese" w="620" h="401" %}
 
 If you run the flow on December 25, step 2 calculates `1 - 25`, goes back 24 days, and gives December 1.
 

@@ -19,15 +19,20 @@ Copied text and OCR results often contain spaces and line breaks you can't see. 
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 **Remove only the spaces at the start and end**
 
 1. **Trim text**: Enter your variable in "Text to trim". Leave "What to trim" set to "whitespace characters from the beginning and end". The result goes into `%TrimmedText%`.
+   {% include shot.html file="features/text/05-trim-text.webp" alt="Settings dialog of the Trim text action, in Japanese" w="620" h="335" %}
 
 **Remove every space and line break, including those in the middle**
 
 1. **Replace text**: Enter your variable in "Text to parse" and `\s+` in "Text to find".
+   {% include shot.html file="features/text/16-replace-text.webp" alt="Settings dialog of the Replace text action, in Japanese" w="620" h="570" %}
 2. Turn on "Use regular expressions for find and replace".
 3. Enter `%""%` in "Replace with". This means "no text at all". The result goes into `%Replaced%`.
 

@@ -25,14 +25,21 @@ This recipe regularly clears out a folder where logs or backups keep piling up. 
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Get current date and time**: Leave the default settings.
 2. **Add to datetime**: Set "Datetime" to `%CurrentDateTime%`, "Add" to `-30`, and "Time unit" to "Days". The result goes into `%ResultedDate%`.
+   {% include shot.html file="features/date-time/01-add-to-datetime.webp" alt="Settings dialog of the Add to datetime action, in Japanese" w="582" h="393" %}
 3. **Get files in folder**: Specify the "Folder" and a "File filter" such as `*.log`.
+   {% include shot.html file="features/folder/03-get-files-in-folder.webp" alt="Settings dialog of the Get files in folder action, in Japanese" w="582" h="417" %}
 4. **For each**: Process the items in `%Files%` one by one.
    1. **If**: Enter `%CurrentItem.LastModified%` in "First operand", set "Operator" to "Less than (<)", and enter `%ResultedDate%` in "Second operand".
+      {% include shot.html file="features/conditionals/05-if.webp" alt="Settings dialog of the If action, in Japanese" w="658" h="388" %}
    2. Inside the If, add **Move file(s)** and specify a folder to hold the old files.
+      {% include shot.html file="features/file/04-move-file.webp" alt="Settings dialog of the Move file(s) action, in Japanese" w="582" h="393" %}
 
 Watch how it behaves for a few days. If there are no problems, change step 4.2 to **Delete file(s)**.
 

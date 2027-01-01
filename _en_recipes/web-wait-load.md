@@ -17,10 +17,14 @@ Most "button not found" errors happen because the flow moved on before the page 
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Launch new Microsoft Edge**: Enter the address of the page in "Initial URL".
 2. **Wait for web page content**:
+   {% include shot.html file="features/browser-automation/02-wait-for-web-page-content.webp" alt="Settings dialog of the Wait for web page content action, in Japanese" w="582" h="442" %}
    - Enter `%Browser%` in "Web browser instance".
    - Leave "Wait for web page to" set to "Contain element".
    - In "UI element", specify the button or text box that you'll use next.

@@ -19,9 +19,13 @@ Use this when a person handles two-factor authentication and you want to automat
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Launch new Microsoft Edge**: Change "Launch mode" to "Attach to running instance".
+   {% include shot.html file="features/browser-automation/06-launch-new-microsoft-edge.webp" alt="Settings dialog of the Launch new Microsoft Edge action, in Japanese" w="582" h="471" %}
 2. In "Attach to Microsoft Edge tab", choose how to find the tab.
 
    | Choice | When to use it |

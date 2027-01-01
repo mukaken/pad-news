@@ -23,15 +23,21 @@ sources:
 項目の名前は 2612 版の日本語の画面に合わせています。この手順は公式の説明をもとに組み立てたもので、通しで動かした確認はまだしていません。コピーしたファイルやテスト用のデータで試してから使ってください。
 {: .muted}
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。手順の値はまだ入っていません。選ぶものによって、欄が変わることがあります。押すと大きく表示できます。
+{: .muted}
+
 ## 作り方
 
 1. **Excel の起動** でブックを開き、**Excel ワークシートから読み取る** で表を見出しありで読み取ります。
 2. **データ テーブル列をリストに取得**：「列名またはインデックス」に `担当者` を入れます。
+   {% include shot.html file="features/variables/12-retrieve-data-table-column-into-list.webp" alt="「データ テーブル列をリストに取得」の設定画面" w="618" h="418" %}
 3. **リストから重複する項目を削除**：`%ColumnAsList%` を指定します。
 4. **For each**：`%ColumnAsList%` を1つずつ処理します。「保存先」の変数名を `Person` に変えます。
    1. **フィルター データ テーブル**：`担当者` が `%Person%` と等しい行に絞り込みます。
+      {% include shot.html file="features/variables-data-table/12-filter-data-table.webp" alt="「フィルター データ テーブル」の設定画面" w="582" h="393" %}
    2. **変数の設定**：変数 `Total` に `0` を入れます。
    3. **For each**：`%FilteredDataTable%` を1行ずつ処理します。変数名を `Row` に変え、中に **変数を大きくする** を置きます。「変数名」に `%Total%`、「大きくする数値」に `%Row['金額']%` を入れます。
+      {% include shot.html file="features/variables/17-increase-variable.webp" alt="「変数を大きくする」の設定画面" w="658" h="318" %}
    4. **アクティブな Excel ワークシートの設定** で結果のシートに切り替え、**Excel ワークシートから最初の空の列や行を取得** で書き込む行を調べます。`%Person%` を「列」`A`、`%Total%` を「列」`B` に、どちらも「行」`%FirstFreeRow%` で書き込みます。結果のシートの1行目には、見出しを入れておきます。
 5. **Excel を閉じる**：「Excel を閉じる前」を「ドキュメントを保存」に変えます。
 
@@ -40,12 +46,14 @@ sources:
 行数が多いときは、ブックをデータベースのように扱う方法もあります。
 
 1. **SQL 接続を開く**：「接続文字列」に次を入れます。`%ExcelFile%` はブックのフル パスです。
+   {% include shot.html file="features/database/01-open-sql-connection.webp" alt="「SQL 接続を開く」の設定画面" w="582" h="393" %}
 
    ```
    Provider=Microsoft.ACE.OLEDB.12.0;Data Source=%ExcelFile%;Extended Properties="Excel 12.0 Xml;HDR=YES";
    ```
 
 2. **SQL ステートメントの実行**：「SQL ステートメント」に次を入れます。結果は `%QueryResult%` に入ります。
+   {% include shot.html file="features/database/02-execute-sql-statement.webp" alt="「SQL ステートメントの実行」の設定画面" w="582" h="543" %}
 
    ```sql
    SELECT [担当者], SUM([金額]) AS [合計] FROM [Sheet1$] GROUP BY [担当者]

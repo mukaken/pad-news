@@ -21,6 +21,9 @@ Use this for documents in which only a few parts change, such as invitations and
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Before you start
 
 In the Word template, put markers where you want to fill in values. Write them in a way that doesn't appear in the body text, such as `[Company]`, `[Name]`, and `[Amount]`.
@@ -30,8 +33,11 @@ In the Word template, put markers where you want to fill in values. Write them i
 1. Use **Launch Excel** and **Read from Excel worksheet** to read the list with column names.
 2. **For each**: Process `%ExcelData%` one row at a time.
    1. **Launch Word**: Change "Launch Word" to "and open the following document", and open the template.
+      {% include shot.html file="features/word/01-launch-word.webp" alt="Settings dialog of the Launch Word action, in Japanese" w="582" h="393" %}
    2. **Find and replace words in Word document**: Enter `[Name]` in "Text to find" and `%CurrentItem['Name']%` in "Text to replace with". Turn on "All matches". Add one of these actions for each marker.
+      {% include shot.html file="features/word/08-find-and-replace-words-in-word-document.webp" alt="Settings dialog of the Find and replace words in Word document action, in Japanese" w="582" h="535" %}
    3. **Save Word**: Change "Save mode" to "Save document as", and enter `C:\Letters\%CurrentItem['Name']%.docx` in "Document path".
+      {% include shot.html file="features/word/03-save-word.webp" alt="Settings dialog of the Save Word action, in Japanese" w="582" h="393" %}
    4. **Close Word**: You've already saved the document, so leave it set to "Do not save document".
 
 ## Save as a PDF

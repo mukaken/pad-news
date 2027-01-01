@@ -93,7 +93,8 @@ html[lang="en"] body { line-height: 1.65; }
 .post-body .shot { display: block; max-width: 620px; margin: 8px 0 24px; }
 .post-body .shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
 @media (max-width: 600px) {
-  .post-body li > .shot { max-width: none; margin-left: calc(-40px - 10px); margin-right: -10px; }
+  .post-body li > .shot, .post-body li > p > .shot { max-width: none; margin-left: calc(-40px - 10px); margin-right: -10px; }
+  .post-body li li > .shot, .post-body li li > p > .shot { margin-left: calc(-80px - 10px); }
 }
 .post-body code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
 .post-body pre { background: #0f1720; color: #e5edf5; padding: 14px; border-radius: 8px; overflow-x: auto; }

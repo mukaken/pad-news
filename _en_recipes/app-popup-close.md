@@ -23,10 +23,14 @@ If a box appears every time, you can simply handle it as a normal step. The trou
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## When you know where it appears
 
 1. After the step that might bring up the box, add a **Wait** of about 2 seconds.
 2. **If window**:
+   {% include shot.html file="features/ui-automation/14-if-window.webp" alt="Settings dialog of the If window action, in Japanese" w="620" h="346" %}
    - Change "Get window" to "By title and/or class", and enter something like `Update available*` in "Window title".
    - Leave "Check if window" set to "Is open".
 3. Inside it, add **Press button in window** and press "Later" or "OK". If you only need to close the box, use **Close window**.
@@ -36,8 +40,10 @@ Action and setting names follow Microsoft's English documentation for the action
 Create a separate flow that only watches for the box, and run it at the same time.
 
 1. Create a new flow, and use **Loop condition** to make a loop that never ends. Enter `1` in both "First operand" and "Second operand".
+   {% include shot.html file="features/loops/04-loop-condition.webp" alt="Settings dialog of the Loop condition action, in Japanese" w="658" h="340" %}
 2. Inside the loop, add steps 2 and 3 from above, and then a **Wait** (3 seconds).
 3. At the start of the original flow, add **Run desktop flow** and select the watcher flow. Turn off "Wait for flow to complete".
+   {% include shot.html file="features/run-flow/01-run-desktop-flow.webp" alt="Settings dialog of the Run desktop flow action, in Japanese" w="618" h="418" %}
 
 When the original flow ends, the watcher flow stops automatically too.
 

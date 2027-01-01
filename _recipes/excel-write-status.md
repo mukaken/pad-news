@@ -23,16 +23,23 @@ sources:
 項目の名前は 2612 版の日本語の画面に合わせています。この手順は公式の説明をもとに組み立てたもので、通しで動かした確認はまだしていません。コピーしたファイルやテスト用のデータで試してから使ってください。
 {: .muted}
 
+画像は、バージョン 2612 でアクションを開いた直後の設定画面です。手順の値はまだ入っていません。選ぶものによって、欄が変わることがあります。押すと大きく表示できます。
+{: .muted}
+
 ## 作り方
 
 1. **Excel の起動** と **Excel ワークシートから読み取る** で、見出しありで表を読み取ります。ブックは開いたままにします。
 2. **変数の設定**：変数 `RowNumber` に `1` を入れます。1 は見出しの行の番号です。
 3. **For each**：「反復処理を行う値」に `%ExcelData%` を入れます。
    1. **変数を大きくする**：「変数名」に `%RowNumber%`、「大きくする数値」に `1` を入れます。ここで、今の行の番号になります。
+      {% include shot.html file="features/variables/17-increase-variable.webp" alt="「変数を大きくする」の設定画面" w="658" h="318" %}
    2. **If**：`%CurrentItem['状態']%` が「と等しい (=)」`済` のとき、**次のループ** に進みます。
+      {% include shot.html file="features/conditionals/05-if.webp" alt="「If」の設定画面" w="658" h="388" %}
    3. その行の処理をします。
    4. **Excel ワークシートに書き込む**：「列」`F`、「行」`%RowNumber%` に `済` を書き込みます。`F` は「状態」の列に合わせます。
+      {% include shot.html file="features/excel/14-write-to-excel-worksheet.webp" alt="「Excel ワークシートに書き込む」の設定画面" w="618" h="468" %}
    5. **Excel の保存**：「ドキュメントを保存」のまま使います。
+      {% include shot.html file="features/excel/03-save-excel.webp" alt="「Excel の保存」の設定画面" w="618" h="418" %}
 4. **Excel を閉じる**：「ドキュメントを保存」で閉じます。
 
 ## 設定のポイント

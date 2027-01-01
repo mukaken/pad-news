@@ -25,6 +25,9 @@ This turns workbooks with the same layout, split up by branch or by month, into 
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Before you start
 
 Create a summary workbook and enter the headings in row 1. Put it in a different folder from the source workbooks.
@@ -33,13 +36,17 @@ Create a summary workbook and enter the headings in row 1. Put it in a different
 
 1. **Launch Excel**: Open the summary workbook. Under "Variables produced", rename the variable to `SummaryExcel`.
 2. **Get files in folder**: In "Folder", enter the location of the source workbooks, and in "File filter", enter `*.xlsx`.
+   {% include shot.html file="features/folder/03-get-files-in-folder.webp" alt="Settings dialog of the Get files in folder action, in Japanese" w="582" h="417" %}
 3. **For each**: Enter `%Files%` in "Value to iterate".
    1. **If**: Enter `%StartsWith(CurrentItem.Name, '~$', False)%` in "First operand", set "Operator" to "Equal to (=)", and enter `%True%` in "Second operand". Place **Next loop** inside it.
+      {% include shot.html file="features/conditionals/05-if.webp" alt="Settings dialog of the If action, in Japanese" w="658" h="388" %}
    2. **Launch Excel**: Use "and open the following document" to open `%CurrentItem.FullName%`. Turn on "Open as ReadOnly", and rename the variable to `SourceExcel`.
    3. **Read from Excel worksheet**: Read "All available values from worksheet" from `%SourceExcel%`. Turn on "First line of range contains column names".
    4. **Close Excel**: Close `%SourceExcel%`.
    5. **Get first free column or row from Excel worksheet**: Set "Excel instance" to `%SummaryExcel%`.
+      {% include shot.html file="features/excel/37-get-first-free-column-or-row.webp" alt="Settings dialog of the Get first free column or row from Excel worksheet action, in Japanese" w="618" h="418" %}
    6. **Write to Excel worksheet**: Write `%ExcelData%` to "Column" `A`, "Row" `%FirstFreeRow%` of `%SummaryExcel%`.
+      {% include shot.html file="features/excel/14-write-to-excel-worksheet.webp" alt="Settings dialog of the Write to Excel worksheet action, in Japanese" w="618" h="468" %}
 4. **Close Excel**: Close `%SummaryExcel%` with "Save document".
 
 ## Settings that matter

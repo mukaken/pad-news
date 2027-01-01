@@ -23,13 +23,18 @@ It's a lot of work to edit a flow every time the month or the branch changes. If
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Let the user choose from a list
 
 1. **Display select from list dialog**:
+   {% include shot.html file="features/message-boxes/04-display-select-from-list-dialog.webp" alt="Settings dialog of the Display select from list dialog action, in Japanese" w="582" h="633" %}
    - In "Dialog title" and "Dialog message", say what the user is choosing.
    - Enter `%['Tokyo', 'Osaka', 'Fukuoka']%` in "List to choose from".
    - Turn on "Keep select dialog always on top".
 2. **If**: Enter `%ButtonPressed%` in "First operand", set "Operator" to "Equal to (=)", and enter `Cancel` in "Second operand". Inside it, add **Stop flow**.
+   {% include shot.html file="features/conditionals/05-if.webp" alt="Settings dialog of the If action, in Japanese" w="658" h="388" %}
 3. The selected item goes into `%SelectedItem%`. Use it in the rest of the flow.
 
 ## Other ways to ask

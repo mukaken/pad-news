@@ -27,14 +27,21 @@ If your files follow a naming rule, you can sort them without reading what's ins
 Action and setting names follow Microsoft's English documentation for the actions. These steps were put together from the official documentation and haven't been run from start to finish yet. Try them on copied files or test data before you use them for real.
 {: .muted}
 
+The screenshots come from the Japanese version of the app (2612). They show each settings dialog just after the action is opened, so the values from the steps aren't filled in yet. The fields can change depending on what you choose. Select an image to enlarge it.
+{: .muted}
+
 ## Steps
 
 1. **Get files in folder**: Enter the location of the unsorted files in "Folder" and `*.pdf` in "File filter".
 2. **For each**: Process the items in `%Files%` one by one.
    1. **Split text**: Enter `%CurrentItem.NameWithoutExtension%` in "The text to split". Set "Delimiter type" to "Custom" and "Custom delimiter" to `_`. `%TextList[0]%` is the name of the client.
+      {% include shot.html file="features/text/14-split-text.webp" alt="Settings dialog of the Split text action, in Japanese" w="582" h="429" %}
    2. **If folder exists**: Change "If folder" to "Doesn't exist" and enter `C:\Clients\%TextList[0]%` in "Folder path".
+      {% include shot.html file="features/folder/01-if-folder-exists.webp" alt="Settings dialog of the If folder exists action, in Japanese" w="620" h="299" %}
    3. Inside step 2.2, add **Create folder**. Enter `C:\Clients` in "Create new folder into" and `%TextList[0]%` in "New folder name". Create the parent folder, `C:\Clients`, beforehand.
+      {% include shot.html file="features/folder/04-create-folder.webp" alt="Settings dialog of the Create folder action, in Japanese" w="582" h="393" %}
    4. Below the End of step 2.2, add **Move file(s)**. Enter `%CurrentItem%` in "File(s) to move" and `C:\Clients\%TextList[0]%` in "Destination folder".
+      {% include shot.html file="features/file/04-move-file.webp" alt="Settings dialog of the Move file(s) action, in Japanese" w="582" h="393" %}
 
 ## To sort into folders by month
 
